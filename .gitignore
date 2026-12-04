@@ -7,3 +7,4 @@ data/
 CLAUDE.md
 graphify-out/
 tools/
+.archify/**/*.*.json

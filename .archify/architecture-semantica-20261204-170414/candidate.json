@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Semantica — System Architecture & Tech Stack",
+    "output": ".archify/architecture-semantica-20261204-170414/semantica-architecture.html",
+    "quality_profile": "showcase",
+    "locale": "en",
+    "repository": {
+      "url": "https://github.com/semantica-agi/semantica.git",
+      "provider": "github",
+      "link_mode": "web",
+      "revision": "a71639c3b6456dce8fde70108970459f54cf42f7"
+    }
+  },
+  "layout": { "mode": "auto" },
+  "components": [
+    { "id": "devs", "type": "external", "label": "Developers & agents", "sublabel": "Python SDK · import semantica" },
+    { "id": "browser", "type": "external", "label": "Browser", "sublabel": "Knowledge Explorer user" },
+    { "id": "mcp-clients", "type": "external", "label": "MCP clients", "sublabel": "Claude · Cursor · VS Code" },
+    { "id": "sources", "type": "external", "label": "Data sources", "sublabel": "files · web · DBs · streams" },
+
+    { "id": "explorer-ui", "type": "frontend", "label": "Explorer UI", "sublabel": "React 19 · Sigma.js · Vite", "tag": ":5173",
+      "explanation": "Browser graph workbench. In dev, Vite proxies /api and /ws to the Explorer API on 127.0.0.1:8000.",
+      "sources": [
+        { "path": "explorer/package.json", "line": 30, "end_line": 59, "label": "React, Sigma, Vite deps" },
+        { "path": "explorer/vite.config.ts", "line": 5, "end_line": 6, "label": "/api and /ws proxy target" }
+      ] },
+    { "id": "explorer-api", "type": "backend", "label": "Explorer API", "sublabel": "FastAPI · WebSocket", "tag": ":8000",
+      "explanation": "create_app mounts graph, analytics, decisions, temporal, SPARQL and provenance routers behind API-key auth, plus a /ws/graph-updates socket. It holds one in-memory ContextGraph; FalkorDB settings are read but not connected yet.",
+      "sources": [
+        { "path": "semantica/explorer/app.py", "line": 37, "end_line": 57, "label": "FalkorDB read, not connected" },
+        { "path": "semantica/explorer/app.py", "line": 183, "end_line": 193, "label": "routers + auth" },
+        { "path": "semantica/explorer/ws.py", "line": 21, "end_line": 28, "label": "graph-updates websocket" }
+      ] },
+    { "id": "rest", "type": "backend", "label": "REST server", "sublabel": "FastAPI + uvicorn",
+      "explanation": "semantica-server: POST /build calls the orchestrator; also re-mounts the Explorer routers when the explorer extra is installed.",
+      "sources": [
+        { "path": "semantica/server.py", "line": 152, "end_line": 159, "label": "framework.build_knowledge_base" },
+        { "path": "semantica/server.py", "line": 184, "label": "POST /build" },
+        { "path": "semantica/server.py", "line": 205, "end_line": 236, "label": "explorer routes mounted" }
+      ] },
+    { "id": "cli", "type": "backend", "label": "CLI", "sublabel": "click · semantica",
+      "sources": [
+        { "path": "semantica/cli.py", "line": 602, "end_line": 638, "label": "click group" },
+        { "path": "semantica/cli.py", "line": 368, "end_line": 393, "label": "build_knowledge_base" }
+      ] },
+    { "id": "mcp", "type": "backend", "label": "MCP server", "sublabel": "stdio · 14 tools",
+      "explanation": "Tools include extract_entities, extract_relations, record_decision, find_precedents, get_causal_chain, run_reasoning, export_graph and query_graph.",
+      "sources": [
+        { "path": "semantica/mcp_server/__init__.py", "line": 780, "end_line": 960, "label": "tool list" },
+        { "path": "semantica/mcp_server/__init__.py", "line": 1128, "end_line": 1166, "label": "stdio loop" }
+      ] },
+
+    { "id": "orchestrator", "type": "backend", "label": "Semantica orchestrator", "sublabel": "build · run_pipeline", "emphasis": true,
+      "explanation": "Runs the configured pipeline once per source through pipeline.ExecutionEngine, tracks progress, and can generate embeddings.",
+      "sources": [
+        { "path": "semantica/core/orchestrator.py", "line": 358, "end_line": 372, "label": "run_pipeline per source" },
+        { "path": "semantica/core/orchestrator.py", "line": 454, "end_line": 470, "label": "run_pipeline" },
+        { "path": "semantica/pipeline/execution_engine.py", "line": 83, "end_line": 123, "label": "ExecutionEngine" }
+      ] },
+    { "id": "ingest", "type": "backend", "label": "Ingest", "sublabel": "files · web · DB · streams",
+      "sources": [ { "path": "semantica/ingest" } ] },
+    { "id": "prep", "type": "backend", "label": "Parse · Normalize · Split", "sublabel": "docs, code, tables → chunks",
+      "sources": [ { "path": "semantica/parse" }, { "path": "semantica/normalize" }, { "path": "semantica/split" } ] },
+    { "id": "extract", "type": "backend", "label": "Semantic extract", "sublabel": "NER · relations · triplets",
+      "sources": [
+        { "path": "semantica/semantic_extract" },
+        { "path": "semantica/semantic_extract/providers.py", "line": 58, "end_line": 62, "label": "create_provider" }
+      ] },
+    { "id": "quality", "type": "backend", "label": "Conflicts · Dedup", "sublabel": "detect, resolve, merge",
+      "sources": [ { "path": "semantica/conflicts" }, { "path": "semantica/deduplication" } ] },
+    { "id": "kg", "type": "backend", "label": "KG construction", "sublabel": "GraphBuilder · EntityResolver",
+      "sources": [ { "path": "semantica/kg" } ] },
+    { "id": "intel", "type": "backend", "label": "Ontology · Reasoning", "sublabel": "OWL · Datalog · PROV-O",
+      "sources": [ { "path": "semantica/ontology" }, { "path": "semantica/reasoning" }, { "path": "semantica/provenance" } ] },
+    { "id": "context", "type": "backend", "label": "Context graph & decisions", "sublabel": "ContextGraph · causal chains", "emphasis": true,
+      "sources": [
+        { "path": "semantica/context" },
+        { "path": "semantica/context/context_graph.py", "line": 1383, "end_line": 1460, "label": "save/load JSON" }
+      ] },
+    { "id": "embeddings", "type": "backend", "label": "Embeddings", "sublabel": "text & graph embedders",
+      "sources": [
+        { "path": "semantica/embeddings" },
+        { "path": "semantica/core/orchestrator.py", "line": 860, "label": "_generate_embeddings" }
+      ] },
+    { "id": "outputs", "type": "backend", "label": "Export · Visualize", "sublabel": "RDF · JSON-LD · Cypher",
+      "sources": [ { "path": "semantica/export" }, { "path": "semantica/visualization" } ] },
+
+    { "id": "llm", "type": "cloud", "label": "LLM providers", "sublabel": "OpenAI · Anthropic · Ollama", "tag": "optional",
+      "sources": [
+        { "path": "semantica/llms" },
+        { "path": "pyproject.toml", "line": 100, "end_line": 115, "label": "llm-* extras" }
+      ] },
+    { "id": "graph-db", "type": "database", "label": "Graph & triple stores", "sublabel": "Neo4j · FalkorDB · RDF", "tag": "optional",
+      "sources": [
+        { "path": "semantica/graph_store" },
+        { "path": "semantica/triplet_store" },
+        { "path": "pyproject.toml", "line": 180, "end_line": 191, "label": "graph-* extras" }
+      ] },
+    { "id": "vector-db", "type": "database", "label": "Vector stores", "sublabel": "FAISS · Qdrant · PgVector", "tag": "optional",
+      "sources": [
+        { "path": "semantica/vector_store" },
+        { "path": "pyproject.toml", "line": 194, "end_line": 203, "label": "vectorstore-* extras" }
+      ] },
+    { "id": "graph-file", "type": "database", "label": "Graph JSON file", "sublabel": "ContextGraph save/load",
+      "sources": [
+        { "path": "semantica/explorer/session.py", "line": 72, "end_line": 75, "label": "GraphSession.from_file" },
+        { "path": "semantica/context/context_graph.py", "line": 1383, "end_line": 1460, "label": "save_to_file" }
+      ] }
+  ],
+  "boundaries": [
+    { "kind": "region", "label": "Interfaces", "wraps": ["explorer-ui", "explorer-api", "rest", "cli", "mcp"] },
+    { "kind": "region", "label": "semantica core library", "wraps": ["orchestrator", "ingest", "prep", "extract", "quality", "kg", "intel", "context", "embeddings", "outputs"] }
+  ],
+  "connections": [
+    { "id": "browser-ui", "from": "browser", "to": "explorer-ui", "label": "HTTP" },
+    { "id": "ui-api", "from": "explorer-ui", "to": "explorer-api", "label": "/api · /ws" },
+    { "id": "api-file", "from": "explorer-api", "to": "graph-file", "label": "load on start" },
+    { "id": "api-context", "from": "explorer-api", "to": "context", "label": "query & edit" },
+    { "id": "devs-orch", "from": "devs", "to": "orchestrator", "label": "Python API", "variant": "emphasis" },
+    { "id": "devs-cli", "from": "devs", "to": "cli", "label": "commands" },
+    { "id": "cli-orch", "from": "cli", "to": "orchestrator", "label": "build" },
+    { "id": "rest-orch", "from": "rest", "to": "orchestrator", "label": "POST /build" },
+    { "id": "mcp-in", "from": "mcp-clients", "to": "mcp", "label": "stdio JSON-RPC" },
+    { "id": "mcp-extract", "from": "mcp", "to": "extract", "label": "extract tools" },
+    { "id": "mcp-context", "from": "mcp", "to": "context", "label": "decision tools" },
+    { "id": "src-ingest", "from": "sources", "to": "ingest", "label": "read" },
+    { "id": "orch-ingest", "from": "orchestrator", "to": "ingest", "label": "per source", "variant": "emphasis" },
+    { "id": "ingest-prep", "from": "ingest", "to": "prep", "label": "raw docs", "variant": "emphasis" },
+    { "id": "prep-extract", "from": "prep", "to": "extract", "label": "chunks", "variant": "emphasis" },
+    { "id": "extract-llm", "from": "extract", "to": "llm", "label": "LLM (optional)" },
+    { "id": "extract-quality", "from": "extract", "to": "quality", "label": "entities", "variant": "emphasis" },
+    { "id": "quality-kg", "from": "quality", "to": "kg", "label": "clean facts", "variant": "emphasis" },
+    { "id": "kg-intel", "from": "kg", "to": "intel", "label": "enrich" },
+    { "id": "kg-context", "from": "kg", "to": "context", "label": "graph" },
+    { "id": "kg-graphdb", "from": "kg", "to": "graph-db", "label": "persist" },
+    { "id": "orch-emb", "from": "orchestrator", "to": "embeddings", "label": "if embeddings" },
+    { "id": "emb-vector", "from": "embeddings", "to": "vector-db", "label": "vectors" },
+    { "id": "context-file", "from": "context", "to": "graph-file", "label": "save_to_file" },
+    { "id": "kg-out", "from": "kg", "to": "outputs", "label": "export" }
+  ],
+  "cards": [
+    { "dot": "cyan", "title": "Runtimes & interfaces", "items": ["Python 3.11.5–3.13 library (pyproject, MIT)", "FastAPI + uvicorn REST & Explorer API", "React 19 + TypeScript + Sigma.js + Vite UI", "click CLI · MCP server over stdio"] },
+    { "dot": "emerald", "title": "Core stack", "items": ["numpy · pandas · scipy · scikit-learn", "networkx graphs · rdflib RDF/OWL", "pydantic · httpx · pyarrow", "rich · loguru · structlog logging"] },
+    { "dot": "violet", "title": "Optional extras", "items": ["LLMs: OpenAI, Anthropic, Gemini, Groq, Ollama, LiteLLM", "Graph: Neo4j, FalkorDB, Apache AGE, Neptune", "Vectors: FAISS, Qdrant, Weaviate, Pinecone, Milvus, PgVector", "Parsing: Docling, pdfplumber · NLP: spaCy"] },
+    { "dot": "amber", "title": "Deployment", "items": ["Dockerfile + docker-compose (Explorer + FalkorDB)", "Helm, Kubernetes, Fly, Railway, Render, Azure, GCP templates", "Worker entry point is a placeholder loop (no job queue yet)"] }
+  ]
+}
