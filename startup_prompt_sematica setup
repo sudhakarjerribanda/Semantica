@@ -1,0 +1,23 @@
+Set up the Semantica project (https://github.com/semantica-agi/semantica) for local development on this Windows machine.
+
+Context:
+- Working folder: C:\Users\sudha\OneDrive\Documents\GitHub\Semantica (this is my own wrapper repo; clone Semantica into the subfolder ./semantica, which is git-ignored here).
+- Semantica is a Python library (graph-native semantic layer: knowledge graphs, context graphs, decision provenance). Version 0.8.x.
+- Needs Python >=3.11.5,<3.14. Python 3.12 is installed. Do NOT use 3.10 or 3.14.
+- Dev tools are a PEP 735 dependency group "dev" (not an extra), so `pip install -e . --group dev` needs pip 25.1+. `uv sync` also works and installs the dev group by default.
+- No LLM API key or database is needed for core use. Neo4j, Qdrant, Docker, etc. are only for specific backends and integration tests.
+
+Steps:
+1. Clone: `git clone https://github.com/semantica-agi/semantica.git semantica` and cd into it. If it already exists, `git pull` instead.
+2. Create a virtual env in semantica\.venv with Python 3.12: `py -3.12 -m venv .venv`, then activate it (`.venv\Scripts\Activate.ps1`).
+3. Upgrade pip: `python -m pip install -U pip` (must be >=25.1).
+4. Install editable with dev tools: `pip install -e . --group dev`. (Alternative if uv is installed: `uv sync`.)
+5. Optional extras only if I ask: `pip install -e ".[all]"` (excludes gpu), or targeted ones like `[llm-anthropic]`, `[graph-neo4j]`, `[documents]`.
+6. Install hooks: `pre-commit install`.
+7. Verify: `python -c "import semantica; print(semantica.__version__)"`, then run unit tests skipping integration ones: `pytest tests -m "not integration" -q`.
+8. Read CONTRIBUTING.md and ARCHITECTURE.md and give me a short summary of the layout, code style (black 88, isort black profile) and PR process.
+
+Rules:
+- Stop and tell me about any install or test failure with the exact error; do not paper over it.
+- Do not add API keys or create a .env with real secrets. If a step needs one, tell me which variable.
+- At the end report: Python version, pip version, install result, test pass/fail counts, and anything skipped.
