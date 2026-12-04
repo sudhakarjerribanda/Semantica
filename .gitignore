@@ -3,3 +3,6 @@ semantica/
 __pycache__/
 .env.local
 data/
+.claude/
+CLAUDE.md
+graphify-out/
