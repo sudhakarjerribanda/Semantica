@@ -13,8 +13,10 @@ const url = process.argv[2] ?? 'http://localhost:5174';
 const ttl = path.join(root, 'ontology', 'software-ecosystem.ttl');
 const step = (msg) => console.log(`- ${msg}`);
 
-// channel 'chrome' uses the installed Google Chrome, so no Playwright browser download is needed.
-const browser = await chromium.launch({ channel: 'chrome', headless: false, slowMo: 600 });
+// CI (GitHub Actions sets CI=true): headless bundled Chromium, exit when done.
+// Locally: visible window in the installed Google Chrome, so no browser download is needed.
+const ci = Boolean(process.env.CI);
+const browser = await chromium.launch(ci ? {} : { channel: 'chrome', headless: false, slowMo: 600 });
 const page = await browser.newPage({ viewport: { width: 1400, height: 900 } });
 
 try {
@@ -47,6 +49,8 @@ if (!res.ok()) {
   process.exitCode = 1;
 }
 
-console.log('\nThe browser stays open so you can explore. Close it to end the script.');
-await page.waitForEvent('close', { timeout: 0 }).catch(() => {});
+if (!ci) {
+  console.log('\nThe browser stays open so you can explore. Close it to end the script.');
+  await page.waitForEvent('close', { timeout: 0 }).catch(() => {});
+}
 await browser.close().catch(() => {});

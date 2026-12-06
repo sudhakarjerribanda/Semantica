@@ -1,0 +1,110 @@
+name: CI
+
+# Runs only when code is pushed (any branch). No PR, schedule or manual triggers.
+on: push
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # Semantica commit this setup was built and verified against. Bump deliberately.
+  SEMANTICA_REPO: https://github.com/semantica-agi/semantica.git
+  SEMANTICA_REF: a71639c3b6456dce8fde70108970459f54cf42f7
+  PYTHON_VERSION: "3.12"
+  NODE_VERSION: "22"
+
+jobs:
+  validate:
+    name: Validate files
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+      - name: Ontology parses and has the expected shape
+        run: |
+          pip install --quiet rdflib
+          python - <<'EOF'
+          import rdflib
+          from rdflib.namespace import OWL, RDF
+          g = rdflib.Graph().parse("ontology/software-ecosystem.ttl")
+          count = lambda t: len(set(g.subjects(RDF.type, t)))
+          classes, obj, data = count(OWL.Class), count(OWL.ObjectProperty), count(OWL.DatatypeProperty)
+          print(f"{len(g)} triples, {classes} classes, {obj} object props, {data} datatype props")
+          assert classes >= 10 and obj >= 7 and data >= 4, "ontology lost classes or properties"
+          EOF
+      - name: Scripts are syntactically valid
+        run: |
+          python -m py_compile make_sample_graph.py
+          node --check create-sample-ontology.mjs
+
+  e2e:
+    name: Explorer end-to-end (Playwright)
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Clone Semantica at the pinned commit
+        run: |
+          git init -q semantica
+          git -C semantica remote add origin "$SEMANTICA_REPO"
+          git -C semantica fetch -q --depth 1 origin "$SEMANTICA_REF"
+          git -C semantica checkout -q FETCH_HEAD
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: semantica/pyproject.toml
+      - name: Install Semantica with the explorer extra
+        run: pip install -e "./semantica[explorer]"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+          cache-dependency-path: semantica/explorer/package-lock.json
+      - name: Install Explorer UI and Playwright Chromium
+        working-directory: semantica/explorer
+        run: |
+          npm ci --no-audit --no-fund
+          npx playwright install --with-deps chromium
+
+      - name: Build the sample graph (self-checking)
+        run: python make_sample_graph.py data/sample_graph.json
+
+      - name: Start Explorer API and UI
+        env:
+          # CI-only and bound to 127.0.0.1 inside the runner; same as .env.local.
+          SEMANTICA_ALLOW_ANONYMOUS: "true"
+        run: |
+          nohup semantica-explorer --graph data/sample_graph.json --host 127.0.0.1 --port 8000 --no-browser > api.log 2>&1 &
+          (cd semantica/explorer && nohup npx vite --port 5173 --strictPort > ../../ui.log 2>&1 &)
+          for i in $(seq 1 60); do
+            curl -sf http://127.0.0.1:8000/api/health >/dev/null && curl -sf http://localhost:5173/ >/dev/null && exit 0
+            sleep 2
+          done
+          echo "servers did not start"; cat api.log ui.log; exit 1
+
+      - name: Load the sample ontology through the UI
+        run: node create-sample-ontology.mjs http://localhost:5173
+
+      - name: Verify the ontology through the API
+        run: |
+          curl -sf http://127.0.0.1:8000/api/ontology/registry | tee registry.json
+          python -c "import json; r=json.load(open('registry.json')); o=[x for x in r if x['name']=='Software Ecosystem Ontology']; assert o and o[0]['class_count']==10, r; print('ontology verified:', o[0]['class_count'], 'classes,', o[0]['property_count'], 'properties')"
+
+      - name: Server logs
+        if: always()
+        run: cat api.log ui.log || true
