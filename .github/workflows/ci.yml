@@ -41,11 +41,20 @@ jobs:
           classes, obj, data = count(OWL.Class), count(OWL.ObjectProperty), count(OWL.DatatypeProperty)
           print(f"{len(g)} triples, {classes} classes, {obj} object props, {data} datatype props")
           assert classes >= 10 and obj >= 7 and data >= 4, "ontology lost classes or properties"
+          g = rdflib.Graph().parse("ontology/healthcare-claims.ttl")
+          classes, obj, data = count(OWL.Class), count(OWL.ObjectProperty), count(OWL.DatatypeProperty)
+          print(f"healthcare-claims: {len(g)} triples, {classes} classes, {obj} object props, {data} datatype props")
+          assert classes >= 25 and obj >= 19 and data >= 19, "healthcare ontology lost classes or properties"
           EOF
+      - name: Claims sample data matches the ontology and is up to date
+        run: |
+          python ontology/build_claims_sample.py
+          git diff --exit-code ontology/samples/
       - name: Scripts are syntactically valid
         run: |
           python -m py_compile make_sample_graph.py
           node --check create-sample-ontology.mjs
+          node --check healthcare-claims-walkthrough.mjs
 
   e2e:
     name: Explorer end-to-end (Playwright)
@@ -104,6 +113,9 @@ jobs:
         run: |
           curl -sf http://127.0.0.1:8000/api/ontology/registry | tee registry.json
           python -c "import json; r=json.load(open('registry.json')); o=[x for x in r if x['name']=='Software Ecosystem Ontology']; assert o and o[0]['class_count']==10, r; print('ontology verified:', o[0]['class_count'], 'classes,', o[0]['property_count'], 'properties')"
+
+      - name: Healthcare claims walkthrough (published ontology, sample claims, 4 SPARQL queries)
+        run: node healthcare-claims-walkthrough.mjs http://localhost:5173
 
       - name: Server logs
         if: always()
