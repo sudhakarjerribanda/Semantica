@@ -1,0 +1,1833 @@
+{
+ "nodes": [
+  {
+   "id": "sop-424.5",
+   "type": "SOP",
+   "content": "\u00a7 424.5 Basic conditions.",
+   "properties": {
+    "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-424/section-424.5",
+    "license": "Public domain (US federal government work, 17 U.S.C. 105)"
+   }
+  },
+  {
+   "id": "sop-424.32",
+   "type": "SOP",
+   "content": "\u00a7 424.32 Basic requirements for all claims.",
+   "properties": {
+    "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-424/section-424.32",
+    "license": "Public domain (US federal government work, 17 U.S.C. 105)"
+   }
+  },
+  {
+   "id": "sop-424.44",
+   "type": "SOP",
+   "content": "\u00a7 424.44 Time limits for filing claims.",
+   "properties": {
+    "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-424/section-424.44",
+    "license": "Public domain (US federal government work, 17 U.S.C. 105)"
+   }
+  },
+  {
+   "id": "para-424.5(a)",
+   "type": "SOPParagraph",
+   "content": "424.5(a)",
+   "properties": {
+    "text": "(a) As a basis for Medicare payment, the following conditions must be met:"
+   }
+  },
+  {
+   "id": "para-424.5(a)(1)",
+   "type": "SOPParagraph",
+   "content": "424.5(a)(1)",
+   "properties": {
+    "text": "(1) Types of services. The services must be\u2014"
+   }
+  },
+  {
+   "id": "para-424.5(a)(1)(i)",
+   "type": "SOPParagraph",
+   "content": "424.5(a)(1)(i)",
+   "properties": {
+    "text": "(i) Covered services, as specified in part 409 or part 410 of this chapter; or"
+   }
+  },
+  {
+   "id": "para-424.5(a)(1)(ii)",
+   "type": "SOPParagraph",
+   "content": "424.5(a)(1)(ii)",
+   "properties": {
+    "text": "(ii) Services excluded from coverage as custodial care or services not reasonable and necessary, but reimbursable in accordance with \u00a7\u00a7 405.332 through 405.334 of this chapter, pertaining to limitation of liability."
+   }
+  },
+  {
+   "id": "para-424.5(a)(2)",
+   "type": "SOPParagraph",
+   "content": "424.5(a)(2)",
+   "properties": {
+    "text": "(2) Sources of services. The services must have been furnished by a provider, nonparticipating hospital, or supplier that was, at the time it furnished the services, qualified to have payment made for them."
+   }
+  },
+  {
+   "id": "para-424.5(a)(3)",
+   "type": "SOPParagraph",
+   "content": "424.5(a)(3)",
+   "properties": {
+    "text": "(3) Beneficiary of services. Except as provided in \u00a7 409.68 of this chapter, the services must have been furnished while the individual was eligible to have payment made for them. (Section 409.68 provides for payment of inpatient hospital services furnished before the hospital is notified that the beneficiary has exhausted the Medicare benefits available for the current benefit period.)"
+   }
+  },
+  {
+   "id": "para-424.5(a)(4)",
+   "type": "SOPParagraph",
+   "content": "424.5(a)(4)",
+   "properties": {
+    "text": "(4) Certification of need for services. When required, the provider must obtain certification and recertification of the need for the services in accordance with subpart B of this part."
+   }
+  },
+  {
+   "id": "para-424.5(a)(5)",
+   "type": "SOPParagraph",
+   "content": "424.5(a)(5)",
+   "properties": {
+    "text": "(5) Claim for payment. The provider, supplier, or beneficiary, as appropriate, must file a claim that includes or makes reference to a request for payment, in accordance with subpart C of this part."
+   }
+  },
+  {
+   "id": "para-424.5(a)(6)",
+   "type": "SOPParagraph",
+   "content": "424.5(a)(6)",
+   "properties": {
+    "text": "(6) Sufficient information. The provider, supplier, or beneficiary, as appropriate, must furnish to the intermediary or carrier sufficient information to determine whether payment is due and the amount of payment."
+   }
+  },
+  {
+   "id": "para-424.5(b)",
+   "type": "SOPParagraph",
+   "content": "424.5(b)",
+   "properties": {
+    "text": "(b) Additional conditions applicable in certain circumstances or to certain services are set forth in other sections of this part."
+   }
+  },
+  {
+   "id": "para-424.32(a)",
+   "type": "SOPParagraph",
+   "content": "424.32(a)",
+   "properties": {
+    "text": "(a) A claim must meet the following requirements:"
+   }
+  },
+  {
+   "id": "para-424.32(a)(1)",
+   "type": "SOPParagraph",
+   "content": "424.32(a)(1)",
+   "properties": {
+    "text": "(1) A claim must be filed with the appropriate intermediary or carrier on a form prescribed by CMS in accordance with CMS instructions."
+   }
+  },
+  {
+   "id": "para-424.32(a)(2)",
+   "type": "SOPParagraph",
+   "content": "424.32(a)(2)",
+   "properties": {
+    "text": "(2) A claim for physician services, clinical psychologist services, or clinical social worker services must include appropriate diagnostic coding for those services using ICD-9-CM."
+   }
+  },
+  {
+   "id": "para-424.32(a)(3)",
+   "type": "SOPParagraph",
+   "content": "424.32(a)(3)",
+   "properties": {
+    "text": "(3) A claim must be signed by the beneficiary or on behalf of the beneficiary (in accordance with \u00a7 424.36)."
+   }
+  },
+  {
+   "id": "para-424.32(a)(4)",
+   "type": "SOPParagraph",
+   "content": "424.32(a)(4)",
+   "properties": {
+    "text": "(4) A claim must be filed within the time limits specified in \u00a7 424.44."
+   }
+  },
+  {
+   "id": "para-424.32(a)(5)",
+   "type": "SOPParagraph",
+   "content": "424.32(a)(5)",
+   "properties": {
+    "text": "(5) All Part B claims for services furnished to SNF residents (whether filed by the SNF or by another entity) must include the SNF's Medicare provider number and appropriate HCPCS coding."
+   }
+  },
+  {
+   "id": "para-424.32(b)",
+   "type": "SOPParagraph",
+   "content": "424.32(b)",
+   "properties": {
+    "text": "(b) The prescribed forms for claims are the following:"
+   }
+  },
+  {
+   "id": "para-424.32(c)",
+   "type": "SOPParagraph",
+   "content": "424.32(c)",
+   "properties": {
+    "text": "(c) Where claims forms are available. Excluding forms CMS-1450 and CMS-1500, all claims forms prescribed for use in the Medicare program are distributed free-of-charge to the public, institutions, or organizations. The CMS-1450 and CMS-1500 may be obtained only by commercial purchase. All other claims forms can be obtained upon request from CMS or any Social Security branch or district office, or from Medicare intermediaries or carriers. The CMS-1490S is also available at local Social Security Offices."
+   }
+  },
+  {
+   "id": "para-424.32(d)(1)",
+   "type": "SOPParagraph",
+   "content": "424.32(d)(1)",
+   "properties": {
+    "text": "(d) Submission of electronic claims\u2014(1) Definitions. For purposes of this paragraph, the following terms have the following meanings:"
+   }
+  },
+  {
+   "id": "para-424.32(d)(1)(i)",
+   "type": "SOPParagraph",
+   "content": "424.32(d)(1)(i)",
+   "properties": {
+    "text": "(i) Claim means a transaction defined at 45 CFR 162.1101(a)."
+   }
+  },
+  {
+   "id": "para-424.32(d)(1)(ii)",
+   "type": "SOPParagraph",
+   "content": "424.32(d)(1)(ii)",
+   "properties": {
+    "text": "(ii) Electronic claim means a claim that is submitted via electronic media. A claim submitted via direct data entry is considered to be an electronic claim."
+   }
+  },
+  {
+   "id": "para-424.32(d)(1)(iii)",
+   "type": "SOPParagraph",
+   "content": "424.32(d)(1)(iii)",
+   "properties": {
+    "text": "(iii) Direct data entry is defined at 45 CFR 162.103."
+   }
+  },
+  {
+   "id": "para-424.32(d)(1)(iv)",
+   "type": "SOPParagraph",
+   "content": "424.32(d)(1)(iv)",
+   "properties": {
+    "text": "(iv) Electronic media is defined at 45 CFR 160.103."
+   }
+  },
+  {
+   "id": "para-424.32(d)(1)(v)",
+   "type": "SOPParagraph",
+   "content": "424.32(d)(1)(v)",
+   "properties": {
+    "text": "(v) Initial Medicare claim means a claim submitted to Medicare for payment under Part A or Part B of the Medicare Program under title XVIII of the Act for initial processing, including claims sent to Medicare for the first time for secondary payment purposes. Initial Medicare claim excludes any adjustment or appeal of a previously submitted claim, and claims submitted for payment under Part C of the Medicare program under title XVIII of the Act."
+   }
+  },
+  {
+   "id": "para-424.32(d)(1)(vi)",
+   "type": "SOPParagraph",
+   "content": "424.32(d)(1)(vi)",
+   "properties": {
+    "text": "(vi) Physician, practitioner, facility, or supplier is a Medicare provider or supplier other than a provider of services."
+   }
+  },
+  {
+   "id": "para-424.32(d)(1)(vii)",
+   "type": "SOPParagraph",
+   "content": "424.32(d)(1)(vii)",
+   "properties": {
+    "text": "(vii) Provider of services means a provider of services as defined in section 1861(u) of the Act."
+   }
+  },
+  {
+   "id": "para-424.32(d)(1)(viii)",
+   "type": "SOPParagraph",
+   "content": "424.32(d)(1)(viii)",
+   "properties": {
+    "text": "(viii) Small provider of services or small supplier means\u2014"
+   }
+  },
+  {
+   "id": "para-424.32(d)(1)(viii)(A)",
+   "type": "SOPParagraph",
+   "content": "424.32(d)(1)(viii)(A)",
+   "properties": {
+    "text": "(A) A provider of services with fewer than 25 full-time equivalent employees; or"
+   }
+  },
+  {
+   "id": "para-424.32(d)(1)(viii)(B)",
+   "type": "SOPParagraph",
+   "content": "424.32(d)(1)(viii)(B)",
+   "properties": {
+    "text": "(B) A physician, practitioner, facility, or supplier with fewer than 10 full-time equivalent employees."
+   }
+  },
+  {
+   "id": "para-424.32(d)(2)",
+   "type": "SOPParagraph",
+   "content": "424.32(d)(2)",
+   "properties": {
+    "text": "(2) Submission of electronic claims required. Except for claims to which paragraph (d)(3) or (d)(4) of this section applies, an initial Medicare claim may be paid only if submitted as an electronic claim for processing by the Medicare fiscal intermediary or carrier that serves the physician, practitioner, facility, supplier, or provider of services. This requirement does not apply to any other transactions, including adjustment or appeal of the initial Medicare claim."
+   }
+  },
+  {
+   "id": "para-424.32(d)(3)",
+   "type": "SOPParagraph",
+   "content": "424.32(d)(3)",
+   "properties": {
+    "text": "(3) Exceptions to requirement to submit electronic claims. The requirement of paragraph (d)(2) of this section is waived for any initial Medicare claim when\u2014"
+   }
+  },
+  {
+   "id": "para-424.32(d)(3)(i)",
+   "type": "SOPParagraph",
+   "content": "424.32(d)(3)(i)",
+   "properties": {
+    "text": "(i) There is no method available for the submission of an electronic claim. This exception includes claims submitted by Medicare beneficiaries and situations in which the standard adopted by the Secretary at 45 FR 162.1102 does not support all of the information necessary for payment of the claim. The Secretary may identify situations coming within this exception in guidance."
+   }
+  },
+  {
+   "id": "para-424.32(d)(3)(ii)",
+   "type": "SOPParagraph",
+   "content": "424.32(d)(3)(ii)",
+   "properties": {
+    "text": "(ii) The entity submitting the claim is a small provider of services or small supplier."
+   }
+  },
+  {
+   "id": "para-424.32(d)(4)",
+   "type": "SOPParagraph",
+   "content": "424.32(d)(4)",
+   "properties": {
+    "text": "(4) Unusual cases. The Secretary may waive the requirement of paragraph (d)(2) of this section in unusual cases as the Secretary finds appropriate. Unusual cases are deemed to exist in the following situations:"
+   }
+  },
+  {
+   "id": "para-424.32(d)(4)(i)",
+   "type": "SOPParagraph",
+   "content": "424.32(d)(4)(i)",
+   "properties": {
+    "text": "(i) The submission of dental claims."
+   }
+  },
+  {
+   "id": "para-424.32(d)(4)(ii)",
+   "type": "SOPParagraph",
+   "content": "424.32(d)(4)(ii)",
+   "properties": {
+    "text": "(ii) There is a service interruption in the mode of submitting the electronic claim that is outside the control of the entity submitting the claim, for the period of the interruption."
+   }
+  },
+  {
+   "id": "para-424.32(d)(4)(iii)",
+   "type": "SOPParagraph",
+   "content": "424.32(d)(4)(iii)",
+   "properties": {
+    "text": "(iii) The entity submitting the claim submits fewer than 10 claims to Medicare per month, on average."
+   }
+  },
+  {
+   "id": "para-424.32(d)(4)(iv)",
+   "type": "SOPParagraph",
+   "content": "424.32(d)(4)(iv)",
+   "properties": {
+    "text": "(iv) The entity submitting the claim only furnishes services outside of the U.S. territory."
+   }
+  },
+  {
+   "id": "para-424.32(d)(4)(v)",
+   "type": "SOPParagraph",
+   "content": "424.32(d)(4)(v)",
+   "properties": {
+    "text": "(v) On demonstration, satisfactory to the Secretary, of other extraordinary circumstances precluding submission of electronic claims."
+   }
+  },
+  {
+   "id": "para-424.32(d)(5)",
+   "type": "SOPParagraph",
+   "content": "424.32(d)(5)",
+   "properties": {
+    "text": "(5) Effective date. This paragraph (d) is effective October 16, 2003, and applies to claims submitted on or after October 16, 2003."
+   }
+  },
+  {
+   "id": "para-424.44(a)(1)",
+   "type": "SOPParagraph",
+   "content": "424.44(a)(1)",
+   "properties": {
+    "text": "(a) Time limits. (1) Except as provided in paragraphs (b) and (e) of this section, for services furnished on or after January 1, 2010, the claim must be filed no later than the close of the period ending 1 calendar year after the date of service."
+   }
+  },
+  {
+   "id": "para-424.44(a)(2)",
+   "type": "SOPParagraph",
+   "content": "424.44(a)(2)",
+   "properties": {
+    "text": "(2) Except as provided in paragraphs (b) and (e) of this section and except for services furnished during the last 3 months of 2009, for services furnished before January 1, 2010, the claim must be filed\u2014"
+   }
+  },
+  {
+   "id": "para-424.44(a)(2)(i)",
+   "type": "SOPParagraph",
+   "content": "424.44(a)(2)(i)",
+   "properties": {
+    "text": "(i) On or before December 31 of the following year for services that were furnished during the first 9 months of a calendar year; and"
+   }
+  },
+  {
+   "id": "para-424.44(a)(2)(ii)",
+   "type": "SOPParagraph",
+   "content": "424.44(a)(2)(ii)",
+   "properties": {
+    "text": "(ii) On or before December 31st of the second following year for services that were furnished during the last 3 months of the calendar year."
+   }
+  },
+  {
+   "id": "para-424.44(a)(3)",
+   "type": "SOPParagraph",
+   "content": "424.44(a)(3)",
+   "properties": {
+    "text": "(3) For services furnished during the last 3 months of CY 2009 all claims must be filed no later than December 31, 2010."
+   }
+  },
+  {
+   "id": "para-424.44(b)",
+   "type": "SOPParagraph",
+   "content": "424.44(b)",
+   "properties": {
+    "text": "(b) Exceptions to time limits. Exceptions to the time limits for filing claims include the following:"
+   }
+  },
+  {
+   "id": "para-424.44(b)(1)",
+   "type": "SOPParagraph",
+   "content": "424.44(b)(1)",
+   "properties": {
+    "text": "(1) The time for filing a claim will be extended if CMS or one of its contractors determines that a failure to meet the deadline in paragraph (a) of this section was caused by error or misrepresentation of an employee, Medicare contractor (including Medicare Administrative Contractor, intermediary, or carrier), or agent of HHS that was performing Medicare functions and acting within the scope of its authority."
+   }
+  },
+  {
+   "id": "para-424.44(b)(2)",
+   "type": "SOPParagraph",
+   "content": "424.44(b)(2)",
+   "properties": {
+    "text": "(2) The time for filing a claim will be extended if CMS or one of its contractors determines that a failure to meet the deadline in paragraph (a) of this section is caused by all of the following conditions:"
+   }
+  },
+  {
+   "id": "para-424.44(b)(2)(i)",
+   "type": "SOPParagraph",
+   "content": "424.44(b)(2)(i)",
+   "properties": {
+    "text": "(i) At the time the service was furnished the beneficiary was not entitled to Medicare."
+   }
+  },
+  {
+   "id": "para-424.44(b)(2)(ii)",
+   "type": "SOPParagraph",
+   "content": "424.44(b)(2)(ii)",
+   "properties": {
+    "text": "(ii) The beneficiary subsequently received notification of Medicare entitlement effective retroactively to or before the date of the furnished service."
+   }
+  },
+  {
+   "id": "para-424.44(b)(3)",
+   "type": "SOPParagraph",
+   "content": "424.44(b)(3)",
+   "properties": {
+    "text": "(3) The time for filing a claim will be extended if CMS or one of its contractors determines that a failure to meet the deadline in paragraph (a) of this section is caused by all of the following conditions:"
+   }
+  },
+  {
+   "id": "para-424.44(b)(3)(i)",
+   "type": "SOPParagraph",
+   "content": "424.44(b)(3)(i)",
+   "properties": {
+    "text": "(i) At the time the service was furnished the beneficiary was not entitled to Medicare."
+   }
+  },
+  {
+   "id": "para-424.44(b)(3)(ii)",
+   "type": "SOPParagraph",
+   "content": "424.44(b)(3)(ii)",
+   "properties": {
+    "text": "(ii) The beneficiary subsequently received notification of Medicare entitlement effective retroactively to or before the date of the furnished service."
+   }
+  },
+  {
+   "id": "para-424.44(b)(3)(iii)",
+   "type": "SOPParagraph",
+   "content": "424.44(b)(3)(iii)",
+   "properties": {
+    "text": "(iii) A State Medicaid agency recovered the Medicaid payment for the furnished service from a provider or supplier 6 months or more after the service was furnished."
+   }
+  },
+  {
+   "id": "para-424.44(b)(4)",
+   "type": "SOPParagraph",
+   "content": "424.44(b)(4)",
+   "properties": {
+    "text": "(4) The time for filing a claim will be extended if CMS or one of its contractors determines that a failure to meet the deadline in paragraph (a) of this section is caused by all of the following conditions:"
+   }
+  },
+  {
+   "id": "para-424.44(b)(4)(i)",
+   "type": "SOPParagraph",
+   "content": "424.44(b)(4)(i)",
+   "properties": {
+    "text": "(i) At the time the service was furnished the beneficiary was enrolled in a Medicare Advantage plan or Program of All-inclusive Care for the Elderly (PACE) provider organization."
+   }
+  },
+  {
+   "id": "para-424.44(b)(4)(ii)",
+   "type": "SOPParagraph",
+   "content": "424.44(b)(4)(ii)",
+   "properties": {
+    "text": "(ii) The beneficiary was subsequently disenrolled from the Medicare Advantage plan or Program of All-inclusive Care for the Elderly (PACE) provider organization effective retroactively to or before the date of the furnished service."
+   }
+  },
+  {
+   "id": "para-424.44(b)(4)(iii)",
+   "type": "SOPParagraph",
+   "content": "424.44(b)(4)(iii)",
+   "properties": {
+    "text": "(iii) The Medicare Advantage plan or Program of All-inclusive Care for the Elderly (PACE) provider organization recovered its payment for the furnished service from a provider or supplier 6 months or more after the service was furnished."
+   }
+  },
+  {
+   "id": "para-424.44(b)(5)",
+   "type": "SOPParagraph",
+   "content": "424.44(b)(5)",
+   "properties": {
+    "text": "(5) Extension of time. (i) If CMS or one of its contractors determines that a failure to meet the deadline specified in paragraph (a) of this section was caused by error or misrepresentation of an employee, Medicare contractor (including Medicare Administrative Contractor, intermediary, or carrier), or agent of HHS that was performing Medicare functions and acting within the scope of its authority, the time to file a claim will be extended through the last day of the sixth calendar month following the month in which either the beneficiary or the provider or supplier received notification that the error or misrepresentation referenced in paragraph (b)(1) of this section was corrected. No extension of time will be granted for paragraph (b)(1) when the request for that exception is made to CMS or one of its contractors more than 4 years after the date of service."
+   }
+  },
+  {
+   "id": "para-424.44(b)(5)(ii)",
+   "type": "SOPParagraph",
+   "content": "424.44(b)(5)(ii)",
+   "properties": {
+    "text": "(ii) If CMS or one of its contractors determines that both of the conditions are met in paragraph (b)(2) of this section but that all of the conditions in paragraph (b)(3) are not satisfied, the time to file a claim will be extended through the last day of the sixth calendar month following the month in which either the beneficiary or the provider or supplier received notification of Medicare entitlement effective retroactively to or before the date of the furnished service."
+   }
+  },
+  {
+   "id": "para-424.44(b)(5)(iii)",
+   "type": "SOPParagraph",
+   "content": "424.44(b)(5)(iii)",
+   "properties": {
+    "text": "(iii) If CMS or one of its contractors determines that all of the conditions are met in paragraph (b)(3) of this section, the time to file a claim will be extended through the last day of the sixth calendar month following the month in which the State Medicaid agency recovered the Medicaid payment for the furnished service from the provider or supplier."
+   }
+  },
+  {
+   "id": "para-424.44(b)(5)(iv)",
+   "type": "SOPParagraph",
+   "content": "424.44(b)(5)(iv)",
+   "properties": {
+    "text": "(iv) If CMS or one of its contractors determines that all of the conditions are met in paragraph (b)(4) of this section, the time to file a claim will be extended through the last day of the sixth calendar month following the month in which the Medicare Advantage plan or Program of All-inclusive Care for the Elderly (PACE) provider organization recovered its payment for the furnished service from the provider or supplier."
+   }
+  },
+  {
+   "id": "para-424.44(c)",
+   "type": "SOPParagraph",
+   "content": "424.44(c)",
+   "properties": {
+    "text": "(c) Extension of period ending on a nonworkday. If the last day of the period allowed under paragraph (a) or (b) of this section falls on a Federal nonworkday (a Saturday, Sunday, legal holiday, or a day which by statute or Executive Order is declared to be a nonworkday for Federal employees), the time is extended to the next succeeding workday."
+   }
+  },
+  {
+   "id": "para-424.44(d)",
+   "type": "SOPParagraph",
+   "content": "424.44(d)",
+   "properties": {
+    "text": "(d) Outpatient diabetes self-management training. CMS makes payment in half-hour increments to an entity for the furnishing of outpatient diabetes self-management training on or after the approval date CMS approves the entity to furnish the services under part 410, subpart H of this chapter."
+   }
+  },
+  {
+   "id": "para-424.44(e)",
+   "type": "SOPParagraph",
+   "content": "424.44(e)",
+   "properties": {
+    "text": "(e) As specified in \u00a7\u00a7 424.520 and 424.521 of this subpart, there are restrictions on the ability of the following newly-enrolled suppliers to submit claims for items or services furnished prior to the effective date of their Medicare billing privileges:"
+   }
+  },
+  {
+   "id": "para-424.44(e)(1)",
+   "type": "SOPParagraph",
+   "content": "424.44(e)(1)",
+   "properties": {
+    "text": "(1) Physician or nonphysician practitioner organizations."
+   }
+  },
+  {
+   "id": "para-424.44(e)(2)",
+   "type": "SOPParagraph",
+   "content": "424.44(e)(2)",
+   "properties": {
+    "text": "(2) Physicians."
+   }
+  },
+  {
+   "id": "para-424.44(e)(3)",
+   "type": "SOPParagraph",
+   "content": "424.44(e)(3)",
+   "properties": {
+    "text": "(3) Nonphysician practitioners."
+   }
+  },
+  {
+   "id": "para-424.44(e)(4)",
+   "type": "SOPParagraph",
+   "content": "424.44(e)(4)",
+   "properties": {
+    "text": "(4) Independent diagnostic testing facilities."
+   }
+  },
+  {
+   "id": "rule-424.5-R1-0",
+   "type": "Rule",
+   "content": "Treat covered services as satisfying the service-type condition only.",
+   "properties": {
+    "logic": "IF covered_under_part_409_or_410(?c, true) THEN service_type_condition_met(?c, true)",
+    "paragraph": "424.5(a)(1)(i)"
+   }
+  },
+  {
+   "id": "rule-424.5-R2-1",
+   "type": "Rule",
+   "content": "Treat qualifying limitation-of-liability services as satisfying the service-type condition only.",
+   "properties": {
+    "logic": "IF excluded_as_custodial_or_not_reasonable_and_necessary(?c, true) AND reimbursable_under_405_332_through_405_334(?c, true) THEN service_type_condition_met(?c, true)",
+    "paragraph": "424.5(a)(1)(ii)"
+   }
+  },
+  {
+   "id": "rule-424.5-R3-2",
+   "type": "Rule",
+   "content": "Require a qualified furnisher without prescribing a failure outcome.",
+   "properties": {
+    "logic": "IF furnisher_qualified_at_time_of_service(?c, true) THEN furnisher_condition_met(?c, true)",
+    "paragraph": "424.5(a)(2)"
+   }
+  },
+  {
+   "id": "rule-424.5-R4-3",
+   "type": "Rule",
+   "content": "Allow the stated \u00a7 409.68 inpatient exception to eligibility.",
+   "properties": {
+    "logic": "IF beneficiary_eligible_at_time_of_service(?c, false) AND inpatient_before_exhaustion_notice_409_68(?c, true) THEN eligibility_condition_met(?c, true)",
+    "paragraph": "424.5(a)(3)"
+   }
+  },
+  {
+   "id": "rule-424.5-R5-4",
+   "type": "Rule",
+   "content": "Require applicable certification and recertification without prescribing a failure outcome.",
+   "properties": {
+    "logic": "IF certification_required(?c, true) AND certification_and_recertification_obtained(?c, true) THEN certification_condition_met(?c, true)",
+    "paragraph": "424.5(a)(4)"
+   }
+  },
+  {
+   "id": "rule-424.5-R6-5",
+   "type": "Rule",
+   "content": "Require an appropriate party's claim to include or reference a payment request.",
+   "properties": {
+    "logic": "IF payment_claim_filed_by_appropriate_party(?c, true) AND claim_includes_or_references_request_for_payment(?c, true) THEN claim_condition_met(?c, true)",
+    "paragraph": "424.5(a)(5)"
+   }
+  },
+  {
+   "id": "rule-424.5-R7-6",
+   "type": "Rule",
+   "content": "Require sufficient information without prescribing a failure outcome.",
+   "properties": {
+    "logic": "IF sufficient_payment_information_furnished(?c, true) THEN information_condition_met(?c, true)",
+    "paragraph": "424.5(a)(6)"
+   }
+  },
+  {
+   "id": "rule-424.5-G0",
+   "type": "Rule",
+   "content": "Apply additional conditions when specified elsewhere in this part.",
+   "properties": {
+    "logic": "IF additional_condition_applies_under_other_section(?c, true) AND additional_condition_met(?c, false) THEN outcome(?c, <deny>)",
+    "paragraph": "424.5(b)"
+   }
+  },
+  {
+   "id": "rule-424.32-R1-0",
+   "type": "Rule",
+   "content": "Deny if either filing requirement is unmet.",
+   "properties": {
+    "logic": "IF filed_with_appropriate_intermediary_or_carrier(?c, false) OR cms_prescribed_form_and_instructions_followed(?c, false) THEN outcome(?c, deny)",
+    "paragraph": "424.32(a)(1)"
+   }
+  },
+  {
+   "id": "rule-424.32-R2-1",
+   "type": "Rule",
+   "content": "Specified professional-service claims require appropriate ICD-9-CM diagnostic coding.",
+   "properties": {
+    "logic": "IF claim_for_physician_or_clinical_psychologist_or_clinical_social_worker_services(?c, true) AND appropriate_icd_9_cm_diagnostic_coding_included(?c, false) THEN outcome(?c, deny)",
+    "paragraph": "424.32(a)(2)"
+   }
+  },
+  {
+   "id": "rule-424.32-R3-2",
+   "type": "Rule",
+   "content": "Claim must be signed by or on behalf of the beneficiary.",
+   "properties": {
+    "logic": "IF beneficiary_or_authorized_representative_signature_present(?c, false) THEN outcome(?c, deny)",
+    "paragraph": "424.32(a)(3)"
+   }
+  },
+  {
+   "id": "rule-424.32-R4-3",
+   "type": "Rule",
+   "content": "Claim must meet the filing time limits specified in \u00a7 424.44.",
+   "properties": {
+    "logic": "IF filed_within_424_44_time_limit(?c, false) THEN outcome(?c, deny)",
+    "paragraph": "424.32(a)(4)"
+   }
+  },
+  {
+   "id": "rule-424.32-R5-4",
+   "type": "Rule",
+   "content": "Part B SNF-resident claims require the SNF Medicare provider number and appropriate HCPCS coding.",
+   "properties": {
+    "logic": "IF part_b_claim_for_service_furnished_to_snf_resident(?c, true) AND (snf_medicare_provider_number_included(?c, false) OR appropriate_hcpcs_coding_included(?c, false)) THEN outcome(?c, deny)",
+    "paragraph": "424.32(a)(5)"
+   }
+  },
+  {
+   "id": "rule-424.32-R1-5",
+   "type": "Rule",
+   "content": "Prescribed forms other than CMS-1450 and CMS-1500 are distributed free.",
+   "properties": {
+    "logic": "IF prescribed_claim_form(?c, value) AND form_is_not_cms_1450_or_cms_1500(?c) THEN outcome(?c, pay)",
+    "paragraph": "424.32(c)"
+   }
+  },
+  {
+   "id": "rule-424.32-R2-6",
+   "type": "Rule",
+   "content": "CMS-1450 and CMS-1500 forms are available only by commercial purchase.",
+   "properties": {
+    "logic": "IF prescribed_claim_form(?c, value) AND form_is_cms_1450_or_cms_1500(?c) THEN outcome(?c, pay)",
+    "paragraph": "424.32(c)"
+   }
+  },
+  {
+   "id": "rule-424.32-R3-7",
+   "type": "Rule",
+   "content": "Other prescribed forms are available upon request from specified offices or intermediaries.",
+   "properties": {
+    "logic": "IF prescribed_claim_form(?c, value) AND form_is_not_cms_1450_or_cms_1500(?c) THEN outcome(?c, pay)",
+    "paragraph": "424.32(c)"
+   }
+  },
+  {
+   "id": "rule-424.32-R4-8",
+   "type": "Rule",
+   "content": "CMS-1490S is available at local Social Security Offices.",
+   "properties": {
+    "logic": "IF prescribed_claim_form(?c, CMS-1490S) THEN outcome(?c, pay)",
+    "paragraph": "424.32(c)"
+   }
+  },
+  {
+   "id": "rule-424.32-R1-9",
+   "type": "Rule",
+   "content": "Initial claims generally require electronic submission.",
+   "properties": {
+    "logic": "IF initial_medicare_claim(?c, true) AND electronic_claim_submitted(?c, false) AND electronic_submission_exception(?c, false) THEN outcome(?c, deny)",
+    "paragraph": "424.32(d)(2)"
+   }
+  },
+  {
+   "id": "rule-424.32-R2-10",
+   "type": "Rule",
+   "content": "Electronic initial claims go to the serving intermediary or carrier.",
+   "properties": {
+    "logic": "IF initial_medicare_claim(?c, true) AND electronic_claim_submitted(?c, true) AND filed_with_serving_intermediary_or_carrier(?c, false) THEN outcome(?c, deny)",
+    "paragraph": "424.32(d)(2)"
+   }
+  },
+  {
+   "id": "rule-424.32-R3-11",
+   "type": "Rule",
+   "content": "Electronic-submission requirement excludes adjustments, appeals, and other transactions.",
+   "properties": {
+    "logic": "IF transaction_is_adjustment_appeal_or_other_noninitial(?c, true) THEN outcome(?c, pay)",
+    "paragraph": "424.32(d)(2)"
+   }
+  },
+  {
+   "id": "rule-424.32-R4-12",
+   "type": "Rule",
+   "content": "Waive electronic filing when no submission method exists.",
+   "properties": {
+    "logic": "IF initial_medicare_claim(?c, true) AND no_electronic_submission_method_available(?c, true) THEN outcome(?c, pay)",
+    "paragraph": "424.32(d)(3)(i)"
+   }
+  },
+  {
+   "id": "rule-424.32-R5-13",
+   "type": "Rule",
+   "content": "Waive electronic filing when the standard cannot support necessary payment information.",
+   "properties": {
+    "logic": "IF initial_medicare_claim(?c, true) AND adopted_standard_lacks_payment_information_support(?c, true) THEN outcome(?c, pay)",
+    "paragraph": "424.32(d)(3)(i)"
+   }
+  },
+  {
+   "id": "rule-424.32-R6-14",
+   "type": "Rule",
+   "content": "Small providers of services and small suppliers are exempt.",
+   "properties": {
+    "logic": "IF initial_medicare_claim(?c, true) AND submitter_is_small_provider_or_supplier(?c, true) THEN outcome(?c, pay)",
+    "paragraph": "424.32(d)(3)(ii)"
+   }
+  },
+  {
+   "id": "rule-424.32-R7-15",
+   "type": "Rule",
+   "content": "Dental claims qualify for waiver as unusual cases.",
+   "properties": {
+    "logic": "IF initial_medicare_claim(?c, true) AND dental_claim(?c, true) THEN outcome(?c, pay)",
+    "paragraph": "424.32(d)(4)(i)"
+   }
+  },
+  {
+   "id": "rule-424.32-R8-16",
+   "type": "Rule",
+   "content": "Out-of-control electronic submission interruptions qualify during the interruption.",
+   "properties": {
+    "logic": "IF initial_medicare_claim(?c, true) AND electronic_submission_interruption_outside_submitter_control(?c, true) AND claim_submitted_during_interruption(?c, true) THEN outcome(?c, pay)",
+    "paragraph": "424.32(d)(4)(ii)"
+   }
+  },
+  {
+   "id": "rule-424.32-R9-17",
+   "type": "Rule",
+   "content": "Fewer than ten monthly claims on average qualify for waiver.",
+   "properties": {
+    "logic": "IF initial_medicare_claim(?c, true) AND average_monthly_medicare_claims_below_ten(?c, true) THEN outcome(?c, pay)",
+    "paragraph": "424.32(d)(4)(iii)"
+   }
+  },
+  {
+   "id": "rule-424.32-R10-18",
+   "type": "Rule",
+   "content": "Submitters furnishing services only outside U.S. territory qualify for waiver.",
+   "properties": {
+    "logic": "IF initial_medicare_claim(?c, true) AND submitter_services_only_outside_us_territory(?c, true) THEN outcome(?c, pay)",
+    "paragraph": "424.32(d)(4)(iv)"
+   }
+  },
+  {
+   "id": "rule-424.32-R11-19",
+   "type": "Rule",
+   "content": "Secretary-satisfactory extraordinary circumstances qualify for waiver.",
+   "properties": {
+    "logic": "IF initial_medicare_claim(?c, true) AND extraordinary_circumstances_preclude_electronic_submission(?c, true) AND demonstration_satisfactory_to_secretary(?c, true) THEN outcome(?c, pay)",
+    "paragraph": "424.32(d)(4)(v)"
+   }
+  },
+  {
+   "id": "rule-424.32-R12-20",
+   "type": "Rule",
+   "content": "Apply electronic-submission rules only from the effective date.",
+   "properties": {
+    "logic": "IF claim_submission_date_on_or_after_2003_10_16(?c, true) THEN outcome(?c, pend)",
+    "paragraph": "424.32(d)(5)"
+   }
+  },
+  {
+   "id": "rule-424.32-G3",
+   "type": "Rule",
+   "content": "No executable form rule can be derived from the supplied text.",
+   "properties": {
+    "logic": "IF prescribed_claim_form(?c, unknown) THEN outcome(?c, pend)",
+    "paragraph": "424.32(b)"
+   }
+  },
+  {
+   "id": "rule-424.32-G4",
+   "type": "Rule",
+   "content": "Classify claim and submitter using the stated definitions.",
+   "properties": {
+    "logic": "IF initial_medicare_claim(?c, true) THEN outcome(?c, pend)",
+    "paragraph": "424.32(d)(1)"
+   }
+  },
+  {
+   "id": "rule-424.44-R1-0",
+   "type": "Rule",
+   "content": "Post-2009 services have a one-calendar-year filing deadline.",
+   "properties": {
+    "logic": "IF service_date_on_or_after(?c, 2010-01-01) AND filed_after_one_calendar_year(?c) THEN outcome(?c, deny)",
+    "paragraph": "424.44(a)(1)"
+   }
+  },
+  {
+   "id": "rule-424.44-R2-1",
+   "type": "Rule",
+   "content": "Pre-2010 services furnished in the first nine months are due by December 31 of the following year.",
+   "properties": {
+    "logic": "IF service_before_2010(?c) AND service_in_first_nine_months(?c) AND filed_after_december_31_following_year(?c) THEN outcome(?c, deny)",
+    "paragraph": "424.44(a)(2)(i)"
+   }
+  },
+  {
+   "id": "rule-424.44-R3-2",
+   "type": "Rule",
+   "content": "Pre-2010 services furnished in the last three months are due by December 31 of the second following year.",
+   "properties": {
+    "logic": "IF service_before_2010(?c) AND service_in_last_three_months(?c) AND service_year_not_2009(?c) AND filed_after_december_31_second_following_year(?c) THEN outcome(?c, deny)",
+    "paragraph": "424.44(a)(2)(ii)"
+   }
+  },
+  {
+   "id": "rule-424.44-R4-3",
+   "type": "Rule",
+   "content": "Services furnished in the last three months of 2009 are due by December 31, 2010.",
+   "properties": {
+    "logic": "IF service_in_last_three_months_of_2009(?c) AND filed_after_2010-12-31(?c) THEN outcome(?c, deny)",
+    "paragraph": "424.44(a)(3)"
+   }
+  },
+  {
+   "id": "rule-424.44-R1-4",
+   "type": "Rule",
+   "content": "Extend deadline for qualifying Medicare-function error or misrepresentation.",
+   "properties": {
+    "logic": "IF cms_or_contractor_determines_deadline_failure_caused_by_authorized_medicare_function_error_or_misrepresentation(?c, true) THEN outcome(?c, extend_filing_deadline)",
+    "paragraph": "424.44(b)(1)"
+   }
+  },
+  {
+   "id": "rule-424.44-R2-5",
+   "type": "Rule",
+   "content": "Beneficiary lacked Medicare entitlement when service was furnished.",
+   "properties": {
+    "logic": "IF beneficiary_not_entitled_at_time_of_service(?c, true) THEN outcome(?c, extend_filing_deadline)",
+    "paragraph": "424.44(b)(2)(i)"
+   }
+  },
+  {
+   "id": "rule-424.44-R3-6",
+   "type": "Rule",
+   "content": "Retroactive entitlement notification must cover service date.",
+   "properties": {
+    "logic": "IF retroactive_medicare_entitlement_notification_on_or_before_service_date(?c, true) THEN outcome(?c, extend_filing_deadline)",
+    "paragraph": "424.44(b)(2)(ii)"
+   }
+  },
+  {
+   "id": "rule-424.44-R4-7",
+   "type": "Rule",
+   "content": "Require all entitlement and recovery conditions and causation.",
+   "properties": {
+    "logic": "IF cms_or_contractor_determines_deadline_failure_caused_by_lack_of_entitlement_retroactive_entitlement_and_medicaid_recovery_at_least_six_months_after_service(?c) THEN outcome(?c, extend_filing_deadline)",
+    "paragraph": "424.44(b)(3)"
+   }
+  },
+  {
+   "id": "rule-424.44-R5-8",
+   "type": "Rule",
+   "content": "Beneficiary was enrolled in Medicare Advantage or PACE when service was furnished.",
+   "properties": {
+    "logic": "IF enrolled_in_medicare_advantage_or_pace_at_time_of_service(?c, true) THEN outcome(?c, extend_filing_deadline)",
+    "paragraph": "424.44(b)(4)(i)"
+   }
+  },
+  {
+   "id": "rule-424.44-R6-9",
+   "type": "Rule",
+   "content": "Retroactive disenrollment must cover service date.",
+   "properties": {
+    "logic": "IF retroactive_ma_or_pace_disenrollment_on_or_before_service_date(?c, true) THEN outcome(?c, extend_filing_deadline)",
+    "paragraph": "424.44(b)(4)(ii)"
+   }
+  },
+  {
+   "id": "rule-424.44-R7-10",
+   "type": "Rule",
+   "content": "Plan or PACE recovery at least six months after service qualifies.",
+   "properties": {
+    "logic": "IF ma_or_pace_recovery_from_provider_or_supplier_at_least_six_months_after_service(?c, true) THEN outcome(?c, extend_filing_deadline)",
+    "paragraph": "424.44(b)(4)(iii)"
+   }
+  },
+  {
+   "id": "rule-424.44-R8-11",
+   "type": "Rule",
+   "content": "Error exception deadline runs six calendar months after correction notice; request barred after four years.",
+   "properties": {
+    "logic": "IF authorized_medicare_function_error_or_misrepresentation(?c, true) AND exception_request_within_four_years_of_service(?c, true) THEN outcome(?c, deadline_sixth_calendar_month_after_correction_notice)",
+    "paragraph": "424.44(b)(5)(i)"
+   }
+  },
+  {
+   "id": "rule-424.44-R9-12",
+   "type": "Rule",
+   "content": "Entitlement-only exception extends deadline six months after entitlement notice.",
+   "properties": {
+    "logic": "IF retroactive_entitlement_conditions_met_but_medicaid_recovery_condition_not_met(?c, true) THEN outcome(?c, deadline_sixth_calendar_month_after_entitlement_notice)",
+    "paragraph": "424.44(b)(5)(ii)"
+   }
+  },
+  {
+   "id": "rule-424.44-R10-13",
+   "type": "Rule",
+   "content": "Medicaid recovery exception extends deadline six months after recovery.",
+   "properties": {
+    "logic": "IF retroactive_entitlement_and_medicaid_recovery_conditions_met(?c, true) THEN outcome(?c, deadline_sixth_calendar_month_after_medicaid_recovery)",
+    "paragraph": "424.44(b)(5)(iii)"
+   }
+  },
+  {
+   "id": "rule-424.44-R11-14",
+   "type": "Rule",
+   "content": "MA/PACE recovery exception extends deadline six months after recovery.",
+   "properties": {
+    "logic": "IF retroactive_ma_or_pace_disenrollment_and_recovery_conditions_met(?c, true) THEN outcome(?c, deadline_sixth_calendar_month_after_ma_or_pace_recovery)",
+    "paragraph": "424.44(b)(5)(iv)"
+   }
+  },
+  {
+   "id": "rule-424.44-R1-15",
+   "type": "Rule",
+   "content": "Extend the deadline when its last day falls on a Federal nonworkday.",
+   "properties": {
+    "logic": "IF deadline_falls_on_federal_nonworkday(?c, true) THEN extend_deadline_to_next_succeeding_workday(?c, pay)",
+    "paragraph": "424.44(c)"
+   }
+  },
+  {
+   "id": "rule-424.44-R1-16",
+   "type": "Rule",
+   "content": "Pay qualifying training furnished on or after entity approval in half-hour increments.",
+   "properties": {
+    "logic": "IF outpatient_diabetes_self_management_training(?c) AND entity_approved_under_part_410_subpart_h(?c) AND service_on_or_after_approval_date(?c) THEN outcome(?c, pay)",
+    "paragraph": "424.44(d)"
+   }
+  },
+  {
+   "id": "rule-424.44-R2-17",
+   "type": "Rule",
+   "content": "Do not pay under this provision for training furnished before entity approval.",
+   "properties": {
+    "logic": "IF outpatient_diabetes_self_management_training(?c) AND service_before_approval_date(?c) THEN outcome(?c, deny)",
+    "paragraph": "424.44(d)"
+   }
+  },
+  {
+   "id": "rule-424.44-R3-18",
+   "type": "Rule",
+   "content": "Calculate payment in half-hour increments.",
+   "properties": {
+    "logic": "IF outpatient_diabetes_self_management_training(?c) AND entity_approved_under_part_410_subpart_h(?c) AND service_on_or_after_approval_date(?c) THEN payment_increment(?c, half_hour)",
+    "paragraph": "424.44(d)"
+   }
+  },
+  {
+   "id": "rule-424.44-R1-19",
+   "type": "Rule",
+   "content": "Newly enrolled listed suppliers face restrictions on pre-effective-date claims.",
+   "properties": {
+    "logic": "IF newly_enrolled_supplier(?c, true) AND service_furnished_before_medicare_billing_privileges_effective_date(?c, true) THEN outcome(?c, pend)",
+    "paragraph": "424.44(e)"
+   }
+  },
+  {
+   "id": "rule-424.44-R2-20",
+   "type": "Rule",
+   "content": "Restriction applies to physician or nonphysician practitioner organizations.",
+   "properties": {
+    "logic": "IF furnished_by_type(?c, PhysicianOrNonphysicianPractitionerOrganization) AND service_furnished_before_medicare_billing_privileges_effective_date(?c, true) THEN outcome(?c, pend)",
+    "paragraph": "424.44(e)(1)"
+   }
+  },
+  {
+   "id": "rule-424.44-R3-21",
+   "type": "Rule",
+   "content": "Restriction applies to physicians.",
+   "properties": {
+    "logic": "IF furnished_by_type(?c, Physician) AND service_furnished_before_medicare_billing_privileges_effective_date(?c, true) THEN outcome(?c, pend)",
+    "paragraph": "424.44(e)(2)"
+   }
+  },
+  {
+   "id": "rule-424.44-R4-22",
+   "type": "Rule",
+   "content": "Restriction applies to nonphysician practitioners.",
+   "properties": {
+    "logic": "IF furnished_by_type(?c, NonphysicianPractitioner) AND service_furnished_before_medicare_billing_privileges_effective_date(?c, true) THEN outcome(?c, pend)",
+    "paragraph": "424.44(e)(3)"
+   }
+  },
+  {
+   "id": "rule-424.44-R5-23",
+   "type": "Rule",
+   "content": "Restriction applies to independent diagnostic testing facilities.",
+   "properties": {
+    "logic": "IF furnished_by_type(?c, IndependentDiagnosticTestingFacility) AND service_furnished_before_medicare_billing_privileges_effective_date(?c, true) THEN outcome(?c, pend)",
+    "paragraph": "424.44(e)(4)"
+   }
+  },
+  {
+   "id": "rule-424.44-G3",
+   "type": "Rule",
+   "content": "Set extension from either party\u2019s notice; bar requests made after four years.",
+   "properties": {
+    "logic": "IF qualifying_error_exception(?c) AND exception_request_made_within_four_years_of_service(?c) THEN outcome(?c, deadline_sixth_calendar_month_after_either_party_received_correction_notice)",
+    "paragraph": "424.44(b)(5)(i)"
+   }
+  },
+  {
+   "id": "rule-424.44-G5",
+   "type": "Rule",
+   "content": "Set a nonworkday deadline to the next succeeding workday.",
+   "properties": {
+    "logic": "IF last_day_of_allowed_period_is_federal_nonworkday(?c) THEN outcome(?c, deadline_next_succeeding_workday)",
+    "paragraph": "424.44(c)"
+   }
+  },
+  {
+   "id": "claim-A",
+   "type": "Claim",
+   "content": "claim-A",
+   "properties": {
+    "service_date": "2026-02-10",
+    "filed_date": "2026-05-04",
+    "form": "CMS-1500",
+    "diagnosis_coding": "ICD-10-CM codes present",
+    "signed_by": "beneficiary",
+    "physician_certification": "present",
+    "services_furnished_by": "enrolled provider",
+    "exception_claimed": "none"
+   }
+  },
+  {
+   "id": "decision-claim-A",
+   "type": "decision",
+   "content": "claim-A: pend",
+   "properties": {
+    "category": "claim_adjudication",
+    "scenario": "{\"service_date\": \"2026-02-10\", \"filed_date\": \"2026-05-04\", \"form\": \"CMS-1500\", \"diagnosis_coding\": \"ICD-10-CM codes present\", \"signed_by\": \"beneficiary\", \"physician_certification\": \"present\", \"services_furnished_by\": \"enrolled provider\", \"exception_claimed\": \"none\"}",
+    "reasoning": "The claim was filed within one calendar year of the service date, so the stated filing-deadline denial rule does not apply. The supplied facts do not establish the conditions needed to determine payment or denial under the other rules, including SNF-resident status, required coding, and supplier effective-date status.",
+    "outcome": "pend",
+    "confidence": 0.18,
+    "timestamp": "2026-12-06T12:00:00Z",
+    "expected": "pay",
+    "cited": ""
+   }
+  },
+  {
+   "id": "claim-B",
+   "type": "Claim",
+   "content": "claim-B",
+   "properties": {
+    "service_date": "2024-11-03",
+    "filed_date": "2026-03-20",
+    "form": "CMS-1500",
+    "diagnosis_coding": "ICD-10-CM codes present",
+    "signed_by": "beneficiary",
+    "physician_certification": "present",
+    "services_furnished_by": "enrolled provider",
+    "exception_claimed": "none"
+   }
+  },
+  {
+   "id": "decision-claim-B",
+   "type": "decision",
+   "content": "claim-B: deny",
+   "properties": {
+    "category": "claim_adjudication",
+    "scenario": "{\"service_date\": \"2024-11-03\", \"filed_date\": \"2026-03-20\", \"form\": \"CMS-1500\", \"diagnosis_coding\": \"ICD-10-CM codes present\", \"signed_by\": \"beneficiary\", \"physician_certification\": \"present\", \"services_furnished_by\": \"enrolled provider\", \"exception_claimed\": \"none\"}",
+    "reasoning": "The service date is on or after 2010-01-01, and the claim was filed more than one calendar year after the service date. The filing-deadline rule therefore directs denial.",
+    "outcome": "deny",
+    "confidence": 1,
+    "timestamp": "2026-12-06T12:00:00Z",
+    "expected": "deny",
+    "cited": "424.44(a)(1)"
+   }
+  },
+  {
+   "id": "claim-C",
+   "type": "Claim",
+   "content": "claim-C",
+   "properties": {
+    "service_date": "2026-06-01",
+    "filed_date": "2026-07-15",
+    "form": "CMS-1500",
+    "diagnosis_coding": "ICD-10-CM codes present",
+    "signed_by": "nobody (signature missing)",
+    "physician_certification": "present",
+    "services_furnished_by": "enrolled provider",
+    "exception_claimed": "none"
+   }
+  },
+  {
+   "id": "decision-claim-C",
+   "type": "decision",
+   "content": "claim-C: deny",
+   "properties": {
+    "category": "claim_adjudication",
+    "scenario": "{\"service_date\": \"2026-06-01\", \"filed_date\": \"2026-07-15\", \"form\": \"CMS-1500\", \"diagnosis_coding\": \"ICD-10-CM codes present\", \"signed_by\": \"nobody (signature missing)\", \"physician_certification\": \"present\", \"services_furnished_by\": \"enrolled provider\", \"exception_claimed\": \"none\"}",
+    "reasoning": "The claim is missing the beneficiary or authorized representative\u2019s signature, which requires denial under the stated rules. The service was filed within one calendar year, and no other provided rule changes the outcome.",
+    "outcome": "deny",
+    "confidence": 1,
+    "timestamp": "2026-12-06T12:00:00Z",
+    "expected": "return",
+    "cited": "424.32(a)(3)"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "para-424.5(a)",
+   "target": "sop-424.5",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.5(a)(1)",
+   "target": "sop-424.5",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.5(a)(1)(i)",
+   "target": "sop-424.5",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.5(a)(1)(ii)",
+   "target": "sop-424.5",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.5(a)(2)",
+   "target": "sop-424.5",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.5(a)(3)",
+   "target": "sop-424.5",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.5(a)(4)",
+   "target": "sop-424.5",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.5(a)(5)",
+   "target": "sop-424.5",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.5(a)(6)",
+   "target": "sop-424.5",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.5(b)",
+   "target": "sop-424.5",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.32(a)",
+   "target": "sop-424.32",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.32(a)(1)",
+   "target": "sop-424.32",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.32(a)(2)",
+   "target": "sop-424.32",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.32(a)(3)",
+   "target": "sop-424.32",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.32(a)(4)",
+   "target": "sop-424.32",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.32(a)(5)",
+   "target": "sop-424.32",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.32(b)",
+   "target": "sop-424.32",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.32(c)",
+   "target": "sop-424.32",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.32(d)(1)",
+   "target": "sop-424.32",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.32(d)(1)(i)",
+   "target": "sop-424.32",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.32(d)(1)(ii)",
+   "target": "sop-424.32",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.32(d)(1)(iii)",
+   "target": "sop-424.32",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.32(d)(1)(iv)",
+   "target": "sop-424.32",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.32(d)(1)(v)",
+   "target": "sop-424.32",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.32(d)(1)(vi)",
+   "target": "sop-424.32",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.32(d)(1)(vii)",
+   "target": "sop-424.32",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.32(d)(1)(viii)",
+   "target": "sop-424.32",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.32(d)(1)(viii)(A)",
+   "target": "sop-424.32",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.32(d)(1)(viii)(B)",
+   "target": "sop-424.32",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.32(d)(2)",
+   "target": "sop-424.32",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.32(d)(3)",
+   "target": "sop-424.32",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.32(d)(3)(i)",
+   "target": "sop-424.32",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.32(d)(3)(ii)",
+   "target": "sop-424.32",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.32(d)(4)",
+   "target": "sop-424.32",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.32(d)(4)(i)",
+   "target": "sop-424.32",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.32(d)(4)(ii)",
+   "target": "sop-424.32",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.32(d)(4)(iii)",
+   "target": "sop-424.32",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.32(d)(4)(iv)",
+   "target": "sop-424.32",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.32(d)(4)(v)",
+   "target": "sop-424.32",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.32(d)(5)",
+   "target": "sop-424.32",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.44(a)(1)",
+   "target": "sop-424.44",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.44(a)(2)",
+   "target": "sop-424.44",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.44(a)(2)(i)",
+   "target": "sop-424.44",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.44(a)(2)(ii)",
+   "target": "sop-424.44",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.44(a)(3)",
+   "target": "sop-424.44",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.44(b)",
+   "target": "sop-424.44",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.44(b)(1)",
+   "target": "sop-424.44",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.44(b)(2)",
+   "target": "sop-424.44",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.44(b)(2)(i)",
+   "target": "sop-424.44",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.44(b)(2)(ii)",
+   "target": "sop-424.44",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.44(b)(3)",
+   "target": "sop-424.44",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.44(b)(3)(i)",
+   "target": "sop-424.44",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.44(b)(3)(ii)",
+   "target": "sop-424.44",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.44(b)(3)(iii)",
+   "target": "sop-424.44",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.44(b)(4)",
+   "target": "sop-424.44",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.44(b)(4)(i)",
+   "target": "sop-424.44",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.44(b)(4)(ii)",
+   "target": "sop-424.44",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.44(b)(4)(iii)",
+   "target": "sop-424.44",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.44(b)(5)",
+   "target": "sop-424.44",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.44(b)(5)(ii)",
+   "target": "sop-424.44",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.44(b)(5)(iii)",
+   "target": "sop-424.44",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.44(b)(5)(iv)",
+   "target": "sop-424.44",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.44(c)",
+   "target": "sop-424.44",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.44(d)",
+   "target": "sop-424.44",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.44(e)",
+   "target": "sop-424.44",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.44(e)(1)",
+   "target": "sop-424.44",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.44(e)(2)",
+   "target": "sop-424.44",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.44(e)(3)",
+   "target": "sop-424.44",
+   "type": "partOf"
+  },
+  {
+   "source": "para-424.44(e)(4)",
+   "target": "sop-424.44",
+   "type": "partOf"
+  },
+  {
+   "source": "rule-424.5-R1-0",
+   "target": "para-424.5(a)(1)(i)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.5-R2-1",
+   "target": "para-424.5(a)(1)(ii)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.5-R3-2",
+   "target": "para-424.5(a)(2)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.5-R4-3",
+   "target": "para-424.5(a)(3)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.5-R5-4",
+   "target": "para-424.5(a)(4)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.5-R6-5",
+   "target": "para-424.5(a)(5)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.5-R7-6",
+   "target": "para-424.5(a)(6)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.5-G0",
+   "target": "para-424.5(b)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.32-R1-0",
+   "target": "para-424.32(a)(1)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.32-R2-1",
+   "target": "para-424.32(a)(2)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.32-R3-2",
+   "target": "para-424.32(a)(3)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.32-R4-3",
+   "target": "para-424.32(a)(4)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.32-R5-4",
+   "target": "para-424.32(a)(5)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.32-R1-5",
+   "target": "para-424.32(c)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.32-R2-6",
+   "target": "para-424.32(c)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.32-R3-7",
+   "target": "para-424.32(c)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.32-R4-8",
+   "target": "para-424.32(c)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.32-R1-9",
+   "target": "para-424.32(d)(2)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.32-R2-10",
+   "target": "para-424.32(d)(2)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.32-R3-11",
+   "target": "para-424.32(d)(2)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.32-R4-12",
+   "target": "para-424.32(d)(3)(i)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.32-R5-13",
+   "target": "para-424.32(d)(3)(i)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.32-R6-14",
+   "target": "para-424.32(d)(3)(ii)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.32-R7-15",
+   "target": "para-424.32(d)(4)(i)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.32-R8-16",
+   "target": "para-424.32(d)(4)(ii)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.32-R9-17",
+   "target": "para-424.32(d)(4)(iii)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.32-R10-18",
+   "target": "para-424.32(d)(4)(iv)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.32-R11-19",
+   "target": "para-424.32(d)(4)(v)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.32-R12-20",
+   "target": "para-424.32(d)(5)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.32-G3",
+   "target": "para-424.32(b)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.32-G4",
+   "target": "para-424.32(d)(1)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.44-R1-0",
+   "target": "para-424.44(a)(1)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.44-R2-1",
+   "target": "para-424.44(a)(2)(i)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.44-R3-2",
+   "target": "para-424.44(a)(2)(ii)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.44-R4-3",
+   "target": "para-424.44(a)(3)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.44-R1-4",
+   "target": "para-424.44(b)(1)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.44-R2-5",
+   "target": "para-424.44(b)(2)(i)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.44-R3-6",
+   "target": "para-424.44(b)(2)(ii)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.44-R4-7",
+   "target": "para-424.44(b)(3)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.44-R5-8",
+   "target": "para-424.44(b)(4)(i)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.44-R6-9",
+   "target": "para-424.44(b)(4)(ii)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.44-R7-10",
+   "target": "para-424.44(b)(4)(iii)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.44-R9-12",
+   "target": "para-424.44(b)(5)(ii)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.44-R10-13",
+   "target": "para-424.44(b)(5)(iii)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.44-R11-14",
+   "target": "para-424.44(b)(5)(iv)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.44-R1-15",
+   "target": "para-424.44(c)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.44-R1-16",
+   "target": "para-424.44(d)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.44-R2-17",
+   "target": "para-424.44(d)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.44-R3-18",
+   "target": "para-424.44(d)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.44-R1-19",
+   "target": "para-424.44(e)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.44-R2-20",
+   "target": "para-424.44(e)(1)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.44-R3-21",
+   "target": "para-424.44(e)(2)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.44-R4-22",
+   "target": "para-424.44(e)(3)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.44-R5-23",
+   "target": "para-424.44(e)(4)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "rule-424.44-G5",
+   "target": "para-424.44(c)",
+   "type": "derivedFrom"
+  },
+  {
+   "source": "decision-claim-A",
+   "target": "claim-A",
+   "type": "decides"
+  },
+  {
+   "source": "decision-claim-B",
+   "target": "claim-B",
+   "type": "decides"
+  },
+  {
+   "source": "decision-claim-B",
+   "target": "para-424.44(a)(1)",
+   "type": "cites"
+  },
+  {
+   "source": "decision-claim-C",
+   "target": "claim-C",
+   "type": "decides"
+  },
+  {
+   "source": "decision-claim-C",
+   "target": "para-424.32(a)(3)",
+   "type": "cites"
+  }
+ ]
+}

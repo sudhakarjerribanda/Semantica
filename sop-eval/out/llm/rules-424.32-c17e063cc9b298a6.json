@@ -1,0 +1,25 @@
+{
+  "tag": "rules-424.32",
+  "model": "gpt-6-luna-classic",
+  "usage": {
+    "prompt_tokens": 1585,
+    "completion_tokens": 999,
+    "total_tokens": 2584,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1582,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "latency_ms": 8337,
+  "content": "{\"rules\":[{\"id\":\"R1\",\"paragraph\":\"424.32(a)(1)\",\"summary\":\"File claims with the appropriate intermediary or carrier using a CMS-prescribed form and instructions.\",\"logic\":\"IF cms_form_used(?c, false) OR filed_with_appropriate_intermediary_or_carrier(?c, false) OR cms_instructions_followed(?c, false) THEN outcome(?c, deny)\"},{\"id\":\"R2\",\"paragraph\":\"424.32(a)(2)\",\"summary\":\"Include ICD-9-CM diagnostic coding for physician, clinical psychologist, or clinical social worker services.\",\"logic\":\"IF service_type(?c, physician_or_clinical_psychologist_or_clinical_social_worker) AND icd9_cm_diagnostic_coding_included(?c, false) THEN outcome(?c, deny)\"},{\"id\":\"R3\",\"paragraph\":\"424.32(a)(3)\",\"summary\":\"The beneficiary or an authorized representative must sign the claim.\",\"logic\":\"IF signed_by_beneficiary_or_authorized_representative(?c, false) THEN outcome(?c, deny)\"},{\"id\":\"R4\",\"paragraph\":\"424.32(a)(4)\",\"summary\":\"File the claim within the applicable \u00a7 424.44 time limit.\",\"logic\":\"IF filed_within_section_424_44_time_limit(?c, false) THEN outcome(?c, deny)\"},{\"id\":\"R5\",\"paragraph\":\"424.32(a)(5)\",\"summary\":\"Part B SNF-resident claims require the SNF Medicare number and appropriate HCPCS coding.\",\"logic\":\"IF part_b_claim_for_snf_resident(?c, true) AND (snf_medicare_provider_number_included(?c, false) OR appropriate_hcpcs_coding_included(?c, false)) THEN outcome(?c, deny)\"},{\"id\":\"R6\",\"paragraph\":\"424.32(viii)(2)\",\"summary\":\"Covered initial Medicare claims must be electronic, except where a statutory waiver applies.\",\"logic\":\"IF initial_medicare_claim(?c, true) AND submitted_on_or_after(?c, 2003_10_16) AND electronic_claim(?c, false) AND no_electronic_submission_waiver_applies(?c, true) THEN outcome(?c, deny)\"},{\"id\":\"R7\",\"paragraph\":\"424.32(viii)(3)(i)\",\"summary\":\"Waive electronic filing if no electronic submission method exists, including beneficiary claims or unsupported information.\",\"logic\":\"IF initial_medicare_claim(?c, true) AND no_electronic_submission_method_available(?c, true) THEN electronic_submission_requirement_waived(?c, true)\"},{\"id\":\"R8\",\"paragraph\":\"424.32(viii)(3)(ii)\",\"summary\":\"Waive electronic filing for small providers or suppliers meeting the employee thresholds.\",\"logic\":\"IF initial_medicare_claim(?c, true) AND small_provider_or_supplier(?c, true) THEN electronic_submission_requirement_waived(?c, true)\"},{\"id\":\"R9\",\"paragraph\":\"424.32(viii)(4)(i)\",\"summary\":\"Dental claims qualify for an unusual-case electronic-filing waiver.\",\"logic\":\"IF initial_medicare_claim(?c, true) AND dental_claim(?c, true) THEN electronic_submission_requirement_waived(?c, true)\"},{\"id\":\"R10\",\"paragraph\":\"424.32(viii)(4)(ii)\",\"summary\":\"Waive electronic filing during an uncontrollable electronic-submission service interruption.\",\"logic\":\"IF initial_medicare_claim(?c, true) AND uncontrollable_electronic_submission_interruption(?c, true) THEN electronic_submission_requirement_waived_for_interruption_period(?c, true)\"},{\"id\":\"R11\",\"paragraph\":\"424.32(viii)(4)(iii)\",\"summary\":\"Claims submitters averaging fewer than ten Medicare claims monthly qualify for a waiver.\",\"logic\":\"IF initial_medicare_claim(?c, true) AND average_monthly_medicare_claims_below(?c, 10) THEN electronic_submission_requirement_waived(?c, true)\"},{\"id\":\"R12\",\"paragraph\":\"424.32(viii)(4)(iv)\",\"summary\":\"Entities furnishing services only outside U.S. territory qualify for a waiver.\",\"logic\":\"IF initial_medicare_claim(?c, true) AND services_furnished_only_outside_us_territory(?c, true) THEN electronic_submission_requirement_waived(?c, true)\"},{\"id\":\"R13\",\"paragraph\":\"424.32(viii)(4)(v)\",\"summary\":\"Other demonstrated extraordinary circumstances may qualify for a Secretary-approved waiver.\",\"logic\":\"IF initial_medicare_claim(?c, true) AND extraordinary_circumstances_demonstrated(?c, true) AND secretary_approves_waiver(?c, true) THEN electronic_submission_requirement_waived(?c, true)\"}]}",
+  "prompt_chars": 5684
+}

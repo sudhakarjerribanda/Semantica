@@ -1,0 +1,26 @@
+{
+  "tag": "elephant-424.44(d)",
+  "endpoint": "https://text.pollinations.ai/openai",
+  "model": "gpt-6-luna-classic",
+  "usage": {
+    "prompt_tokens": 927,
+    "completion_tokens": 329,
+    "total_tokens": 1256,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "latency_ms": 6043,
+  "content": "{\n  \"classes\": [\n    {\"name\": \"Service\", \"parent\": null},\n    {\"name\": \"Entity\", \"parent\": null}\n  ],\n  \"properties\": [\n    {\"name\": \"hasService\", \"type\": \"object\", \"domain\": [\"Claim\"], \"range\": [\"Service\"]},\n    {\"name\": \"furnishedBy\", \"type\": \"object\", \"domain\": [\"Service\"], \"range\": [\"Entity\"]}\n  ],\n  \"rules\": [\n    {\"id\": \"R1\", \"paragraph\": \"424.44(d)\", \"summary\": \"Pay qualifying training furnished on or after entity approval in half-hour increments.\", \"logic\": \"IF outpatient_diabetes_self_management_training(?c) AND entity_approved_under_part_410_subpart_h(?c) AND service_on_or_after_approval_date(?c) THEN outcome(?c, pay)\"},\n    {\"id\": \"R2\", \"paragraph\": \"424.44(d)\", \"summary\": \"Do not pay under this provision for training furnished before entity approval.\", \"logic\": \"IF outpatient_diabetes_self_management_training(?c) AND service_before_approval_date(?c) THEN outcome(?c, deny)\"},\n    {\"id\": \"R3\", \"paragraph\": \"424.44(d)\", \"summary\": \"Calculate payment in half-hour increments.\", \"logic\": \"IF outpatient_diabetes_self_management_training(?c) AND entity_approved_under_part_410_subpart_h(?c) AND service_on_or_after_approval_date(?c) THEN payment_increment(?c, half_hour)\"}\n  ]\n}",
+  "prompt_chars": 3000
+}

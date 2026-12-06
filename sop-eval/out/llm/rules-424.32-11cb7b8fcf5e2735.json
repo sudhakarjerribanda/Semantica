@@ -1,0 +1,26 @@
+{
+  "tag": "rules-424.32",
+  "endpoint": "https://text.pollinations.ai/openai",
+  "model": "gpt-6-luna-classic",
+  "usage": {
+    "prompt_tokens": 1618,
+    "completion_tokens": 1063,
+    "total_tokens": 2681,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1615,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "latency_ms": 8804,
+  "content": "{\"rules\":[{\"id\":\"R1\",\"paragraph\":\"424.32(a)(1)\",\"summary\":\"File the claim with the appropriate intermediary or carrier on a CMS-prescribed form, following CMS instructions.\",\"logic\":\"IF claim_filed(?c, true) AND filed_with_appropriate_intermediary_or_carrier(?c, true) AND cms_prescribed_form_used(?c, true) AND cms_instructions_followed(?c, true) THEN outcome(?c, pay)\"},{\"id\":\"R2\",\"paragraph\":\"424.32(a)(2)\",\"summary\":\"Physician, clinical psychologist, and clinical social worker service claims require appropriate ICD-9-CM diagnostic coding.\",\"logic\":\"IF claim_includes_service(?c, physician_or_clinical_psychologist_or_clinical_social_worker) AND appropriate_icd9_cm_diagnostic_coding(?c, false) THEN outcome(?c, return)\"},{\"id\":\"R3\",\"paragraph\":\"424.32(a)(3)\",\"summary\":\"The beneficiary or an authorized representative must sign the claim.\",\"logic\":\"IF signed_by_beneficiary_or_authorized_representative(?c, false) THEN outcome(?c, return)\"},{\"id\":\"R4\",\"paragraph\":\"424.32(a)(4)\",\"summary\":\"File the claim within the time limits specified in \u00a7 424.44.\",\"logic\":\"IF filed_within_section_424_44_time_limits(?c, false) THEN outcome(?c, deny)\"},{\"id\":\"R5\",\"paragraph\":\"424.32(a)(5)\",\"summary\":\"Part B claims for SNF residents require the SNF Medicare provider number and appropriate HCPCS coding.\",\"logic\":\"IF part_b_claim_for_snf_resident(?c, true) AND (snf_medicare_provider_number_included(?c, false) OR appropriate_hcpcs_coding_included(?c, false)) THEN outcome(?c, return)\"},{\"id\":\"R6\",\"paragraph\":\"424.32(d)(2)\",\"summary\":\"Initial Part A or B claims must be electronic unless an exception or waiver applies; adjustments and appeals are excluded.\",\"logic\":\"IF initial_part_a_or_b_claim(?c, true) AND submitted_electronically(?c, false) AND electronic_submission_exception_or_waiver(?c, false) THEN outcome(?c, return)\"},{\"id\":\"R7\",\"paragraph\":\"424.32(d)(3)(i)\",\"summary\":\"Waive electronic filing when no submission method is available or the adopted standard cannot support required payment information.\",\"logic\":\"IF initial_medicare_claim(?c, true) AND no_electronic_submission_method_or_standard_support(?c, true) THEN outcome(?c, pay)\"},{\"id\":\"R8\",\"paragraph\":\"424.32(d)(3)(ii)\",\"summary\":\"Waive electronic filing for claims submitted by a small provider of services or small supplier.\",\"logic\":\"IF initial_medicare_claim(?c, true) AND submitter_is_small_provider_or_supplier(?c, true) THEN outcome(?c, pay)\"},{\"id\":\"R9\",\"paragraph\":\"424.32(d)(4)(i)\",\"summary\":\"Dental claims are an unusual case eligible for waiver of electronic filing.\",\"logic\":\"IF initial_medicare_claim(?c, true) AND dental_claim(?c, true) THEN outcome(?c, pay)\"},{\"id\":\"R10\",\"paragraph\":\"424.32(d)(4)(ii)\",\"summary\":\"Waive electronic filing during an uncontrollable interruption in the electronic submission mode.\",\"logic\":\"IF initial_medicare_claim(?c, true) AND electronic_submission_interruption_outside_submitter_control(?c, true) AND claim_submitted_during_interruption(?c, true) THEN outcome(?c, pay)\"},{\"id\":\"R11\",\"paragraph\":\"424.32(d)(4)(iii)\",\"summary\":\"Claims are eligible for waiver if the submitter averages fewer than 10 Medicare claims monthly.\",\"logic\":\"IF initial_medicare_claim(?c, true) AND submitter_monthly_medicare_claim_average_below_10(?c, true) THEN outcome(?c, pay)\"},{\"id\":\"R12\",\"paragraph\":\"424.32(d)(4)(iv)\",\"summary\":\"Waive electronic filing when the submitter furnishes services only outside U.S. territory.\",\"logic\":\"IF initial_medicare_claim(?c, true) AND submitter_services_only_outside_us_territory(?c, true) THEN outcome(?c, pay)\"},{\"id\":\"R13\",\"paragraph\":\"424.32(d)(4)(v)\",\"summary\":\"Waive electronic filing upon satisfactory demonstration of other extraordinary circumstances precluding electronic submission.\",\"logic\":\"IF initial_medicare_claim(?c, true) AND secretary_satisfied_extraordinary_circumstances_preclude_electronic_submission(?c, true) THEN outcome(?c, pay)\"},{\"id\":\"R14\",\"paragraph\":\"424.32(d)(5)\",\"summary\":\"Electronic submission requirements apply to claims submitted on or after October 16, 2003.\",\"logic\":\"IF claim_submitted_on_or_after(?c, 2003-10-16) THEN apply_electronic_submission_rules(?c, true)\"}]}",
+  "prompt_chars": 5720
+}

@@ -1,0 +1,26 @@
+{
+  "tag": "goldfish-decision-claim-A",
+  "endpoint": "https://text.pollinations.ai/openai",
+  "model": "gpt-6-luna-classic",
+  "usage": {
+    "prompt_tokens": 518,
+    "completion_tokens": 64,
+    "total_tokens": 582,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "latency_ms": 3820,
+  "content": "{\"verdict\":\"disagree\",\"correct_outcome\":\"return\",\"severity\":\"Major\",\"detail\":\"No valid SOP paragraphs are cited, so the decision\u2019s rationale cannot be checked against the SOP as required. Return the decision for valid citations; the supplied claim facts alone do not establish a different outcome.\"}",
+  "prompt_chars": 1042
+}

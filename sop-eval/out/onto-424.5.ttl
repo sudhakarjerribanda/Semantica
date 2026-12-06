@@ -1,0 +1,118 @@
+@prefix : <https://example.org/claims-sop#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+: a owl:Ontology ;
+    rdfs:label "42 CFR 424.5" ;
+    owl:versionInfo "1.0" .
+
+:AdditionalCondition a owl:Class ;
+    rdfs:label "Additional payment condition" .
+
+:Beneficiary a owl:Class ;
+    rdfs:label "Beneficiary" .
+
+:Certification a owl:Class ;
+    rdfs:label "Certification of need" .
+
+:CoveredService a owl:Class ;
+    rdfs:label "Covered service" .
+
+:NonparticipatingHospital a owl:Class ;
+    rdfs:label "Nonparticipating hospital" .
+
+:PaymentClaim a owl:Class ;
+    rdfs:label "Claim for payment" .
+
+:PaymentCondition a owl:Class ;
+    rdfs:label "Medicare payment condition" .
+
+:PaymentInformation a owl:Class ;
+    rdfs:label "Information for payment determination" .
+
+:Provider a owl:Class ;
+    rdfs:label "Provider" .
+
+:Recertification a owl:Class ;
+    rdfs:label "Recertification of need" .
+
+:ReimbursableExcludedService a owl:Class ;
+    rdfs:label "Excluded but reimbursable service" .
+
+:Service a owl:Class ;
+    rdfs:label "Service" .
+
+:ServiceSource a owl:Class ;
+    rdfs:label "Service source" .
+
+:Supplier a owl:Class ;
+    rdfs:label "Supplier" .
+
+:appliesInCircumstance a owl:DatatypeProperty ;
+    rdfs:label "applies in circumstance" ;
+    rdfs:domain <https://example.org/Additionalcondition> ;
+    rdfs:range xsd:string .
+
+:beneficiaryEligibleWhenServiceFurnished a owl:DatatypeProperty ;
+    rdfs:label "eligible when service furnished" ;
+    rdfs:domain <https://example.org/Beneficiary> ;
+    rdfs:range xsd:boolean .
+
+:concernsService a owl:ObjectProperty ;
+    rdfs:label "concerns service" ;
+    rdfs:domain <https://example.org/Paymentcondition> ;
+    rdfs:range <https://example.org/Service> .
+
+:determinesPaymentDueAndAmount a owl:ObjectProperty ;
+    rdfs:label "supports payment determination" ;
+    rdfs:domain <https://example.org/Paymentinformation> ;
+    rdfs:range <https://example.org/Paymentclaim> .
+
+:filedBy a owl:ObjectProperty ;
+    rdfs:label "filed by" ;
+    rdfs:domain <https://example.org/Paymentclaim> ;
+    rdfs:range <https://example.org/Beneficiary>,
+        <https://example.org/Servicesource> .
+
+:furnishedBy a owl:ObjectProperty ;
+    rdfs:label "furnished by" ;
+    rdfs:domain <https://example.org/Service> ;
+    rdfs:range <https://example.org/Servicesource> .
+
+:furnishedTo a owl:ObjectProperty ;
+    rdfs:label "furnished to" ;
+    rdfs:domain <https://example.org/Service> ;
+    rdfs:range <https://example.org/Beneficiary> .
+
+:hasCertification a owl:ObjectProperty ;
+    rdfs:label "has certification" ;
+    rdfs:domain <https://example.org/Service> ;
+    rdfs:range <https://example.org/Certification> .
+
+:hasCondition a owl:ObjectProperty ;
+    rdfs:label "has condition" ;
+    rdfs:domain <https://example.org/Paymentclaim> ;
+    rdfs:range <https://example.org/Paymentcondition> .
+
+:hasRecertification a owl:ObjectProperty ;
+    rdfs:label "has recertification" ;
+    rdfs:domain <https://example.org/Service> ;
+    rdfs:range <https://example.org/Recertification> .
+
+:providesInformation a owl:ObjectProperty ;
+    rdfs:label "provides information" ;
+    rdfs:domain <https://example.org/Beneficiary>,
+        <https://example.org/Servicesource> ;
+    rdfs:range <https://example.org/Paymentinformation> .
+
+:requestsPaymentFor a owl:ObjectProperty ;
+    rdfs:label "requests payment for" ;
+    rdfs:domain <https://example.org/Paymentclaim> ;
+    rdfs:range <https://example.org/Service> .
+
+:sourceQualifiedAtTimeOfService a owl:DatatypeProperty ;
+    rdfs:label "qualified at time of service" ;
+    rdfs:domain <https://example.org/Servicesource> ;
+    rdfs:range xsd:boolean .
+

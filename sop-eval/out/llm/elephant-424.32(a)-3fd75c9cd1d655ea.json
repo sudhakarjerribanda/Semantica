@@ -1,0 +1,26 @@
+{
+  "tag": "elephant-424.32(a)",
+  "endpoint": "https://text.pollinations.ai/openai",
+  "model": "gpt-6-luna-classic",
+  "usage": {
+    "prompt_tokens": 757,
+    "completion_tokens": 898,
+    "total_tokens": 1655,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "latency_ms": 8581,
+  "content": "{\n  \"classes\": [\n    {\"name\": \"Claim\", \"parent\": null},\n    {\"name\": \"Service\", \"parent\": null},\n    {\"name\": \"Beneficiary\", \"parent\": null},\n    {\"name\": \"FilingRecipient\", \"parent\": null},\n    {\"name\": \"ClaimForm\", \"parent\": null},\n    {\"name\": \"DiagnosticCode\", \"parent\": null},\n    {\"name\": \"Signature\", \"parent\": null},\n    {\"name\": \"FilingDeadline\", \"parent\": null},\n    {\"name\": \"SNF\", \"parent\": null},\n    {\"name\": \"ProviderNumber\", \"parent\": null},\n    {\"name\": \"HCPCSCode\", \"parent\": null}\n  ],\n  \"properties\": [\n    {\"name\": \"hasService\", \"type\": \"object\", \"domain\": [\"Claim\"], \"range\": [\"Service\"]},\n    {\"name\": \"furnishedBy\", \"type\": \"object\", \"domain\": [\"Service\"], \"range\": [\"Furnisher\"]},\n    {\"name\": \"forBeneficiary\", \"type\": \"object\", \"domain\": [\"Claim\"], \"range\": [\"Beneficiary\"]},\n    {\"name\": \"filedWith\", \"type\": \"object\", \"domain\": [\"Claim\"], \"range\": [\"FilingRecipient\"]},\n    {\"name\": \"usesClaimForm\", \"type\": \"object\", \"domain\": [\"Claim\"], \"range\": [\"ClaimForm\"]},\n    {\"name\": \"hasDiagnosticCode\", \"type\": \"object\", \"domain\": [\"Claim\"], \"range\": [\"DiagnosticCode\"]},\n    {\"name\": \"hasSignature\", \"type\": \"object\", \"domain\": [\"Claim\"], \"range\": [\"Signature\"]},\n    {\"name\": \"hasFilingDeadline\", \"type\": \"object\", \"domain\": [\"Claim\"], \"range\": [\"FilingDeadline\"]},\n    {\"name\": \"furnishedToSNFResident\", \"type\": \"object\", \"domain\": [\"Service\"], \"range\": [\"Beneficiary\"]},\n    {\"name\": \"SNFProviderNumber\", \"type\": \"object\", \"domain\": [\"Claim\"], \"range\": [\"ProviderNumber\"]},\n    {\"name\": \"hasHCPCSCode\", \"type\": \"object\", \"domain\": [\"Claim\"], \"range\": [\"HCPCSCode\"]}\n  ],\n  \"rules\": [\n    {\"id\": \"R1\", \"paragraph\": \"424.32(a)(1)\", \"summary\": \"File with the appropriate intermediary or carrier on a CMS-prescribed form per CMS instructions.\", \"logic\": \"IF filed_with_appropriate_intermediary_or_carrier(?c, false) OR cms_prescribed_form_and_instructions_followed(?c, false) THEN outcome(?c, deny)\"},\n    {\"id\": \"R2\", \"paragraph\": \"424.32(a)(2)\", \"summary\": \"Specified professional-service claims require appropriate ICD-9-CM diagnostic coding.\", \"logic\": \"IF claim_for_physician_or_clinical_psychologist_or_clinical_social_worker_services(?c, true) AND appropriate_icd_9_cm_diagnostic_coding_included(?c, false) THEN outcome(?c, deny)\"},\n    {\"id\": \"R3\", \"paragraph\": \"424.32(a)(3)\", \"summary\": \"Claim must be signed by or on behalf of the beneficiary.\", \"logic\": \"IF beneficiary_or_authorized_representative_signature_present(?c, false) THEN outcome(?c, deny)\"},\n    {\"id\": \"R4\", \"paragraph\": \"424.32(a)(4)\", \"summary\": \"Claim must meet the filing time limits specified in \u00a7 424.44.\", \"logic\": \"IF filed_within_424_44_time_limit(?c, false) THEN outcome(?c, deny)\"},\n    {\"id\": \"R5\", \"paragraph\": \"424.32(a)(5)\", \"summary\": \"Part B SNF-resident claims require the SNF Medicare provider number and appropriate HCPCS coding.\", \"logic\": \"IF part_b_claim_for_service_furnished_to_snf_resident(?c, true) AND (snf_medicare_provider_number_included(?c, false) OR appropriate_hcpcs_coding_included(?c, false)) THEN outcome(?c, deny)\"}\n  ]\n}",
+  "prompt_chars": 2102
+}

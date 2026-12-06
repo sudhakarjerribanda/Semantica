@@ -1,0 +1,26 @@
+{
+  "tag": "elephant-424.44(c)",
+  "endpoint": "https://text.pollinations.ai/openai",
+  "model": "gpt-6-luna-classic",
+  "usage": {
+    "prompt_tokens": 951,
+    "completion_tokens": 213,
+    "total_tokens": 1164,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "latency_ms": 5577,
+  "content": "{\"classes\":[{\"name\":\"Claim\",\"parent\":null},{\"name\":\"Deadline\",\"parent\":null},{\"name\":\"FederalNonworkday\",\"parent\":null},{\"name\":\"Workday\",\"parent\":null}],\"properties\":[{\"name\":\"hasFilingDeadline\",\"type\":\"object\",\"domain\":[\"Claim\"],\"range\":[\"Deadline\"]},{\"name\":\"deadlineFallsOn\",\"type\":\"object\",\"domain\":[\"Deadline\"],\"range\":[\"FederalNonworkday\",\"Workday\"]},{\"name\":\"extendedDeadlineFallsOn\",\"type\":\"object\",\"domain\":[\"Deadline\"],\"range\":[\"Workday\"]},{\"name\":\"isNextSucceedingWorkday\",\"type\":\"data\",\"domain\":[\"Workday\"],\"range\":[\"xsd:string\"]}],\"rules\":[{\"id\":\"R1\",\"paragraph\":\"424.44(c)\",\"summary\":\"Extend the deadline when its last day falls on a Federal nonworkday.\",\"logic\":\"IF deadline_falls_on_federal_nonworkday(?c, true) THEN extend_deadline_to_next_succeeding_workday(?c, pay)\"}]}",
+  "prompt_chars": 3077
+}

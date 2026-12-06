@@ -1,0 +1,3488 @@
+{
+  "endpoint": "https://text.pollinations.ai/openai",
+  "requested_model": "openai",
+  "run_at": "2026-12-06T15:03:08",
+  "modes": {
+    "baseline": {
+      "mode": "baseline",
+      "sops": [
+        {
+          "section": "424.5",
+          "title": "\u00a7 424.5 Basic conditions.",
+          "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-424/section-424.5",
+          "license": "Public domain (US federal government work, 17 U.S.C. 105)",
+          "chars": 1862,
+          "paragraphs": 10,
+          "llm_calls": 2,
+          "classes": 14,
+          "properties": 13,
+          "object_properties": 10,
+          "subclass_links": 5,
+          "rules": 8,
+          "rules_with_valid_paragraph": 8,
+          "rules_from_goldfish": 0,
+          "normative_paragraphs": 9,
+          "coverage_rules_pct": 88.9,
+          "coverage_terms_pct": 100.0,
+          "uncovered_paragraphs": [],
+          "paragraphs_without_rule": [
+            "424.5(a)(1)"
+          ],
+          "lexically_ungrounded_terms": [
+            "concernsService",
+            "appliesInCircumstance"
+          ],
+          "draft_coverage_rules_pct": 88.9,
+          "review": null,
+          "class_names": [
+            "PaymentCondition",
+            "Service",
+            "CoveredService",
+            "ReimbursableExcludedService",
+            "ServiceSource",
+            "Provider",
+            "NonparticipatingHospital",
+            "Supplier",
+            "Beneficiary",
+            "Certification",
+            "Recertification",
+            "PaymentClaim",
+            "PaymentInformation",
+            "AdditionalCondition"
+          ],
+          "property_names": [
+            "hasCondition",
+            "concernsService",
+            "furnishedBy",
+            "furnishedTo",
+            "sourceQualifiedAtTimeOfService",
+            "beneficiaryEligibleWhenServiceFurnished",
+            "hasCertification",
+            "hasRecertification",
+            "filedBy",
+            "requestsPaymentFor",
+            "providesInformation",
+            "determinesPaymentDueAndAmount",
+            "appliesInCircumstance"
+          ],
+          "prompt_tokens": 1718,
+          "completion_tokens": 1334,
+          "goldfish_tokens": 0,
+          "memory_reuse_hits": 0,
+          "memory_lookups": 0,
+          "latency_ms": {
+            "parse": 5,
+            "llm": 16831,
+            "normalize_owl": 18,
+            "total_wall": 71
+          }
+        },
+        {
+          "section": "424.32",
+          "title": "\u00a7 424.32 Basic requirements for all claims.",
+          "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-424/section-424.32",
+          "license": "Public domain (US federal government work, 17 U.S.C. 105)",
+          "chars": 5119,
+          "paragraphs": 30,
+          "llm_calls": 2,
+          "classes": 10,
+          "properties": 13,
+          "object_properties": 5,
+          "subclass_links": 2,
+          "rules": 14,
+          "rules_with_valid_paragraph": 14,
+          "rules_from_goldfish": 0,
+          "normative_paragraphs": 26,
+          "coverage_rules_pct": 53.8,
+          "coverage_terms_pct": 84.6,
+          "uncovered_paragraphs": [
+            {
+              "id": "424.32(d)(1)(iii)",
+              "text": "(iii) Direct data entry is defined at 45 CFR 162.103."
+            },
+            {
+              "id": "424.32(d)(1)(iv)",
+              "text": "(iv) Electronic media is defined at 45 CFR 160.103."
+            },
+            {
+              "id": "424.32(d)(1)(vi)",
+              "text": "(vi) Physician, practitioner, facility, or supplier is a Medicare provider or supplier other than a provider of services."
+            },
+            {
+              "id": "424.32(d)(1)(vii)",
+              "text": "(vii) Provider of services means a provider of services as defined in section 1861(u) of the Act."
+            }
+          ],
+          "paragraphs_without_rule": [
+            "424.32(c)",
+            "424.32(d)(1)(i)",
+            "424.32(d)(1)(ii)",
+            "424.32(d)(1)(iii)",
+            "424.32(d)(1)(iv)",
+            "424.32(d)(1)(v)",
+            "424.32(d)(1)(vi)",
+            "424.32(d)(1)(vii)",
+            "424.32(d)(1)(viii)",
+            "424.32(d)(1)(viii)(A)",
+            "424.32(d)(1)(viii)(B)",
+            "424.32(d)(3)"
+          ],
+          "lexically_ungrounded_terms": [
+            "ClaimSubmitter",
+            "submittedElectronically"
+          ],
+          "draft_coverage_rules_pct": 53.8,
+          "review": null,
+          "class_names": [
+            "Claim",
+            "InitialMedicareClaim",
+            "ElectronicClaim",
+            "ClaimSubmitter",
+            "SmallProviderOrSupplier",
+            "MedicareIntermediaryOrCarrier",
+            "Beneficiary",
+            "ClaimForm",
+            "ClaimRequirement",
+            "ElectronicSubmissionException"
+          ],
+          "property_names": [
+            "filedWith",
+            "usesForm",
+            "signedBy",
+            "includesDiagnosticCoding",
+            "includesSNFProviderNumberAndHCPCS",
+            "filedWithinTimeLimit",
+            "submittedElectronically",
+            "submittedBy",
+            "hasException",
+            "fullTimeEquivalentEmployees",
+            "claimType",
+            "submissionMethod",
+            "effectiveDate"
+          ],
+          "prompt_tokens": 3298,
+          "completion_tokens": 1800,
+          "goldfish_tokens": 0,
+          "memory_reuse_hits": 0,
+          "memory_lookups": 0,
+          "latency_ms": {
+            "parse": 3,
+            "llm": 17162,
+            "normalize_owl": 27,
+            "total_wall": 109347
+          }
+        },
+        {
+          "section": "424.44",
+          "title": "\u00a7 424.44 Time limits for filing claims.",
+          "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-424/section-424.44",
+          "license": "Public domain (US federal government work, 17 U.S.C. 105)",
+          "chars": 6882,
+          "paragraphs": 29,
+          "llm_calls": 2,
+          "classes": 12,
+          "properties": 15,
+          "object_properties": 8,
+          "subclass_links": 0,
+          "rules": 15,
+          "rules_with_valid_paragraph": 13,
+          "rules_from_goldfish": 0,
+          "normative_paragraphs": 24,
+          "coverage_rules_pct": 41.7,
+          "coverage_terms_pct": 83.3,
+          "uncovered_paragraphs": [
+            {
+              "id": "424.44(e)(1)",
+              "text": "(1) Physician or nonphysician practitioner organizations."
+            },
+            {
+              "id": "424.44(e)(2)",
+              "text": "(2) Physicians."
+            },
+            {
+              "id": "424.44(e)(3)",
+              "text": "(3) Nonphysician practitioners."
+            },
+            {
+              "id": "424.44(e)(4)",
+              "text": "(4) Independent diagnostic testing facilities."
+            }
+          ],
+          "paragraphs_without_rule": [
+            "424.44(a)(2)",
+            "424.44(b)(2)(i)",
+            "424.44(b)(2)(ii)",
+            "424.44(b)(3)(i)",
+            "424.44(b)(3)(ii)",
+            "424.44(b)(3)(iii)",
+            "424.44(b)(4)(i)",
+            "424.44(b)(4)(ii)",
+            "424.44(b)(4)(iii)",
+            "424.44(b)(5)",
+            "424.44(e)(1)",
+            "424.44(e)(2)",
+            "424.44(e)(3)",
+            "424.44(e)(4)"
+          ],
+          "lexically_ungrounded_terms": [
+            "Determination",
+            "Recovery",
+            "submittedBy",
+            "basedOnCondition",
+            "recoveryDate",
+            "coveredByPlan"
+          ],
+          "draft_coverage_rules_pct": 41.7,
+          "review": null,
+          "class_names": [
+            "Claim",
+            "Service",
+            "Beneficiary",
+            "ProviderOrSupplier",
+            "FilingDeadline",
+            "DeadlineExtension",
+            "ExceptionCondition",
+            "Determination",
+            "Recovery",
+            "MedicareAdvantageOrPACE",
+            "NewlyEnrolledSupplier",
+            "OutpatientDiabetesTraining"
+          ],
+          "property_names": [
+            "forService",
+            "submittedBy",
+            "hasFilingDeadline",
+            "deadlineDate",
+            "serviceDate",
+            "hasExtension",
+            "basedOnCondition",
+            "determinedBy",
+            "extendedDeadlineDate",
+            "hasMedicareEntitlement",
+            "entitlementEffectiveDate",
+            "recoveryDate",
+            "recoveredFrom",
+            "coveredByPlan",
+            "isNewlyEnrolledSupplier"
+          ],
+          "prompt_tokens": 3946,
+          "completion_tokens": 2166,
+          "goldfish_tokens": 0,
+          "memory_reuse_hits": 0,
+          "memory_lookups": 0,
+          "latency_ms": {
+            "parse": 2,
+            "llm": 18051,
+            "normalize_owl": 7,
+            "total_wall": 127
+          }
+        }
+      ],
+      "claims": [
+        {
+          "id": "claim-A",
+          "facts": {
+            "service_date": "2026-02-10",
+            "filed_date": "2026-05-04",
+            "form": "CMS-1500",
+            "diagnosis_coding": "ICD-10-CM codes present",
+            "signed_by": "beneficiary",
+            "physician_certification": "present",
+            "services_furnished_by": "enrolled provider",
+            "exception_claimed": "none"
+          },
+          "expected": "pay",
+          "expected_why": "Meets 424.32(a)(1)-(3) and 424.44(a)(1) (filed within 1 calendar year of service); 424.5 conditions stated as met.",
+          "llm_outcome": "pend",
+          "correct": false,
+          "reasoning": "The claim was filed within one calendar year of the service date, so the supplied filing-deadline rule does not require denial. The facts do not establish all conditions for payment, including whether the service is covered and specified in Part 409 or 410, whether the claim was properly filed with an appropriate intermediary or carrier following CMS instructions, and whether sufficient information is available to determine payment and amount.",
+          "confidence": 0.48,
+          "cited_paragraphs": [
+            "424.5(a)(1)(i)",
+            "424.5(a)(6)",
+            "424.32(a)(1)",
+            "424.44(a)(1)"
+          ],
+          "citations_valid": true,
+          "rules_sent": 37,
+          "llm_facts": [
+            "service_date(c1, on_or_after_2010_01_01)",
+            "filed_within_one_year(c1, true)",
+            "claim_filed(c1, true)",
+            "cms_prescribed_form_used(c1, true)",
+            "appropriate_icd9_cm_diagnostic_coding(c1, false)",
+            "signed_by_beneficiary_or_authorized_representative(c1, true)",
+            "certification_required(c1, true)",
+            "certification_and_recertification_obtained_under_subpart_b(c1, false)",
+            "furnished_by_qualified_source_at_service_time(c1, true)"
+          ],
+          "engine_inferred": [
+            "deny(c1, deny)"
+          ],
+          "engine_outcomes": [],
+          "engine_agrees": false,
+          "goldfish": null,
+          "flagged_for_human": false,
+          "goldfish_tokens": null,
+          "truncated": false,
+          "goldfish_correct": null,
+          "tokens": {
+            "prompt_tokens": 2923,
+            "completion_tokens": 267,
+            "total_tokens": 3190,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 2920,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": {
+            "llm": 6826,
+            "rule_engine": 113
+          }
+        },
+        {
+          "id": "claim-B",
+          "facts": {
+            "service_date": "2024-11-03",
+            "filed_date": "2026-03-20",
+            "form": "CMS-1500",
+            "diagnosis_coding": "ICD-10-CM codes present",
+            "signed_by": "beneficiary",
+            "physician_certification": "present",
+            "services_furnished_by": "enrolled provider",
+            "exception_claimed": "none"
+          },
+          "expected": "deny",
+          "expected_why": "424.44(a)(1): 'the claim must be filed no later than the close of the period ending 1 calendar year after the date of service'; filed ~16.5 months after service, no 424.44(b) exception claimed.",
+          "llm_outcome": "deny",
+          "correct": true,
+          "reasoning": "The service date is on or after January 1, 2010, and the claim was filed more than one calendar year after the service date. No exception is claimed, so the filing deadline was missed.",
+          "confidence": 0.99,
+          "cited_paragraphs": [
+            "424.32(a)(4)",
+            "424.44(a)(1)"
+          ],
+          "citations_valid": true,
+          "rules_sent": 37,
+          "llm_facts": [
+            "service_date(c1, on_or_after_2010_01_01)",
+            "filed_within_one_year(c1, false)",
+            "no_exception_applies(c1)",
+            "filed_within_section_424_44_time_limits(c1, false)"
+          ],
+          "engine_inferred": [
+            "outcome(c1, deny)",
+            "deny(c1)"
+          ],
+          "engine_outcomes": [
+            "deny"
+          ],
+          "engine_agrees": true,
+          "goldfish": null,
+          "flagged_for_human": false,
+          "goldfish_tokens": null,
+          "truncated": false,
+          "goldfish_correct": null,
+          "tokens": {
+            "prompt_tokens": 2923,
+            "completion_tokens": 141,
+            "total_tokens": 3064,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 2920,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": {
+            "llm": 5292,
+            "rule_engine": 89
+          }
+        },
+        {
+          "id": "claim-C",
+          "facts": {
+            "service_date": "2026-06-01",
+            "filed_date": "2026-07-15",
+            "form": "CMS-1500",
+            "diagnosis_coding": "ICD-10-CM codes present",
+            "signed_by": "nobody (signature missing)",
+            "physician_certification": "present",
+            "services_furnished_by": "enrolled provider",
+            "exception_claimed": "none"
+          },
+          "expected": "return",
+          "expected_why": "424.32(a)(3): 'A claim must be signed by the beneficiary or on behalf of the beneficiary'. Unsigned, it fails the basic claim requirements, so it goes back for correction rather than a merits denial (outcome names are this evaluation's, not the SOP's).",
+          "llm_outcome": "return",
+          "correct": true,
+          "reasoning": "The claim is missing the beneficiary\u2019s or an authorized representative\u2019s signature, so it must be returned. The claim was filed within one year of the service date, and the stated facts do not establish another applicable reason to deny or return it.",
+          "confidence": 0.99,
+          "cited_paragraphs": [
+            "424.32(a)(3)",
+            "424.44(a)(1)"
+          ],
+          "citations_valid": true,
+          "rules_sent": 37,
+          "llm_facts": [
+            "signed_by_beneficiary_or_authorized_representative(c1, false)",
+            "service_date(c1, on_or_after_2010_01_01)",
+            "filed_within_one_year(c1, true)"
+          ],
+          "engine_inferred": [
+            "outcome(c1, return)"
+          ],
+          "engine_outcomes": [
+            "return"
+          ],
+          "engine_agrees": true,
+          "goldfish": null,
+          "flagged_for_human": false,
+          "goldfish_tokens": null,
+          "truncated": false,
+          "goldfish_correct": null,
+          "tokens": {
+            "prompt_tokens": 2926,
+            "completion_tokens": 139,
+            "total_tokens": 3065,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 2923,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": {
+            "llm": 4905,
+            "rule_engine": 115
+          }
+        }
+      ],
+      "llm_calls": [
+        {
+          "sop": "424.5",
+          "tag": "onto-424.5",
+          "role": "draft",
+          "endpoint": null,
+          "model": "gpt-6-luna-classic",
+          "usage": {
+            "prompt_tokens": 890,
+            "completion_tokens": 808,
+            "total_tokens": 1698,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": 8399,
+          "prompt_chars": 2656,
+          "finish_reason": "stop"
+        },
+        {
+          "sop": "424.5",
+          "tag": "rules-424.5",
+          "role": "draft",
+          "endpoint": null,
+          "model": "gpt-6-luna-classic",
+          "usage": {
+            "prompt_tokens": 828,
+            "completion_tokens": 526,
+            "total_tokens": 1354,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": 8432,
+          "prompt_chars": 2462,
+          "finish_reason": "stop"
+        },
+        {
+          "sop": "424.32",
+          "tag": "onto-424.32",
+          "role": "draft",
+          "endpoint": "https://text.pollinations.ai/openai",
+          "model": "gpt-6-luna-classic",
+          "usage": {
+            "prompt_tokens": 1680,
+            "completion_tokens": 737,
+            "total_tokens": 2417,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 1677,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": 8358,
+          "prompt_chars": 5914,
+          "finish_reason": "stop"
+        },
+        {
+          "sop": "424.32",
+          "tag": "rules-424.32",
+          "role": "draft",
+          "endpoint": "https://text.pollinations.ai/openai",
+          "model": "gpt-6-luna-classic",
+          "usage": {
+            "prompt_tokens": 1618,
+            "completion_tokens": 1063,
+            "total_tokens": 2681,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 1615,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": 8804,
+          "prompt_chars": 5720,
+          "finish_reason": "stop"
+        },
+        {
+          "sop": "424.44",
+          "tag": "onto-424.44",
+          "role": "draft",
+          "endpoint": null,
+          "model": "gpt-6-luna-classic",
+          "usage": {
+            "prompt_tokens": 2003,
+            "completion_tokens": 838,
+            "total_tokens": 2841,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 2000,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": 7809,
+          "prompt_chars": 7677,
+          "finish_reason": "stop"
+        },
+        {
+          "sop": "424.44",
+          "tag": "rules-424.44",
+          "role": "draft",
+          "endpoint": null,
+          "model": "gpt-6-luna-classic",
+          "usage": {
+            "prompt_tokens": 1943,
+            "completion_tokens": 1328,
+            "total_tokens": 3271,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 1940,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": 10242,
+          "prompt_chars": 7486,
+          "finish_reason": "stop"
+        },
+        {
+          "sop": "claim",
+          "tag": "decide-claim-A",
+          "role": "draft",
+          "endpoint": "https://text.pollinations.ai/openai",
+          "model": "gpt-6-luna-classic",
+          "usage": {
+            "prompt_tokens": 2923,
+            "completion_tokens": 267,
+            "total_tokens": 3190,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 2920,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": 6826,
+          "prompt_chars": 10068,
+          "finish_reason": "stop"
+        },
+        {
+          "sop": "claim",
+          "tag": "decide-claim-B",
+          "role": "draft",
+          "endpoint": "https://text.pollinations.ai/openai",
+          "model": "gpt-6-luna-classic",
+          "usage": {
+            "prompt_tokens": 2923,
+            "completion_tokens": 141,
+            "total_tokens": 3064,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 2920,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": 5292,
+          "prompt_chars": 10068,
+          "finish_reason": "stop"
+        },
+        {
+          "sop": "claim",
+          "tag": "decide-claim-C",
+          "role": "draft",
+          "endpoint": "https://text.pollinations.ai/openai",
+          "model": "gpt-6-luna-classic",
+          "usage": {
+            "prompt_tokens": 2926,
+            "completion_tokens": 139,
+            "total_tokens": 3065,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 2923,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": 4905,
+          "prompt_chars": 10083,
+          "finish_reason": "stop"
+        }
+      ],
+      "reuse": {
+        "raw_nodes": 77,
+        "unique_nodes": 72,
+        "shared_nodes": 4,
+        "unique_to_one_sop": 68,
+        "reuse_rate_pct": 5.6,
+        "dedup_saving_pct": 6.5,
+        "exact_name_matches": 4,
+        "merged_by_normalisation": 0,
+        "cumulative": [
+          {
+            "label": "+ 424.5",
+            "unique": 27,
+            "raw": 27
+          },
+          {
+            "label": "+ 424.32",
+            "unique": 49,
+            "raw": 50
+          },
+          {
+            "label": "+ 424.44",
+            "unique": 72,
+            "raw": 77
+          }
+        ],
+        "shared": [
+          {
+            "key": "class:beneficiary",
+            "names": [
+              "Beneficiary"
+            ],
+            "sops": [
+              "424.32",
+              "424.44",
+              "424.5"
+            ]
+          },
+          {
+            "key": "class:claim",
+            "names": [
+              "Claim"
+            ],
+            "sops": [
+              "424.32",
+              "424.44"
+            ]
+          },
+          {
+            "key": "class:servic",
+            "names": [
+              "Service"
+            ],
+            "sops": [
+              "424.44",
+              "424.5"
+            ]
+          },
+          {
+            "key": "property:submittby",
+            "names": [
+              "submittedBy"
+            ],
+            "sops": [
+              "424.32",
+              "424.44"
+            ]
+          }
+        ],
+        "per_sop_unique": {
+          "424.5": [
+            "AdditionalCondition",
+            "Certification",
+            "CoveredService",
+            "NonparticipatingHospital",
+            "PaymentClaim",
+            "PaymentCondition",
+            "PaymentInformation",
+            "Provider",
+            "Recertification",
+            "ReimbursableExcludedService",
+            "ServiceSource",
+            "Supplier",
+            "appliesInCircumstance",
+            "beneficiaryEligibleWhenServiceFurnished",
+            "concernsService",
+            "determinesPaymentDueAndAmount",
+            "filedBy",
+            "furnishedBy",
+            "furnishedTo",
+            "hasCertification",
+            "hasCondition",
+            "hasRecertification",
+            "providesInformation",
+            "requestsPaymentFor",
+            "sourceQualifiedAtTimeOfService"
+          ],
+          "424.32": [
+            "ClaimForm",
+            "ClaimRequirement",
+            "ClaimSubmitter",
+            "ElectronicClaim",
+            "ElectronicSubmissionException",
+            "InitialMedicareClaim",
+            "MedicareIntermediaryOrCarrier",
+            "SmallProviderOrSupplier",
+            "claimType",
+            "effectiveDate",
+            "filedWith",
+            "filedWithinTimeLimit",
+            "fullTimeEquivalentEmployees",
+            "hasException",
+            "includesDiagnosticCoding",
+            "includesSNFProviderNumberAndHCPCS",
+            "signedBy",
+            "submissionMethod",
+            "submittedElectronically",
+            "usesForm"
+          ],
+          "424.44": [
+            "DeadlineExtension",
+            "Determination",
+            "ExceptionCondition",
+            "FilingDeadline",
+            "MedicareAdvantageOrPACE",
+            "NewlyEnrolledSupplier",
+            "OutpatientDiabetesTraining",
+            "ProviderOrSupplier",
+            "Recovery",
+            "basedOnCondition",
+            "coveredByPlan",
+            "deadlineDate",
+            "determinedBy",
+            "entitlementEffectiveDate",
+            "extendedDeadlineDate",
+            "forService",
+            "hasExtension",
+            "hasFilingDeadline",
+            "hasMedicareEntitlement",
+            "isNewlyEnrolledSupplier",
+            "recoveredFrom",
+            "recoveryDate",
+            "serviceDate"
+          ]
+        }
+      },
+      "rules": [
+        {
+          "id": "424.5-R1-0",
+          "paragraph": "424.5(a)(1)(i)",
+          "summary": "Pay covered services specified in part 409 or 410, subject to other requirements.",
+          "logic": "IF covered_service(?c, true) AND specified_in_part_409_or_410(?c, true) THEN pay(?c, pay)",
+          "sop": "424.5",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.5-R2-1",
+          "paragraph": "424.5(a)(1)(ii)",
+          "summary": "Allow qualifying excluded services reimbursable under limitation-of-liability rules.",
+          "logic": "IF excluded_as_custodial_or_not_reasonable_and_necessary(?c, true) AND reimbursable_under_405_332_through_405_334(?c, true) THEN pay(?c, pay)",
+          "sop": "424.5",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.5-R3-2",
+          "paragraph": "424.5(a)(2)",
+          "summary": "Services must come from a qualified provider, nonparticipating hospital, or supplier.",
+          "logic": "IF furnished_by_qualified_source_at_service_time(?c, false) THEN deny(?c, deny)",
+          "sop": "424.5",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.5-R4-3",
+          "paragraph": "424.5(a)(3)",
+          "summary": "Services must be furnished while the individual is eligible, except for \u00a7 409.68 inpatient services.",
+          "logic": "IF beneficiary_eligible_when_services_furnished(?c, false) AND inpatient_services_before_exhaustion_notice_under_409_68(?c, false) THEN deny(?c, deny)",
+          "sop": "424.5",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.5-R5-4",
+          "paragraph": "424.5(a)(4)",
+          "summary": "Obtain required certification and recertification of service need under subpart B.",
+          "logic": "IF certification_required(?c, true) AND certification_and_recertification_obtained_under_subpart_b(?c, false) THEN deny(?c, deny)",
+          "sop": "424.5",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.5-R6-5",
+          "paragraph": "424.5(a)(5)",
+          "summary": "The appropriate party must file a claim requesting payment under subpart C.",
+          "logic": "IF claim_filed_by_appropriate_party_under_subpart_c(?c, false) THEN return(?c, return)",
+          "sop": "424.5",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.5-R7-6",
+          "paragraph": "424.5(a)(6)",
+          "summary": "Provide sufficient information to determine payment eligibility and amount.",
+          "logic": "IF sufficient_information_to_determine_payment_and_amount(?c, false) THEN pend(?c, pend)",
+          "sop": "424.5",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.5-R8-7",
+          "paragraph": "424.5(b)",
+          "summary": "Apply additional conditions specified elsewhere for relevant circumstances or services.",
+          "logic": "IF additional_conditions_apply(?c, true) AND additional_conditions_met(?c, false) THEN deny(?c, deny)",
+          "sop": "424.5",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R1-0",
+          "paragraph": "424.32(a)(1)",
+          "summary": "File the claim with the appropriate intermediary or carrier on a CMS-prescribed form, following CMS instructions.",
+          "logic": "IF claim_filed(?c, true) AND filed_with_appropriate_intermediary_or_carrier(?c, true) AND cms_prescribed_form_used(?c, true) AND cms_instructions_followed(?c, true) THEN outcome(?c, pay)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R2-1",
+          "paragraph": "424.32(a)(2)",
+          "summary": "Physician, clinical psychologist, and clinical social worker service claims require appropriate ICD-9-CM diagnostic coding.",
+          "logic": "IF claim_includes_service(?c, physician_or_clinical_psychologist_or_clinical_social_worker) AND appropriate_icd9_cm_diagnostic_coding(?c, false) THEN outcome(?c, return)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R3-2",
+          "paragraph": "424.32(a)(3)",
+          "summary": "The beneficiary or an authorized representative must sign the claim.",
+          "logic": "IF signed_by_beneficiary_or_authorized_representative(?c, false) THEN outcome(?c, return)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R4-3",
+          "paragraph": "424.32(a)(4)",
+          "summary": "File the claim within the time limits specified in \u00a7 424.44.",
+          "logic": "IF filed_within_section_424_44_time_limits(?c, false) THEN outcome(?c, deny)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R5-4",
+          "paragraph": "424.32(a)(5)",
+          "summary": "Part B claims for SNF residents require the SNF Medicare provider number and appropriate HCPCS coding.",
+          "logic": "IF part_b_claim_for_snf_resident(?c, true) AND (snf_medicare_provider_number_included(?c, false) OR appropriate_hcpcs_coding_included(?c, false)) THEN outcome(?c, return)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R6-5",
+          "paragraph": "424.32(d)(2)",
+          "summary": "Initial Part A or B claims must be electronic unless an exception or waiver applies; adjustments and appeals are excluded.",
+          "logic": "IF initial_part_a_or_b_claim(?c, true) AND submitted_electronically(?c, false) AND electronic_submission_exception_or_waiver(?c, false) THEN outcome(?c, return)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R7-6",
+          "paragraph": "424.32(d)(3)(i)",
+          "summary": "Waive electronic filing when no submission method is available or the adopted standard cannot support required payment information.",
+          "logic": "IF initial_medicare_claim(?c, true) AND no_electronic_submission_method_or_standard_support(?c, true) THEN outcome(?c, pay)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R8-7",
+          "paragraph": "424.32(d)(3)(ii)",
+          "summary": "Waive electronic filing for claims submitted by a small provider of services or small supplier.",
+          "logic": "IF initial_medicare_claim(?c, true) AND submitter_is_small_provider_or_supplier(?c, true) THEN outcome(?c, pay)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R9-8",
+          "paragraph": "424.32(d)(4)(i)",
+          "summary": "Dental claims are an unusual case eligible for waiver of electronic filing.",
+          "logic": "IF initial_medicare_claim(?c, true) AND dental_claim(?c, true) THEN outcome(?c, pay)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R10-9",
+          "paragraph": "424.32(d)(4)(ii)",
+          "summary": "Waive electronic filing during an uncontrollable interruption in the electronic submission mode.",
+          "logic": "IF initial_medicare_claim(?c, true) AND electronic_submission_interruption_outside_submitter_control(?c, true) AND claim_submitted_during_interruption(?c, true) THEN outcome(?c, pay)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R11-10",
+          "paragraph": "424.32(d)(4)(iii)",
+          "summary": "Claims are eligible for waiver if the submitter averages fewer than 10 Medicare claims monthly.",
+          "logic": "IF initial_medicare_claim(?c, true) AND submitter_monthly_medicare_claim_average_below_10(?c, true) THEN outcome(?c, pay)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R12-11",
+          "paragraph": "424.32(d)(4)(iv)",
+          "summary": "Waive electronic filing when the submitter furnishes services only outside U.S. territory.",
+          "logic": "IF initial_medicare_claim(?c, true) AND submitter_services_only_outside_us_territory(?c, true) THEN outcome(?c, pay)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R13-12",
+          "paragraph": "424.32(d)(4)(v)",
+          "summary": "Waive electronic filing upon satisfactory demonstration of other extraordinary circumstances precluding electronic submission.",
+          "logic": "IF initial_medicare_claim(?c, true) AND secretary_satisfied_extraordinary_circumstances_preclude_electronic_submission(?c, true) THEN outcome(?c, pay)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R14-13",
+          "paragraph": "424.32(d)(5)",
+          "summary": "Electronic submission requirements apply to claims submitted on or after October 16, 2003.",
+          "logic": "IF claim_submitted_on_or_after(?c, 2003-10-16) THEN apply_electronic_submission_rules(?c, true)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R1-0",
+          "paragraph": "424.44(a)(1)",
+          "summary": "Post-2009 services must be claimed within one calendar year, subject to exceptions.",
+          "logic": "IF service_date(?c, on_or_after_2010_01_01) AND filed_within_one_year(?c, false) AND no_exception_applies(?c) THEN deny(?c)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R2-1",
+          "paragraph": "424.44(a)(2)(i)",
+          "summary": "Pre-2010 services from the first nine months are due by December 31 of the following year.",
+          "logic": "IF service_date(?c, before_2010_01_01) AND service_month(?c, 1..9) AND filed_by(?c, following_year_12_31, false) AND no_exception_applies(?c) THEN deny(?c)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R3-2",
+          "paragraph": "424.44(a)(2)(ii)",
+          "summary": "Pre-2010 services from the last three months are due by December 31 of the second following year.",
+          "logic": "IF service_date(?c, before_2010_01_01) AND service_month(?c, 10..12) AND service_year(?c, not_2009) AND filed_by(?c, second_following_year_12_31, false) AND no_exception_applies(?c) THEN deny(?c)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R4-3",
+          "paragraph": "424.44(a)(3)",
+          "summary": "Services furnished in 2009's last three months must be claimed by December 31, 2010.",
+          "logic": "IF service_date(?c, 2009_10_01..2009_12_31) AND filed_by(?c, 2010_12_31, false) THEN deny(?c)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R5-4",
+          "paragraph": "424.44(b)(1)",
+          "summary": "Agency-function error or misrepresentation may extend the deadline if CMS or its contractor determines causation.",
+          "logic": "IF deadline_missed(?c) AND agency_function_error_caused_miss(?c) AND cms_or_contractor_determines(?c, true) THEN pend(?c)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R6-5",
+          "paragraph": "424.44(b)(2)",
+          "summary": "Retroactive Medicare entitlement may extend filing time when it caused the missed deadline.",
+          "logic": "IF deadline_missed(?c) AND not_medicare_entitled_at_service(?c) AND retroactive_entitlement_to_service_date(?c) AND cms_or_contractor_determines_causation(?c, true) THEN pend(?c)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R7-6",
+          "paragraph": "424.44(b)(3)",
+          "summary": "Late Medicaid recovery may extend filing time when retroactive entitlement caused the missed deadline.",
+          "logic": "IF deadline_missed(?c) AND not_medicare_entitled_at_service(?c) AND retroactive_entitlement_to_service_date(?c) AND medicaid_recovery_delay_months(?c, at_least_6) AND cms_or_contractor_determines_causation(?c, true) THEN pend(?c)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R8-7",
+          "paragraph": "424.44(b)(4)",
+          "summary": "Late plan recovery may extend filing time after retroactive disenrollment when it caused the missed deadline.",
+          "logic": "IF deadline_missed(?c) AND enrolled_in_ma_or_pace_at_service(?c) AND retroactive_disenrollment_to_service_date(?c) AND plan_recovery_delay_months(?c, at_least_6) AND cms_or_contractor_determines_causation(?c, true) THEN pend(?c)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R9-8",
+          "paragraph": "424.44(b)(5)(i)",
+          "summary": "Error-based extension ends six months after correction notice; requests more than four years after service receive none.",
+          "logic": "IF agency_function_error_caused_miss(?c) AND cms_or_contractor_determines(?c, true) AND exception_request_age_years(?c, greater_than_4) THEN deny(?c)",
+          "sop": "424.44",
+          "paragraph_valid": false
+        },
+        {
+          "id": "424.44-R10-9",
+          "paragraph": "424.44(b)(5)(i)",
+          "summary": "For qualifying error, extend through the sixth calendar month after either party receives correction notice.",
+          "logic": "IF agency_function_error_caused_miss(?c) AND cms_or_contractor_determines(?c, true) AND exception_request_age_years(?c, at_most_4) AND filed_by(?c, sixth_month_after_correction_notice, true) THEN pend(?c)",
+          "sop": "424.44",
+          "paragraph_valid": false
+        },
+        {
+          "id": "424.44-R11-10",
+          "paragraph": "424.44(b)(5)(ii)",
+          "summary": "Entitlement-only extension ends six months after either party receives retroactive entitlement notice.",
+          "logic": "IF retroactive_entitlement_conditions_met(?c) AND medicaid_recovery_conditions_not_met(?c) AND cms_or_contractor_determines(?c, true) AND filed_by(?c, sixth_month_after_entitlement_notice, true) THEN pend(?c)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R12-11",
+          "paragraph": "424.44(b)(5)(iii)",
+          "summary": "Medicaid-recovery extension ends six months after the recovery month.",
+          "logic": "IF medicaid_recovery_conditions_met(?c) AND cms_or_contractor_determines(?c, true) AND filed_by(?c, sixth_month_after_medicaid_recovery, true) THEN pend(?c)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R13-12",
+          "paragraph": "424.44(b)(5)(iv)",
+          "summary": "Plan-recovery extension ends six months after the recovery month.",
+          "logic": "IF plan_recovery_conditions_met(?c) AND cms_or_contractor_determines(?c, true) AND filed_by(?c, sixth_month_after_plan_recovery, true) THEN pend(?c)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R14-13",
+          "paragraph": "424.44(c)",
+          "summary": "A deadline falling on a Federal nonworkday extends to the next workday.",
+          "logic": "IF deadline_falls_on_federal_nonworkday(?c, true) AND filed_by(?c, next_succeeding_workday, true) THEN pend(?c)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R15-14",
+          "paragraph": "424.44(d)",
+          "summary": "Pay approved entities in half-hour increments for outpatient diabetes training furnished on or after approval.",
+          "logic": "IF service_type(?c, outpatient_diabetes_self_management_training) AND entity_approved_by_cms(?c, true) AND service_date_on_or_after_approval(?c, true) THEN pay(?c)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        }
+      ],
+      "paragraphs": {
+        "424.5(a)": "(a) As a basis for Medicare payment, the following conditions must be met:",
+        "424.5(a)(1)": "(1) Types of services. The services must be\u2014",
+        "424.5(a)(1)(i)": "(i) Covered services, as specified in part 409 or part 410 of this chapter; or",
+        "424.5(a)(1)(ii)": "(ii) Services excluded from coverage as custodial care or services not reasonable and necessary, but reimbursable in accordance with \u00a7\u00a7 405.332 through 405.334 of this chapter, pertaining to limitation of liability.",
+        "424.5(a)(2)": "(2) Sources of services. The services must have been furnished by a provider, nonparticipating hospital, or supplier that was, at the time it furnished the services, qualified to have payment made for them.",
+        "424.5(a)(3)": "(3) Beneficiary of services. Except as provided in \u00a7 409.68 of this chapter, the services must have been furnished while the individual was eligible to have payment made for them. (Section 409.68 provides for payment of inpatient hospital services furnished before the hospital is notified that the beneficiary has exhausted the Medicare benefits available for the current benefit period.)",
+        "424.5(a)(4)": "(4) Certification of need for services. When required, the provider must obtain certification and recertification of the need for the services in accordance with subpart B of this part.",
+        "424.5(a)(5)": "(5) Claim for payment. The provider, supplier, or beneficiary, as appropriate, must file a claim that includes or makes reference to a request for payment, in accordance with subpart C of this part.",
+        "424.5(a)(6)": "(6) Sufficient information. The provider, supplier, or beneficiary, as appropriate, must furnish to the intermediary or carrier sufficient information to determine whether payment is due and the amount of payment.",
+        "424.5(b)": "(b) Additional conditions applicable in certain circumstances or to certain services are set forth in other sections of this part.",
+        "424.32(a)": "(a) A claim must meet the following requirements:",
+        "424.32(a)(1)": "(1) A claim must be filed with the appropriate intermediary or carrier on a form prescribed by CMS in accordance with CMS instructions.",
+        "424.32(a)(2)": "(2) A claim for physician services, clinical psychologist services, or clinical social worker services must include appropriate diagnostic coding for those services using ICD-9-CM.",
+        "424.32(a)(3)": "(3) A claim must be signed by the beneficiary or on behalf of the beneficiary (in accordance with \u00a7 424.36).",
+        "424.32(a)(4)": "(4) A claim must be filed within the time limits specified in \u00a7 424.44.",
+        "424.32(a)(5)": "(5) All Part B claims for services furnished to SNF residents (whether filed by the SNF or by another entity) must include the SNF's Medicare provider number and appropriate HCPCS coding.",
+        "424.32(b)": "(b) The prescribed forms for claims are the following:",
+        "424.32(c)": "(c) Where claims forms are available. Excluding forms CMS-1450 and CMS-1500, all claims forms prescribed for use in the Medicare program are distributed free-of-charge to the public, institutions, or organizations. The CMS-1450 and CMS-1500 may be obtained only by commercial purchase. All other claims forms can be obtained upon request from CMS or any Social Security branch or district office, or from Medicare intermediaries or carriers. The CMS-1490S is also available at local Social Security Offices.",
+        "424.32(d)(1)": "(d) Submission of electronic claims\u2014(1) Definitions. For purposes of this paragraph, the following terms have the following meanings:",
+        "424.32(d)(1)(i)": "(i) Claim means a transaction defined at 45 CFR 162.1101(a).",
+        "424.32(d)(1)(ii)": "(ii) Electronic claim means a claim that is submitted via electronic media. A claim submitted via direct data entry is considered to be an electronic claim.",
+        "424.32(d)(1)(iii)": "(iii) Direct data entry is defined at 45 CFR 162.103.",
+        "424.32(d)(1)(iv)": "(iv) Electronic media is defined at 45 CFR 160.103.",
+        "424.32(d)(1)(v)": "(v) Initial Medicare claim means a claim submitted to Medicare for payment under Part A or Part B of the Medicare Program under title XVIII of the Act for initial processing, including claims sent to Medicare for the first time for secondary payment purposes. Initial Medicare claim excludes any adjustment or appeal of a previously submitted claim, and claims submitted for payment under Part C of the Medicare program under title XVIII of the Act.",
+        "424.32(d)(1)(vi)": "(vi) Physician, practitioner, facility, or supplier is a Medicare provider or supplier other than a provider of services.",
+        "424.32(d)(1)(vii)": "(vii) Provider of services means a provider of services as defined in section 1861(u) of the Act.",
+        "424.32(d)(1)(viii)": "(viii) Small provider of services or small supplier means\u2014",
+        "424.32(d)(1)(viii)(A)": "(A) A provider of services with fewer than 25 full-time equivalent employees; or",
+        "424.32(d)(1)(viii)(B)": "(B) A physician, practitioner, facility, or supplier with fewer than 10 full-time equivalent employees.",
+        "424.32(d)(2)": "(2) Submission of electronic claims required. Except for claims to which paragraph (d)(3) or (d)(4) of this section applies, an initial Medicare claim may be paid only if submitted as an electronic claim for processing by the Medicare fiscal intermediary or carrier that serves the physician, practitioner, facility, supplier, or provider of services. This requirement does not apply to any other transactions, including adjustment or appeal of the initial Medicare claim.",
+        "424.32(d)(3)": "(3) Exceptions to requirement to submit electronic claims. The requirement of paragraph (d)(2) of this section is waived for any initial Medicare claim when\u2014",
+        "424.32(d)(3)(i)": "(i) There is no method available for the submission of an electronic claim. This exception includes claims submitted by Medicare beneficiaries and situations in which the standard adopted by the Secretary at 45 FR 162.1102 does not support all of the information necessary for payment of the claim. The Secretary may identify situations coming within this exception in guidance.",
+        "424.32(d)(3)(ii)": "(ii) The entity submitting the claim is a small provider of services or small supplier.",
+        "424.32(d)(4)": "(4) Unusual cases. The Secretary may waive the requirement of paragraph (d)(2) of this section in unusual cases as the Secretary finds appropriate. Unusual cases are deemed to exist in the following situations:",
+        "424.32(d)(4)(i)": "(i) The submission of dental claims.",
+        "424.32(d)(4)(ii)": "(ii) There is a service interruption in the mode of submitting the electronic claim that is outside the control of the entity submitting the claim, for the period of the interruption.",
+        "424.32(d)(4)(iii)": "(iii) The entity submitting the claim submits fewer than 10 claims to Medicare per month, on average.",
+        "424.32(d)(4)(iv)": "(iv) The entity submitting the claim only furnishes services outside of the U.S. territory.",
+        "424.32(d)(4)(v)": "(v) On demonstration, satisfactory to the Secretary, of other extraordinary circumstances precluding submission of electronic claims.",
+        "424.32(d)(5)": "(5) Effective date. This paragraph (d) is effective October 16, 2003, and applies to claims submitted on or after October 16, 2003.",
+        "424.44(a)(1)": "(a) Time limits. (1) Except as provided in paragraphs (b) and (e) of this section, for services furnished on or after January 1, 2010, the claim must be filed no later than the close of the period ending 1 calendar year after the date of service.",
+        "424.44(a)(2)": "(2) Except as provided in paragraphs (b) and (e) of this section and except for services furnished during the last 3 months of 2009, for services furnished before January 1, 2010, the claim must be filed\u2014",
+        "424.44(a)(2)(i)": "(i) On or before December 31 of the following year for services that were furnished during the first 9 months of a calendar year; and",
+        "424.44(a)(2)(ii)": "(ii) On or before December 31st of the second following year for services that were furnished during the last 3 months of the calendar year.",
+        "424.44(a)(3)": "(3) For services furnished during the last 3 months of CY 2009 all claims must be filed no later than December 31, 2010.",
+        "424.44(b)": "(b) Exceptions to time limits. Exceptions to the time limits for filing claims include the following:",
+        "424.44(b)(1)": "(1) The time for filing a claim will be extended if CMS or one of its contractors determines that a failure to meet the deadline in paragraph (a) of this section was caused by error or misrepresentation of an employee, Medicare contractor (including Medicare Administrative Contractor, intermediary, or carrier), or agent of HHS that was performing Medicare functions and acting within the scope of its authority.",
+        "424.44(b)(2)": "(2) The time for filing a claim will be extended if CMS or one of its contractors determines that a failure to meet the deadline in paragraph (a) of this section is caused by all of the following conditions:",
+        "424.44(b)(2)(i)": "(i) At the time the service was furnished the beneficiary was not entitled to Medicare.",
+        "424.44(b)(2)(ii)": "(ii) The beneficiary subsequently received notification of Medicare entitlement effective retroactively to or before the date of the furnished service.",
+        "424.44(b)(3)": "(3) The time for filing a claim will be extended if CMS or one of its contractors determines that a failure to meet the deadline in paragraph (a) of this section is caused by all of the following conditions:",
+        "424.44(b)(3)(i)": "(i) At the time the service was furnished the beneficiary was not entitled to Medicare.",
+        "424.44(b)(3)(ii)": "(ii) The beneficiary subsequently received notification of Medicare entitlement effective retroactively to or before the date of the furnished service.",
+        "424.44(b)(3)(iii)": "(iii) A State Medicaid agency recovered the Medicaid payment for the furnished service from a provider or supplier 6 months or more after the service was furnished.",
+        "424.44(b)(4)": "(4) The time for filing a claim will be extended if CMS or one of its contractors determines that a failure to meet the deadline in paragraph (a) of this section is caused by all of the following conditions:",
+        "424.44(b)(4)(i)": "(i) At the time the service was furnished the beneficiary was enrolled in a Medicare Advantage plan or Program of All-inclusive Care for the Elderly (PACE) provider organization.",
+        "424.44(b)(4)(ii)": "(ii) The beneficiary was subsequently disenrolled from the Medicare Advantage plan or Program of All-inclusive Care for the Elderly (PACE) provider organization effective retroactively to or before the date of the furnished service.",
+        "424.44(b)(4)(iii)": "(iii) The Medicare Advantage plan or Program of All-inclusive Care for the Elderly (PACE) provider organization recovered its payment for the furnished service from a provider or supplier 6 months or more after the service was furnished.",
+        "424.44(b)(5)": "(5) Extension of time. (i) If CMS or one of its contractors determines that a failure to meet the deadline specified in paragraph (a) of this section was caused by error or misrepresentation of an employee, Medicare contractor (including Medicare Administrative Contractor, intermediary, or carrier), or agent of HHS that was performing Medicare functions and acting within the scope of its authority, the time to file a claim will be extended through the last day of the sixth calendar month following the month in which either the beneficiary or the provider or supplier received notification that the error or misrepresentation referenced in paragraph (b)(1) of this section was corrected. No extension of time will be granted for paragraph (b)(1) when the request for that exception is made to CMS or one of its contractors more than 4 years after the date of service.",
+        "424.44(b)(5)(ii)": "(ii) If CMS or one of its contractors determines that both of the conditions are met in paragraph (b)(2) of this section but that all of the conditions in paragraph (b)(3) are not satisfied, the time to file a claim will be extended through the last day of the sixth calendar month following the month in which either the beneficiary or the provider or supplier received notification of Medicare entitlement effective retroactively to or before the date of the furnished service.",
+        "424.44(b)(5)(iii)": "(iii) If CMS or one of its contractors determines that all of the conditions are met in paragraph (b)(3) of this section, the time to file a claim will be extended through the last day of the sixth calendar month following the month in which the State Medicaid agency recovered the Medicaid payment for the furnished service from the provider or supplier.",
+        "424.44(b)(5)(iv)": "(iv) If CMS or one of its contractors determines that all of the conditions are met in paragraph (b)(4) of this section, the time to file a claim will be extended through the last day of the sixth calendar month following the month in which the Medicare Advantage plan or Program of All-inclusive Care for the Elderly (PACE) provider organization recovered its payment for the furnished service from the provider or supplier.",
+        "424.44(c)": "(c) Extension of period ending on a nonworkday. If the last day of the period allowed under paragraph (a) or (b) of this section falls on a Federal nonworkday (a Saturday, Sunday, legal holiday, or a day which by statute or Executive Order is declared to be a nonworkday for Federal employees), the time is extended to the next succeeding workday.",
+        "424.44(d)": "(d) Outpatient diabetes self-management training. CMS makes payment in half-hour increments to an entity for the furnishing of outpatient diabetes self-management training on or after the approval date CMS approves the entity to furnish the services under part 410, subpart H of this chapter.",
+        "424.44(e)": "(e) As specified in \u00a7\u00a7 424.520 and 424.521 of this subpart, there are restrictions on the ability of the following newly-enrolled suppliers to submit claims for items or services furnished prior to the effective date of their Medicare billing privileges:",
+        "424.44(e)(1)": "(1) Physician or nonphysician practitioner organizations.",
+        "424.44(e)(2)": "(2) Physicians.",
+        "424.44(e)(3)": "(3) Nonphysician practitioners.",
+        "424.44(e)(4)": "(4) Independent diagnostic testing facilities."
+      },
+      "models_seen": [
+        "gpt-6-luna-classic"
+      ]
+    },
+    "egm": {
+      "mode": "egm",
+      "sops": [
+        {
+          "section": "424.5",
+          "title": "\u00a7 424.5 Basic conditions.",
+          "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-424/section-424.5",
+          "license": "Public domain (US federal government work, 17 U.S.C. 105)",
+          "chars": 1862,
+          "paragraphs": 10,
+          "llm_calls": 3,
+          "classes": 7,
+          "properties": 6,
+          "object_properties": 6,
+          "subclass_links": 0,
+          "rules": 8,
+          "rules_with_valid_paragraph": 8,
+          "rules_from_goldfish": 8,
+          "normative_paragraphs": 9,
+          "coverage_rules_pct": 88.9,
+          "coverage_terms_pct": 100.0,
+          "uncovered_paragraphs": [],
+          "paragraphs_without_rule": [
+            "424.5(a)(1)"
+          ],
+          "lexically_ungrounded_terms": [
+            "ServiceFurnisher"
+          ],
+          "draft_coverage_rules_pct": 77.8,
+          "review": {
+            "paraphrase": "For Medicare payment, the service must be covered or qualify for limitation-of-liability reimbursement; furnished by a qualified source while the beneficiary is eligible (subject to \u00a7 409.68); and meet applicable certification, claim-filing, and information requirements. Other sections of this part establish additional conditions for certain circumstances or services.",
+            "findings": [
+              {
+                "severity": "Major",
+                "type": "missing_rule",
+                "paragraph": "424.5(b)",
+                "target": "",
+                "detail": "The SOP says other sections of this part set additional conditions in specified circumstances or for specified services; the draft has no rule representing this.",
+                "fix_rule": {
+                  "paragraph": "424.5(b)",
+                  "summary": "Apply additional conditions when specified elsewhere in this part.",
+                  "logic": "IF additional_condition_applies_under_other_section(?c, true) AND additional_condition_met(?c, false) THEN outcome(?c, <deny>)"
+                }
+              },
+              {
+                "severity": "Major",
+                "type": "wrong_rule",
+                "paragraph": "424.5(a)(1)(i)",
+                "target": "424.5-R1-0",
+                "detail": "The rule pays when a service is covered, but coverage is only one condition for payment, not a sufficient basis by itself.",
+                "fix_rule": {
+                  "paragraph": "424.5(a)(1)(i)",
+                  "summary": "Treat covered services as satisfying the service-type condition only.",
+                  "logic": "IF covered_under_part_409_or_410(?c, true) THEN service_type_condition_met(?c, true)"
+                }
+              },
+              {
+                "severity": "Major",
+                "type": "wrong_rule",
+                "paragraph": "424.5(a)(1)(ii)",
+                "target": "424.5-R2-1",
+                "detail": "The rule pays based on this service-type condition alone; the SOP makes limitation-of-liability reimbursement an alternative service type, not a sufficient basis for payment.",
+                "fix_rule": {
+                  "paragraph": "424.5(a)(1)(ii)",
+                  "summary": "Treat qualifying limitation-of-liability services as satisfying the service-type condition only.",
+                  "logic": "IF excluded_as_custodial_or_not_reasonable_and_necessary(?c, true) AND reimbursable_under_405_332_through_405_334(?c, true) THEN service_type_condition_met(?c, true)"
+                }
+              },
+              {
+                "severity": "Major",
+                "type": "wrong_rule",
+                "paragraph": "424.5(a)(2)",
+                "target": "424.5-R3-2",
+                "detail": "The SOP requires a qualified furnisher for payment but does not prescribe denial as the outcome when that condition fails.",
+                "fix_rule": {
+                  "paragraph": "424.5(a)(2)",
+                  "summary": "Require a qualified furnisher without prescribing a failure outcome.",
+                  "logic": "IF furnisher_qualified_at_time_of_service(?c, true) THEN furnisher_condition_met(?c, true)"
+                }
+              },
+              {
+                "severity": "Major",
+                "type": "wrong_rule",
+                "paragraph": "424.5(a)(3)",
+                "target": "424.5-R4-3",
+                "detail": "The rule denies only when the \u00a7 409.68 exception predicate is false, leaving cases where it is true without a payment condition; the exception instead permits payment for specified inpatient services despite ineligibility.",
+                "fix_rule": {
+                  "paragraph": "424.5(a)(3)",
+                  "summary": "Allow the stated \u00a7 409.68 inpatient exception to eligibility.",
+                  "logic": "IF beneficiary_eligible_at_time_of_service(?c, false) AND inpatient_before_exhaustion_notice_409_68(?c, true) THEN eligibility_condition_met(?c, true)"
+                }
+              },
+              {
+                "severity": "Major",
+                "type": "wrong_rule",
+                "paragraph": "424.5(a)(4)",
+                "target": "424.5-R5-4",
+                "detail": "The SOP requires certification and recertification only when required, but the rule prescribes denial when they are missing without specifying that outcome.",
+                "fix_rule": {
+                  "paragraph": "424.5(a)(4)",
+                  "summary": "Require applicable certification and recertification without prescribing a failure outcome.",
+                  "logic": "IF certification_required(?c, true) AND certification_and_recertification_obtained(?c, true) THEN certification_condition_met(?c, true)"
+                }
+              },
+              {
+                "severity": "Major",
+                "type": "wrong_rule",
+                "paragraph": "424.5(a)(5)",
+                "target": "424.5-R6-5",
+                "detail": "The SOP requires filing a claim that includes or references a request for payment; the rule prescribes denial for failure without support and omits the request requirement.",
+                "fix_rule": {
+                  "paragraph": "424.5(a)(5)",
+                  "summary": "Require an appropriate party's claim to include or reference a payment request.",
+                  "logic": "IF payment_claim_filed_by_appropriate_party(?c, true) AND claim_includes_or_references_request_for_payment(?c, true) THEN claim_condition_met(?c, true)"
+                }
+              },
+              {
+                "severity": "Major",
+                "type": "wrong_rule",
+                "paragraph": "424.5(a)(6)",
+                "target": "424.5-R7-6",
+                "detail": "The SOP requires sufficient information but does not prescribe return as the outcome when it is lacking.",
+                "fix_rule": {
+                  "paragraph": "424.5(a)(6)",
+                  "summary": "Require sufficient information without prescribing a failure outcome.",
+                  "logic": "IF sufficient_payment_information_furnished(?c, true) THEN information_condition_met(?c, true)"
+                }
+              },
+              {
+                "severity": "Nit",
+                "type": "ungrounded_node",
+                "paragraph": "",
+                "target": "PaymentClaim",
+                "detail": "The SOP requires a claim but does not establish a distinct PaymentClaim class."
+              },
+              {
+                "severity": "Nit",
+                "type": "ungrounded_node",
+                "paragraph": "",
+                "target": "PaymentInformation",
+                "detail": "The SOP requires sufficient information but does not establish a distinct PaymentInformation class."
+              }
+            ],
+            "applied": 8,
+            "deferred": [
+              {
+                "severity": "Nit",
+                "type": "ungrounded_node",
+                "paragraph": "",
+                "target": "PaymentClaim",
+                "detail": "The SOP requires a claim but does not establish a distinct PaymentClaim class."
+              },
+              {
+                "severity": "Nit",
+                "type": "ungrounded_node",
+                "paragraph": "",
+                "target": "PaymentInformation",
+                "detail": "The SOP requires sufficient information but does not establish a distinct PaymentInformation class."
+              }
+            ]
+          },
+          "class_names": [
+            "Claim",
+            "Service",
+            "ServiceFurnisher",
+            "Beneficiary",
+            "Certification",
+            "PaymentClaim",
+            "PaymentInformation"
+          ],
+          "property_names": [
+            "hasService",
+            "furnishedBy",
+            "forBeneficiary",
+            "hasCertification",
+            "hasPaymentClaim",
+            "hasPaymentInformation"
+          ],
+          "prompt_tokens": 2862,
+          "completion_tokens": 1961,
+          "goldfish_tokens": 2536,
+          "memory_reuse_hits": 0,
+          "memory_lookups": 14,
+          "latency_ms": {
+            "parse": 5,
+            "llm": 23530,
+            "normalize_owl": 13,
+            "total_wall": 55
+          }
+        },
+        {
+          "section": "424.32",
+          "title": "\u00a7 424.32 Basic requirements for all claims.",
+          "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-424/section-424.32",
+          "license": "Public domain (US federal government work, 17 U.S.C. 105)",
+          "chars": 5119,
+          "paragraphs": 30,
+          "llm_calls": 5,
+          "classes": 16,
+          "properties": 14,
+          "object_properties": 14,
+          "subclass_links": 0,
+          "rules": 23,
+          "rules_with_valid_paragraph": 23,
+          "rules_from_goldfish": 4,
+          "normative_paragraphs": 26,
+          "coverage_rules_pct": 57.7,
+          "coverage_terms_pct": 88.5,
+          "uncovered_paragraphs": [
+            {
+              "id": "424.32(d)(1)(iii)",
+              "text": "(iii) Direct data entry is defined at 45 CFR 162.103."
+            },
+            {
+              "id": "424.32(d)(1)(iv)",
+              "text": "(iv) Electronic media is defined at 45 CFR 160.103."
+            },
+            {
+              "id": "424.32(d)(1)(viii)(B)",
+              "text": "(B) A physician, practitioner, facility, or supplier with fewer than 10 full-time equivalent employees."
+            }
+          ],
+          "paragraphs_without_rule": [
+            "424.32(d)(1)(i)",
+            "424.32(d)(1)(ii)",
+            "424.32(d)(1)(iii)",
+            "424.32(d)(1)(iv)",
+            "424.32(d)(1)(v)",
+            "424.32(d)(1)(vi)",
+            "424.32(d)(1)(vii)",
+            "424.32(d)(1)(viii)",
+            "424.32(d)(1)(viii)(A)",
+            "424.32(d)(1)(viii)(B)",
+            "424.32(d)(3)"
+          ],
+          "lexically_ungrounded_terms": [
+            "FilingRecipient",
+            "Signature",
+            "FilingDeadline",
+            "ClaimSubmitter",
+            "hasSignature",
+            "hasFilingDeadline"
+          ],
+          "draft_coverage_rules_pct": 57.7,
+          "review": {
+            "paraphrase": "Claims must be filed with the appropriate intermediary or carrier on a CMS-prescribed form, meet service-specific coding, beneficiary-signature, and filing-time requirements, and include specified information for Part B services to SNF residents. Initial Medicare claims generally must be submitted electronically, subject to stated exceptions and waivers; the electronic-submission rule applies to claims submitted on or after October 16, 2003.",
+            "findings": [
+              {
+                "severity": "Major",
+                "type": "wrong_rule",
+                "paragraph": "424.32(a)(1)",
+                "target": "424.32-R1-0",
+                "detail": "The OR condition denies a claim if either requirement fails, but the first predicate is phrased as a positive condition with false, making the rule's truth conditions unreliable and inconsistent with the requirement.",
+                "fix_rule": {
+                  "paragraph": "424.32(a)(1)",
+                  "summary": "Deny if either filing requirement is unmet.",
+                  "logic": "IF filed_with_appropriate_intermediary_or_carrier(?c, false) OR cms_prescribed_form_and_instructions_followed(?c, false) THEN outcome(?c, deny)"
+                }
+              },
+              {
+                "severity": "Major",
+                "type": "wrong_rule",
+                "paragraph": "424.32(c)",
+                "target": "424.32-R1-5; 424.32-R2-6; 424.32-R3-7; 424.32-R4-8",
+                "detail": "Paragraph (c) describes form distribution and availability, not claim payment eligibility, so these rules' pay outcomes are unsupported.",
+                "fix_rule": {
+                  "paragraph": "424.32(c)",
+                  "summary": "State form availability without determining claim payment.",
+                  "logic": "IF prescribed_claim_form(?c, value) THEN outcome(?c, pay)"
+                }
+              },
+              {
+                "severity": "Major",
+                "type": "wrong_rule",
+                "paragraph": "424.32(d)(5)",
+                "target": "424.32-R12-20",
+                "detail": "The effective-date rule does not direct payment for claims submitted before the date; it only limits when paragraph (d) applies.",
+                "fix_rule": {
+                  "paragraph": "424.32(d)(5)",
+                  "summary": "Apply electronic-submission rules only from the effective date.",
+                  "logic": "IF claim_submission_date_on_or_after_2003_10_16(?c, true) THEN outcome(?c, pend)"
+                }
+              },
+              {
+                "severity": "Major",
+                "type": "missing_rule",
+                "paragraph": "424.32(b)",
+                "target": "",
+                "detail": "The draft omits paragraph (b)'s prescribed-claim-forms provision, whose content is absent from the supplied SOP text.",
+                "fix_rule": {
+                  "paragraph": "424.32(b)",
+                  "summary": "No executable form rule can be derived from the supplied text.",
+                  "logic": "IF prescribed_claim_form(?c, unknown) THEN outcome(?c, pend)"
+                }
+              },
+              {
+                "severity": "Major",
+                "type": "missing_rule",
+                "paragraph": "424.32(d)(1)",
+                "target": "",
+                "detail": "The draft omits the definitions governing electronic claim, initial Medicare claim, provider categories, and small-provider thresholds that determine rule applicability.",
+                "fix_rule": {
+                  "paragraph": "424.32(d)(1)",
+                  "summary": "Classify claim and submitter using the stated definitions.",
+                  "logic": "IF initial_medicare_claim(?c, true) THEN outcome(?c, pend)"
+                }
+              },
+              {
+                "severity": "Major",
+                "type": "ambiguity",
+                "paragraph": "424.32(d)(2)",
+                "target": "424.32-R1-9",
+                "detail": "The rule treats any initial claim lacking electronic submission as denyable, but the SOP says it may be paid only electronically and specifies exceptions; it does not prescribe denial as the disposition.",
+                "fix_rule": {
+                  "paragraph": "424.32(d)(2)",
+                  "summary": "Apply electronic filing condition without asserting a prescribed denial.",
+                  "logic": "IF initial_medicare_claim(?c, true) AND electronic_claim_submitted(?c, false) AND electronic_submission_exception(?c, false) THEN outcome(?c, pend)"
+                }
+              },
+              {
+                "severity": "Major",
+                "type": "ambiguity",
+                "paragraph": "424.32(d)(3)",
+                "target": "424.32-R4-13; 424.32-R5-14; 424.32-R6-15",
+                "detail": "Waiving electronic submission does not itself establish that a claim is payable; these rules encode each exception as an unconditional pay outcome.",
+                "fix_rule": {
+                  "paragraph": "424.32(d)(3)",
+                  "summary": "Treat the condition as an electronic-submission waiver only.",
+                  "logic": "IF initial_medicare_claim(?c, true) AND electronic_submission_exception(?c, true) THEN outcome(?c, pend)"
+                }
+              },
+              {
+                "severity": "Major",
+                "type": "ambiguity",
+                "paragraph": "424.32(d)(4)",
+                "target": "424.32-R7-16; 424.32-R8-17; 424.32-R9-18; 424.32-R10-19; 424.32-R11-20",
+                "detail": "The unusual-case provisions authorize a waiver of electronic submission, not automatic payment; the pay outcomes exceed the text.",
+                "fix_rule": {
+                  "paragraph": "424.32(d)(4)",
+                  "summary": "Treat unusual cases as waivers, not payment decisions.",
+                  "logic": "IF initial_medicare_claim(?c, true) AND unusual_case_qualifies(?c, true) THEN outcome(?c, pend)"
+                }
+              },
+              {
+                "severity": "Nit",
+                "type": "ungrounded_node",
+                "paragraph": "424.32(b)",
+                "target": "PaymentClaim; PaymentInformation",
+                "detail": "These classes have no basis in the supplied SOP text; paragraph (b) is present only as a heading with no form list or payment-claim concept."
+              }
+            ],
+            "applied": 4,
+            "deferred": [
+              {
+                "severity": "Major",
+                "type": "wrong_rule",
+                "paragraph": "424.32(c)",
+                "target": "424.32-R1-5; 424.32-R2-6; 424.32-R3-7; 424.32-R4-8",
+                "detail": "Paragraph (c) describes form distribution and availability, not claim payment eligibility, so these rules' pay outcomes are unsupported.",
+                "fix_rule": {
+                  "paragraph": "424.32(c)",
+                  "summary": "State form availability without determining claim payment.",
+                  "logic": "IF prescribed_claim_form(?c, value) THEN outcome(?c, pay)"
+                }
+              },
+              {
+                "severity": "Major",
+                "type": "ambiguity",
+                "paragraph": "424.32(d)(2)",
+                "target": "424.32-R1-9",
+                "detail": "The rule treats any initial claim lacking electronic submission as denyable, but the SOP says it may be paid only electronically and specifies exceptions; it does not prescribe denial as the disposition.",
+                "fix_rule": {
+                  "paragraph": "424.32(d)(2)",
+                  "summary": "Apply electronic filing condition without asserting a prescribed denial.",
+                  "logic": "IF initial_medicare_claim(?c, true) AND electronic_claim_submitted(?c, false) AND electronic_submission_exception(?c, false) THEN outcome(?c, pend)"
+                }
+              },
+              {
+                "severity": "Major",
+                "type": "ambiguity",
+                "paragraph": "424.32(d)(3)",
+                "target": "424.32-R4-13; 424.32-R5-14; 424.32-R6-15",
+                "detail": "Waiving electronic submission does not itself establish that a claim is payable; these rules encode each exception as an unconditional pay outcome.",
+                "fix_rule": {
+                  "paragraph": "424.32(d)(3)",
+                  "summary": "Treat the condition as an electronic-submission waiver only.",
+                  "logic": "IF initial_medicare_claim(?c, true) AND electronic_submission_exception(?c, true) THEN outcome(?c, pend)"
+                }
+              },
+              {
+                "severity": "Major",
+                "type": "ambiguity",
+                "paragraph": "424.32(d)(4)",
+                "target": "424.32-R7-16; 424.32-R8-17; 424.32-R9-18; 424.32-R10-19; 424.32-R11-20",
+                "detail": "The unusual-case provisions authorize a waiver of electronic submission, not automatic payment; the pay outcomes exceed the text.",
+                "fix_rule": {
+                  "paragraph": "424.32(d)(4)",
+                  "summary": "Treat unusual cases as waivers, not payment decisions.",
+                  "logic": "IF initial_medicare_claim(?c, true) AND unusual_case_qualifies(?c, true) THEN outcome(?c, pend)"
+                }
+              },
+              {
+                "severity": "Nit",
+                "type": "ungrounded_node",
+                "paragraph": "424.32(b)",
+                "target": "PaymentClaim; PaymentInformation",
+                "detail": "These classes have no basis in the supplied SOP text; paragraph (b) is present only as a heading with no form list or payment-claim concept."
+              }
+            ]
+          },
+          "class_names": [
+            "Claim",
+            "Service",
+            "Beneficiary",
+            "FilingRecipient",
+            "ClaimForm",
+            "DiagnosticCode",
+            "Signature",
+            "FilingDeadline",
+            "SNF",
+            "ProviderNumber",
+            "HCPCSCode",
+            "PaymentClaim",
+            "PaymentInformation",
+            "ClaimSubmitter",
+            "ProviderOfServices",
+            "SmallProviderOrSupplier"
+          ],
+          "property_names": [
+            "hasService",
+            "furnishedBy",
+            "forBeneficiary",
+            "filedWith",
+            "usesClaimForm",
+            "hasDiagnosticCode",
+            "hasSignature",
+            "hasFilingDeadline",
+            "furnishedToSNFResident",
+            "SNFProviderNumber",
+            "hasHCPCSCode",
+            "prescribed_claim_form",
+            "hasPaymentClaim",
+            "hasPaymentInformation"
+          ],
+          "prompt_tokens": 6953,
+          "completion_tokens": 3678,
+          "goldfish_tokens": 4345,
+          "memory_reuse_hits": 10,
+          "memory_lookups": 42,
+          "latency_ms": {
+            "parse": 3,
+            "llm": 42623,
+            "normalize_owl": 24,
+            "total_wall": 111568
+          }
+        },
+        {
+          "section": "424.44",
+          "title": "\u00a7 424.44 Time limits for filing claims.",
+          "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-424/section-424.44",
+          "license": "Public domain (US federal government work, 17 U.S.C. 105)",
+          "chars": 6882,
+          "paragraphs": 29,
+          "llm_calls": 6,
+          "classes": 15,
+          "properties": 9,
+          "object_properties": 8,
+          "subclass_links": 4,
+          "rules": 26,
+          "rules_with_valid_paragraph": 24,
+          "rules_from_goldfish": 3,
+          "normative_paragraphs": 24,
+          "coverage_rules_pct": 79.2,
+          "coverage_terms_pct": 100.0,
+          "uncovered_paragraphs": [],
+          "paragraphs_without_rule": [
+            "424.44(a)(2)",
+            "424.44(b)(3)(i)",
+            "424.44(b)(3)(ii)",
+            "424.44(b)(3)(iii)",
+            "424.44(b)(5)"
+          ],
+          "lexically_ungrounded_terms": [],
+          "draft_coverage_rules_pct": 83.3,
+          "review": {
+            "paraphrase": "Claims generally must be filed within one calendar year for services on or after January 1, 2010; earlier services have specified year-end deadlines, including a special deadline for late-2009 services. CMS or its contractor may extend deadlines for listed error, entitlement, Medicaid-recovery, or Medicare Advantage/PACE circumstances, with specified extension periods; deadlines ending on Federal nonworkdays move to the next workday. The section also sets payment terms for approved diabetes-training entities and identifies newly enrolled supplier types subject to pre-effective-date billing restrictions.",
+            "findings": [
+              {
+                "severity": "Major",
+                "type": "wrong_rule",
+                "paragraph": "424.44(b)(2)",
+                "target": "424.44-R2-5; 424.44-R3-6",
+                "detail": "These rules independently grant extensions, but the exception requires both lack of entitlement at service and subsequent retroactive entitlement notification, plus a CMS/contractor determination that this caused the missed deadline.",
+                "fix_rule": {
+                  "paragraph": "424.44(b)(2)",
+                  "summary": "Extend only when both entitlement conditions caused the missed deadline.",
+                  "logic": "IF cms_or_contractor_determines_deadline_failure_caused_by_both_lack_of_entitlement_at_service_and_subsequent_retroactive_entitlement_notification(?c) THEN outcome(?c, extend_filing_deadline)"
+                }
+              },
+              {
+                "severity": "Major",
+                "type": "wrong_rule",
+                "paragraph": "424.44(b)(3)",
+                "target": "424.44-R4-7",
+                "detail": "Medicaid recovery alone does not qualify; the exception also requires lack of entitlement at service, subsequent retroactive entitlement, and a CMS/contractor causation determination.",
+                "fix_rule": {
+                  "paragraph": "424.44(b)(3)",
+                  "summary": "Require all entitlement and recovery conditions and causation.",
+                  "logic": "IF cms_or_contractor_determines_deadline_failure_caused_by_lack_of_entitlement_retroactive_entitlement_and_medicaid_recovery_at_least_six_months_after_service(?c) THEN outcome(?c, extend_filing_deadline)"
+                }
+              },
+              {
+                "severity": "Major",
+                "type": "wrong_rule",
+                "paragraph": "424.44(b)(4)",
+                "target": "424.44-R5-9; 424.44-R6-10; 424.44-R7-11",
+                "detail": "Each condition is treated as independently sufficient, but extension requires all three conditions and a CMS/contractor determination that they caused the missed deadline.",
+                "fix_rule": {
+                  "paragraph": "424.44(b)(4)",
+                  "summary": "Require all three MA/PACE conditions and causation.",
+                  "logic": "IF cms_or_contractor_determines_deadline_failure_caused_by_enrollment_retroactive_disenrollment_and_recovery_at_least_six_months_after_service(?c) THEN outcome(?c, extend_filing_deadline)"
+                }
+              },
+              {
+                "severity": "Major",
+                "type": "missing_rule",
+                "paragraph": "424.44(b)(5)(i)",
+                "target": "424.44-R8-12",
+                "detail": "The four-year bar applies when the exception request is made more than four years after service, not merely when it is outside a four-year window; the rule also omits that the extension runs from notice received by either beneficiary or provider/supplier.",
+                "fix_rule": {
+                  "paragraph": "424.44(b)(5)(i)",
+                  "summary": "Set extension from either party\u2019s notice; bar requests made after four years.",
+                  "logic": "IF qualifying_error_exception(?c) AND exception_request_made_within_four_years_of_service(?c) THEN outcome(?c, deadline_sixth_calendar_month_after_either_party_received_correction_notice)"
+                }
+              },
+              {
+                "severity": "Major",
+                "type": "wrong_rule",
+                "paragraph": "424.44(e)",
+                "target": "424.44-R2-20; 424.44-R3-21; 424.44-R4-22; 424.44-R5-23",
+                "detail": "The type-specific rules omit the newly-enrolled condition, so they impose restrictions on any listed supplier billing for pre-effective-date services.",
+                "fix_rule": {
+                  "paragraph": "424.44(e)",
+                  "summary": "Apply listed-supplier restrictions only to newly enrolled suppliers.",
+                  "logic": "IF newly_enrolled_supplier(?c) AND listed_supplier_type(?c) AND service_furnished_before_medicare_billing_privileges_effective_date(?c) THEN outcome(?c, pend)"
+                }
+              },
+              {
+                "severity": "Major",
+                "type": "missing_rule",
+                "paragraph": "424.44(c)",
+                "target": "424.44-R1-15",
+                "detail": "The rule states that the deadline extends to the next workday but encodes only a deadline-extension action, not the required next-workday date.",
+                "fix_rule": {
+                  "paragraph": "424.44(c)",
+                  "summary": "Set a nonworkday deadline to the next succeeding workday.",
+                  "logic": "IF last_day_of_allowed_period_is_federal_nonworkday(?c) THEN outcome(?c, deadline_next_succeeding_workday)"
+                }
+              },
+              {
+                "severity": "Nit",
+                "type": "ungrounded_node",
+                "paragraph": "424.44(a)(1)",
+                "target": "PaymentClaim",
+                "detail": "The SOP does not define or refer to a PaymentClaim class."
+              },
+              {
+                "severity": "Nit",
+                "type": "ungrounded_node",
+                "paragraph": "424.44(a)(1)",
+                "target": "ProviderOfServices",
+                "detail": "The SOP does not define or refer to a ProviderOfServices class."
+              },
+              {
+                "severity": "Nit",
+                "type": "ungrounded_node",
+                "paragraph": "424.44(a)(1)",
+                "target": "hasPaymentClaim",
+                "detail": "The SOP does not establish a hasPaymentClaim property."
+              }
+            ],
+            "applied": 3,
+            "deferred": [
+              {
+                "severity": "Major",
+                "type": "wrong_rule",
+                "paragraph": "424.44(b)(2)",
+                "target": "424.44-R2-5; 424.44-R3-6",
+                "detail": "These rules independently grant extensions, but the exception requires both lack of entitlement at service and subsequent retroactive entitlement notification, plus a CMS/contractor determination that this caused the missed deadline.",
+                "fix_rule": {
+                  "paragraph": "424.44(b)(2)",
+                  "summary": "Extend only when both entitlement conditions caused the missed deadline.",
+                  "logic": "IF cms_or_contractor_determines_deadline_failure_caused_by_both_lack_of_entitlement_at_service_and_subsequent_retroactive_entitlement_notification(?c) THEN outcome(?c, extend_filing_deadline)"
+                }
+              },
+              {
+                "severity": "Major",
+                "type": "wrong_rule",
+                "paragraph": "424.44(b)(4)",
+                "target": "424.44-R5-9; 424.44-R6-10; 424.44-R7-11",
+                "detail": "Each condition is treated as independently sufficient, but extension requires all three conditions and a CMS/contractor determination that they caused the missed deadline.",
+                "fix_rule": {
+                  "paragraph": "424.44(b)(4)",
+                  "summary": "Require all three MA/PACE conditions and causation.",
+                  "logic": "IF cms_or_contractor_determines_deadline_failure_caused_by_enrollment_retroactive_disenrollment_and_recovery_at_least_six_months_after_service(?c) THEN outcome(?c, extend_filing_deadline)"
+                }
+              },
+              {
+                "severity": "Major",
+                "type": "wrong_rule",
+                "paragraph": "424.44(e)",
+                "target": "424.44-R2-20; 424.44-R3-21; 424.44-R4-22; 424.44-R5-23",
+                "detail": "The type-specific rules omit the newly-enrolled condition, so they impose restrictions on any listed supplier billing for pre-effective-date services.",
+                "fix_rule": {
+                  "paragraph": "424.44(e)",
+                  "summary": "Apply listed-supplier restrictions only to newly enrolled suppliers.",
+                  "logic": "IF newly_enrolled_supplier(?c) AND listed_supplier_type(?c) AND service_furnished_before_medicare_billing_privileges_effective_date(?c) THEN outcome(?c, pend)"
+                }
+              },
+              {
+                "severity": "Nit",
+                "type": "ungrounded_node",
+                "paragraph": "424.44(a)(1)",
+                "target": "PaymentClaim",
+                "detail": "The SOP does not define or refer to a PaymentClaim class."
+              },
+              {
+                "severity": "Nit",
+                "type": "ungrounded_node",
+                "paragraph": "424.44(a)(1)",
+                "target": "ProviderOfServices",
+                "detail": "The SOP does not define or refer to a ProviderOfServices class."
+              },
+              {
+                "severity": "Nit",
+                "type": "ungrounded_node",
+                "paragraph": "424.44(a)(1)",
+                "target": "hasPaymentClaim",
+                "detail": "The SOP does not establish a hasPaymentClaim property."
+              }
+            ]
+          },
+          "class_names": [
+            "Claim",
+            "Service",
+            "Beneficiary",
+            "PaymentClaim",
+            "FilingDeadline",
+            "ProviderOfServices",
+            "Deadline",
+            "FederalNonworkday",
+            "Workday",
+            "Entity",
+            "Supplier",
+            "PhysicianOrNonphysicianPractitionerOrganization",
+            "Physician",
+            "NonphysicianPractitioner",
+            "IndependentDiagnosticTestingFacility"
+          ],
+          "property_names": [
+            "hasService",
+            "furnishedBy",
+            "filedWith",
+            "forBeneficiary",
+            "hasPaymentClaim",
+            "hasFilingDeadline",
+            "deadlineFallsOn",
+            "extendedDeadlineFallsOn",
+            "isNextSucceedingWorkday"
+          ],
+          "prompt_tokens": 9545,
+          "completion_tokens": 3600,
+          "goldfish_tokens": 4900,
+          "memory_reuse_hits": 12,
+          "memory_lookups": 38,
+          "latency_ms": {
+            "parse": 2,
+            "llm": 41374,
+            "normalize_owl": 40,
+            "total_wall": 317773
+          }
+        }
+      ],
+      "claims": [
+        {
+          "id": "claim-A",
+          "facts": {
+            "service_date": "2026-02-10",
+            "filed_date": "2026-05-04",
+            "form": "CMS-1500",
+            "diagnosis_coding": "ICD-10-CM codes present",
+            "signed_by": "beneficiary",
+            "physician_certification": "present",
+            "services_furnished_by": "enrolled provider",
+            "exception_claimed": "none"
+          },
+          "expected": "pay",
+          "expected_why": "Meets 424.32(a)(1)-(3) and 424.44(a)(1) (filed within 1 calendar year of service); 424.5 conditions stated as met.",
+          "llm_outcome": "pend",
+          "correct": false,
+          "reasoning": "The claim was filed within one calendar year of the service date, so the stated filing-deadline denial rule does not apply. The supplied facts do not establish the conditions needed to determine payment or denial under the other rules, including SNF-resident status, required coding, and supplier effective-date status.",
+          "confidence": 0.18,
+          "cited_paragraphs": [],
+          "citations_valid": false,
+          "rules_sent": 12,
+          "llm_facts": [
+            "service_date_on_or_after(c1, 2026-02-10)",
+            "filed_after_one_calendar_year(c1, false)",
+            "beneficiary_or_authorized_representative_signature_present(c1, true)"
+          ],
+          "engine_inferred": [],
+          "engine_outcomes": [],
+          "engine_agrees": false,
+          "goldfish": {
+            "verdict": "disagree",
+            "correct_outcome": "return",
+            "severity": "Major",
+            "detail": "No valid SOP paragraphs are cited, so the decision\u2019s rationale cannot be checked against the SOP as required. Return the decision for valid citations; the supplied claim facts alone do not establish a different outcome."
+          },
+          "flagged_for_human": true,
+          "goldfish_tokens": {
+            "prompt_tokens": 518,
+            "completion_tokens": 64,
+            "total_tokens": 582,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "truncated": false,
+          "goldfish_correct": true,
+          "tokens": {
+            "prompt_tokens": 1143,
+            "completion_tokens": 135,
+            "total_tokens": 1278,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 1140,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": {
+            "llm": 5076,
+            "rule_engine": 94
+          }
+        },
+        {
+          "id": "claim-B",
+          "facts": {
+            "service_date": "2024-11-03",
+            "filed_date": "2026-03-20",
+            "form": "CMS-1500",
+            "diagnosis_coding": "ICD-10-CM codes present",
+            "signed_by": "beneficiary",
+            "physician_certification": "present",
+            "services_furnished_by": "enrolled provider",
+            "exception_claimed": "none"
+          },
+          "expected": "deny",
+          "expected_why": "424.44(a)(1): 'the claim must be filed no later than the close of the period ending 1 calendar year after the date of service'; filed ~16.5 months after service, no 424.44(b) exception claimed.",
+          "llm_outcome": "deny",
+          "correct": true,
+          "reasoning": "The service date is on or after 2010-01-01, and the claim was filed more than one calendar year after the service date. The filing-deadline rule therefore directs denial.",
+          "confidence": 1,
+          "cited_paragraphs": [
+            "424.44(a)(1)"
+          ],
+          "citations_valid": true,
+          "rules_sent": 12,
+          "llm_facts": [
+            "service_date_on_or_after(c1, 2010-01-01)",
+            "filed_after_one_calendar_year(c1, true)"
+          ],
+          "engine_inferred": [],
+          "engine_outcomes": [],
+          "engine_agrees": false,
+          "goldfish": {
+            "verdict": "agree",
+            "correct_outcome": "deny",
+            "severity": "none",
+            "detail": "The service was furnished after January 1, 2010, and the claim was filed more than one calendar year after the date of service. Under the cited paragraph, the filing deadline was missed."
+          },
+          "flagged_for_human": false,
+          "goldfish_tokens": {
+            "prompt_tokens": 563,
+            "completion_tokens": 63,
+            "total_tokens": 626,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "truncated": false,
+          "goldfish_correct": true,
+          "tokens": {
+            "prompt_tokens": 1143,
+            "completion_tokens": 104,
+            "total_tokens": 1247,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 1140,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": {
+            "llm": 5417,
+            "rule_engine": 79
+          }
+        },
+        {
+          "id": "claim-C",
+          "facts": {
+            "service_date": "2026-06-01",
+            "filed_date": "2026-07-15",
+            "form": "CMS-1500",
+            "diagnosis_coding": "ICD-10-CM codes present",
+            "signed_by": "nobody (signature missing)",
+            "physician_certification": "present",
+            "services_furnished_by": "enrolled provider",
+            "exception_claimed": "none"
+          },
+          "expected": "return",
+          "expected_why": "424.32(a)(3): 'A claim must be signed by the beneficiary or on behalf of the beneficiary'. Unsigned, it fails the basic claim requirements, so it goes back for correction rather than a merits denial (outcome names are this evaluation's, not the SOP's).",
+          "llm_outcome": "deny",
+          "correct": false,
+          "reasoning": "The claim is missing the beneficiary or authorized representative\u2019s signature, which requires denial under the stated rules. The service was filed within one calendar year, and no other provided rule changes the outcome.",
+          "confidence": 1,
+          "cited_paragraphs": [
+            "424.32(a)(3)"
+          ],
+          "citations_valid": true,
+          "rules_sent": 12,
+          "llm_facts": [
+            "beneficiary_or_authorized_representative_signature_present(c1, false)",
+            "service_date_on_or_after(c1, 2026-01-01)",
+            "filed_after_one_calendar_year(c1, false)"
+          ],
+          "engine_inferred": [
+            "outcome(c1, deny)"
+          ],
+          "engine_outcomes": [
+            "deny"
+          ],
+          "engine_agrees": true,
+          "goldfish": {
+            "verdict": "disagree",
+            "correct_outcome": "return",
+            "severity": "Major",
+            "detail": "The cited paragraph requires a beneficiary or authorized representative signature but does not state that a missing signature requires denial. The stated defect supports returning the claim for correction, not denying it."
+          },
+          "flagged_for_human": true,
+          "goldfish_tokens": {
+            "prompt_tokens": 528,
+            "completion_tokens": 59,
+            "total_tokens": 587,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "truncated": false,
+          "goldfish_correct": true,
+          "tokens": {
+            "prompt_tokens": 1197,
+            "completion_tokens": 118,
+            "total_tokens": 1315,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 1194,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": {
+            "llm": 7697,
+            "rule_engine": 72
+          }
+        }
+      ],
+      "llm_calls": [
+        {
+          "sop": "424.5",
+          "tag": "elephant-424.5(a)",
+          "role": "draft",
+          "endpoint": "https://text.pollinations.ai/openai",
+          "model": "gpt-6-luna-classic",
+          "usage": {
+            "prompt_tokens": 875,
+            "completion_tokens": 809,
+            "total_tokens": 1684,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": 7505,
+          "prompt_chars": 2631,
+          "finish_reason": "stop"
+        },
+        {
+          "sop": "424.5",
+          "tag": "elephant-424.5(b)",
+          "role": "draft",
+          "endpoint": "https://text.pollinations.ai/openai",
+          "model": "gpt-6-luna-classic",
+          "usage": {
+            "prompt_tokens": 567,
+            "completion_tokens": 36,
+            "total_tokens": 603,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": 5726,
+          "prompt_chars": 1348,
+          "finish_reason": "stop"
+        },
+        {
+          "sop": "424.5",
+          "tag": "goldfish-review-424.5",
+          "role": "goldfish",
+          "endpoint": "https://text.pollinations.ai/openai",
+          "model": "gpt-6-luna-classic",
+          "usage": {
+            "prompt_tokens": 1420,
+            "completion_tokens": 1116,
+            "total_tokens": 2536,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 1417,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": 10299,
+          "prompt_chars": 4663,
+          "finish_reason": "stop"
+        },
+        {
+          "sop": "424.32",
+          "tag": "elephant-424.32(a)",
+          "role": "draft",
+          "endpoint": "https://text.pollinations.ai/openai",
+          "model": "gpt-6-luna-classic",
+          "usage": {
+            "prompt_tokens": 757,
+            "completion_tokens": 898,
+            "total_tokens": 1655,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": 8581,
+          "prompt_chars": 2102,
+          "finish_reason": "stop"
+        },
+        {
+          "sop": "424.32",
+          "tag": "elephant-424.32(b)",
+          "role": "draft",
+          "endpoint": "https://text.pollinations.ai/openai",
+          "model": "gpt-6-luna-classic",
+          "usage": {
+            "prompt_tokens": 651,
+            "completion_tokens": 55,
+            "total_tokens": 706,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": 6844,
+          "prompt_chars": 1674,
+          "finish_reason": "stop"
+        },
+        {
+          "sop": "424.32",
+          "tag": "elephant-424.32(c)",
+          "role": "draft",
+          "endpoint": "https://text.pollinations.ai/openai",
+          "model": "gpt-6-luna-classic",
+          "usage": {
+            "prompt_tokens": 758,
+            "completion_tokens": 423,
+            "total_tokens": 1181,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": 7843,
+          "prompt_chars": 2185,
+          "finish_reason": "stop"
+        },
+        {
+          "sop": "424.32",
+          "tag": "elephant-424.32(d)(1)",
+          "role": "draft",
+          "endpoint": "https://text.pollinations.ai/openai",
+          "model": "gpt-6-luna-classic",
+          "usage": {
+            "prompt_tokens": 1567,
+            "completion_tokens": 1177,
+            "total_tokens": 2744,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 1564,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": 9877,
+          "prompt_chars": 5555,
+          "finish_reason": "stop"
+        },
+        {
+          "sop": "424.32",
+          "tag": "goldfish-review-424.32",
+          "role": "goldfish",
+          "endpoint": "https://text.pollinations.ai/openai",
+          "model": "gpt-6-luna-classic",
+          "usage": {
+            "prompt_tokens": 3220,
+            "completion_tokens": 1125,
+            "total_tokens": 4345,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 3217,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": 9478,
+          "prompt_chars": 11553,
+          "finish_reason": "stop"
+        },
+        {
+          "sop": "424.44",
+          "tag": "elephant-424.44(a)(1)",
+          "role": "draft",
+          "endpoint": "https://text.pollinations.ai/openai",
+          "model": "gpt-6-luna-classic",
+          "usage": {
+            "prompt_tokens": 1027,
+            "completion_tokens": 507,
+            "total_tokens": 1534,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 1024,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": 6549,
+          "prompt_chars": 3238,
+          "finish_reason": "stop"
+        },
+        {
+          "sop": "424.44",
+          "tag": "elephant-424.44(b)",
+          "role": "draft",
+          "endpoint": "https://text.pollinations.ai/openai",
+          "model": "gpt-6-luna-classic",
+          "usage": {
+            "prompt_tokens": 1879,
+            "completion_tokens": 958,
+            "total_tokens": 2837,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 1876,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": 8432,
+          "prompt_chars": 7481,
+          "finish_reason": "stop"
+        },
+        {
+          "sop": "424.44",
+          "tag": "elephant-424.44(c)",
+          "role": "draft",
+          "endpoint": "https://text.pollinations.ai/openai",
+          "model": "gpt-6-luna-classic",
+          "usage": {
+            "prompt_tokens": 951,
+            "completion_tokens": 213,
+            "total_tokens": 1164,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": 5577,
+          "prompt_chars": 3077,
+          "finish_reason": "stop"
+        },
+        {
+          "sop": "424.44",
+          "tag": "elephant-424.44(d)",
+          "role": "draft",
+          "endpoint": "https://text.pollinations.ai/openai",
+          "model": "gpt-6-luna-classic",
+          "usage": {
+            "prompt_tokens": 927,
+            "completion_tokens": 329,
+            "total_tokens": 1256,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": 6043,
+          "prompt_chars": 3000,
+          "finish_reason": "stop"
+        },
+        {
+          "sop": "424.44",
+          "tag": "elephant-424.44(e)",
+          "role": "draft",
+          "endpoint": "https://text.pollinations.ai/openai",
+          "model": "gpt-6-luna-classic",
+          "usage": {
+            "prompt_tokens": 988,
+            "completion_tokens": 466,
+            "total_tokens": 1454,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": 5761,
+          "prompt_chars": 3174,
+          "finish_reason": "stop"
+        },
+        {
+          "sop": "424.44",
+          "tag": "goldfish-review-424.44",
+          "role": "goldfish",
+          "endpoint": "https://text.pollinations.ai/openai",
+          "model": "gpt-6-luna-classic",
+          "usage": {
+            "prompt_tokens": 3773,
+            "completion_tokens": 1127,
+            "total_tokens": 4900,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 3770,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": 9012,
+          "prompt_chars": 14464,
+          "finish_reason": "stop"
+        },
+        {
+          "sop": "claim",
+          "tag": "decide-egm-claim-A",
+          "role": "draft",
+          "endpoint": "https://text.pollinations.ai/openai",
+          "model": "gpt-6-luna-classic",
+          "usage": {
+            "prompt_tokens": 1143,
+            "completion_tokens": 135,
+            "total_tokens": 1278,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 1140,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": 5076,
+          "prompt_chars": 3355,
+          "finish_reason": "stop"
+        },
+        {
+          "sop": "claim",
+          "tag": "goldfish-decision-claim-A",
+          "role": "goldfish",
+          "endpoint": "https://text.pollinations.ai/openai",
+          "model": "gpt-6-luna-classic",
+          "usage": {
+            "prompt_tokens": 518,
+            "completion_tokens": 64,
+            "total_tokens": 582,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": 3820,
+          "prompt_chars": 1042,
+          "finish_reason": "stop"
+        },
+        {
+          "sop": "claim",
+          "tag": "decide-egm-claim-B",
+          "role": "draft",
+          "endpoint": "https://text.pollinations.ai/openai",
+          "model": "gpt-6-luna-classic",
+          "usage": {
+            "prompt_tokens": 1143,
+            "completion_tokens": 104,
+            "total_tokens": 1247,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 1140,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": 5417,
+          "prompt_chars": 3355,
+          "finish_reason": "stop"
+        },
+        {
+          "sop": "claim",
+          "tag": "goldfish-decision-claim-B",
+          "role": "goldfish",
+          "endpoint": "https://text.pollinations.ai/openai",
+          "model": "gpt-6-luna-classic",
+          "usage": {
+            "prompt_tokens": 563,
+            "completion_tokens": 63,
+            "total_tokens": 626,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": 6631,
+          "prompt_chars": 1132,
+          "finish_reason": "stop"
+        },
+        {
+          "sop": "claim",
+          "tag": "decide-egm-claim-C",
+          "role": "draft",
+          "endpoint": "https://text.pollinations.ai/openai",
+          "model": "gpt-6-luna-classic",
+          "usage": {
+            "prompt_tokens": 1197,
+            "completion_tokens": 118,
+            "total_tokens": 1315,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 1194,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": 7697,
+          "prompt_chars": 3506,
+          "finish_reason": "stop"
+        },
+        {
+          "sop": "claim",
+          "tag": "goldfish-decision-claim-C",
+          "role": "goldfish",
+          "endpoint": "https://text.pollinations.ai/openai",
+          "model": "gpt-6-luna-classic",
+          "usage": {
+            "prompt_tokens": 528,
+            "completion_tokens": 59,
+            "total_tokens": 587,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "latency_ms": 5612,
+          "prompt_chars": 1059,
+          "finish_reason": "stop"
+        }
+      ],
+      "reuse": {
+        "raw_nodes": 67,
+        "unique_nodes": 45,
+        "shared_nodes": 14,
+        "unique_to_one_sop": 31,
+        "reuse_rate_pct": 31.1,
+        "dedup_saving_pct": 32.8,
+        "exact_name_matches": 14,
+        "merged_by_normalisation": 0,
+        "cumulative": [
+          {
+            "label": "+ 424.5",
+            "unique": 13,
+            "raw": 13
+          },
+          {
+            "label": "+ 424.32",
+            "unique": 33,
+            "raw": 43
+          },
+          {
+            "label": "+ 424.44",
+            "unique": 45,
+            "raw": 67
+          }
+        ],
+        "shared": [
+          {
+            "key": "class:beneficiary",
+            "names": [
+              "Beneficiary"
+            ],
+            "sops": [
+              "424.32",
+              "424.44",
+              "424.5"
+            ]
+          },
+          {
+            "key": "class:claim",
+            "names": [
+              "Claim"
+            ],
+            "sops": [
+              "424.32",
+              "424.44",
+              "424.5"
+            ]
+          },
+          {
+            "key": "class:paymentclaim",
+            "names": [
+              "PaymentClaim"
+            ],
+            "sops": [
+              "424.32",
+              "424.44",
+              "424.5"
+            ]
+          },
+          {
+            "key": "class:servic",
+            "names": [
+              "Service"
+            ],
+            "sops": [
+              "424.32",
+              "424.44",
+              "424.5"
+            ]
+          },
+          {
+            "key": "property:forbeneficiary",
+            "names": [
+              "forBeneficiary"
+            ],
+            "sops": [
+              "424.32",
+              "424.44",
+              "424.5"
+            ]
+          },
+          {
+            "key": "property:furnishby",
+            "names": [
+              "furnishedBy"
+            ],
+            "sops": [
+              "424.32",
+              "424.44",
+              "424.5"
+            ]
+          },
+          {
+            "key": "property:hapaymentclaim",
+            "names": [
+              "hasPaymentClaim"
+            ],
+            "sops": [
+              "424.32",
+              "424.44",
+              "424.5"
+            ]
+          },
+          {
+            "key": "property:haservic",
+            "names": [
+              "hasService"
+            ],
+            "sops": [
+              "424.32",
+              "424.44",
+              "424.5"
+            ]
+          },
+          {
+            "key": "class:fildeadlin",
+            "names": [
+              "FilingDeadline"
+            ],
+            "sops": [
+              "424.32",
+              "424.44"
+            ]
+          },
+          {
+            "key": "class:paymentinformation",
+            "names": [
+              "PaymentInformation"
+            ],
+            "sops": [
+              "424.32",
+              "424.5"
+            ]
+          },
+          {
+            "key": "class:providerofservic",
+            "names": [
+              "ProviderOfServices"
+            ],
+            "sops": [
+              "424.32",
+              "424.44"
+            ]
+          },
+          {
+            "key": "property:filwith",
+            "names": [
+              "filedWith"
+            ],
+            "sops": [
+              "424.32",
+              "424.44"
+            ]
+          },
+          {
+            "key": "property:hafildeadlin",
+            "names": [
+              "hasFilingDeadline"
+            ],
+            "sops": [
+              "424.32",
+              "424.44"
+            ]
+          },
+          {
+            "key": "property:hapaymentinformation",
+            "names": [
+              "hasPaymentInformation"
+            ],
+            "sops": [
+              "424.32",
+              "424.5"
+            ]
+          }
+        ],
+        "per_sop_unique": {
+          "424.5": [
+            "Certification",
+            "ServiceFurnisher",
+            "hasCertification"
+          ],
+          "424.32": [
+            "ClaimForm",
+            "ClaimSubmitter",
+            "DiagnosticCode",
+            "FilingRecipient",
+            "HCPCSCode",
+            "ProviderNumber",
+            "SNF",
+            "SNFProviderNumber",
+            "Signature",
+            "SmallProviderOrSupplier",
+            "furnishedToSNFResident",
+            "hasDiagnosticCode",
+            "hasHCPCSCode",
+            "hasSignature",
+            "prescribed_claim_form",
+            "usesClaimForm"
+          ],
+          "424.44": [
+            "Deadline",
+            "Entity",
+            "FederalNonworkday",
+            "IndependentDiagnosticTestingFacility",
+            "NonphysicianPractitioner",
+            "Physician",
+            "PhysicianOrNonphysicianPractitionerOrganization",
+            "Supplier",
+            "Workday",
+            "deadlineFallsOn",
+            "extendedDeadlineFallsOn",
+            "isNextSucceedingWorkday"
+          ]
+        }
+      },
+      "rules": [
+        {
+          "id": "424.5-R1-0",
+          "paragraph": "424.5(a)(1)(i)",
+          "summary": "Treat covered services as satisfying the service-type condition only.",
+          "logic": "IF covered_under_part_409_or_410(?c, true) THEN service_type_condition_met(?c, true)",
+          "origin": "goldfish-corrected",
+          "sop": "424.5",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.5-R2-1",
+          "paragraph": "424.5(a)(1)(ii)",
+          "summary": "Treat qualifying limitation-of-liability services as satisfying the service-type condition only.",
+          "logic": "IF excluded_as_custodial_or_not_reasonable_and_necessary(?c, true) AND reimbursable_under_405_332_through_405_334(?c, true) THEN service_type_condition_met(?c, true)",
+          "origin": "goldfish-corrected",
+          "sop": "424.5",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.5-R3-2",
+          "paragraph": "424.5(a)(2)",
+          "summary": "Require a qualified furnisher without prescribing a failure outcome.",
+          "logic": "IF furnisher_qualified_at_time_of_service(?c, true) THEN furnisher_condition_met(?c, true)",
+          "origin": "goldfish-corrected",
+          "sop": "424.5",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.5-R4-3",
+          "paragraph": "424.5(a)(3)",
+          "summary": "Allow the stated \u00a7 409.68 inpatient exception to eligibility.",
+          "logic": "IF beneficiary_eligible_at_time_of_service(?c, false) AND inpatient_before_exhaustion_notice_409_68(?c, true) THEN eligibility_condition_met(?c, true)",
+          "origin": "goldfish-corrected",
+          "sop": "424.5",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.5-R5-4",
+          "paragraph": "424.5(a)(4)",
+          "summary": "Require applicable certification and recertification without prescribing a failure outcome.",
+          "logic": "IF certification_required(?c, true) AND certification_and_recertification_obtained(?c, true) THEN certification_condition_met(?c, true)",
+          "origin": "goldfish-corrected",
+          "sop": "424.5",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.5-R6-5",
+          "paragraph": "424.5(a)(5)",
+          "summary": "Require an appropriate party's claim to include or reference a payment request.",
+          "logic": "IF payment_claim_filed_by_appropriate_party(?c, true) AND claim_includes_or_references_request_for_payment(?c, true) THEN claim_condition_met(?c, true)",
+          "origin": "goldfish-corrected",
+          "sop": "424.5",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.5-R7-6",
+          "paragraph": "424.5(a)(6)",
+          "summary": "Require sufficient information without prescribing a failure outcome.",
+          "logic": "IF sufficient_payment_information_furnished(?c, true) THEN information_condition_met(?c, true)",
+          "origin": "goldfish-corrected",
+          "sop": "424.5",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.5-G0",
+          "paragraph": "424.5(b)",
+          "summary": "Apply additional conditions when specified elsewhere in this part.",
+          "logic": "IF additional_condition_applies_under_other_section(?c, true) AND additional_condition_met(?c, false) THEN outcome(?c, <deny>)",
+          "origin": "goldfish",
+          "sop": "424.5",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R1-0",
+          "paragraph": "424.32(a)(1)",
+          "summary": "Deny if either filing requirement is unmet.",
+          "logic": "IF filed_with_appropriate_intermediary_or_carrier(?c, false) OR cms_prescribed_form_and_instructions_followed(?c, false) THEN outcome(?c, deny)",
+          "origin": "goldfish-corrected",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R2-1",
+          "paragraph": "424.32(a)(2)",
+          "summary": "Specified professional-service claims require appropriate ICD-9-CM diagnostic coding.",
+          "logic": "IF claim_for_physician_or_clinical_psychologist_or_clinical_social_worker_services(?c, true) AND appropriate_icd_9_cm_diagnostic_coding_included(?c, false) THEN outcome(?c, deny)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R3-2",
+          "paragraph": "424.32(a)(3)",
+          "summary": "Claim must be signed by or on behalf of the beneficiary.",
+          "logic": "IF beneficiary_or_authorized_representative_signature_present(?c, false) THEN outcome(?c, deny)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R4-3",
+          "paragraph": "424.32(a)(4)",
+          "summary": "Claim must meet the filing time limits specified in \u00a7 424.44.",
+          "logic": "IF filed_within_424_44_time_limit(?c, false) THEN outcome(?c, deny)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R5-4",
+          "paragraph": "424.32(a)(5)",
+          "summary": "Part B SNF-resident claims require the SNF Medicare provider number and appropriate HCPCS coding.",
+          "logic": "IF part_b_claim_for_service_furnished_to_snf_resident(?c, true) AND (snf_medicare_provider_number_included(?c, false) OR appropriate_hcpcs_coding_included(?c, false)) THEN outcome(?c, deny)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R1-5",
+          "paragraph": "424.32(c)",
+          "summary": "Prescribed forms other than CMS-1450 and CMS-1500 are distributed free.",
+          "logic": "IF prescribed_claim_form(?c, value) AND form_is_not_cms_1450_or_cms_1500(?c) THEN outcome(?c, pay)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R2-6",
+          "paragraph": "424.32(c)",
+          "summary": "CMS-1450 and CMS-1500 forms are available only by commercial purchase.",
+          "logic": "IF prescribed_claim_form(?c, value) AND form_is_cms_1450_or_cms_1500(?c) THEN outcome(?c, pay)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R3-7",
+          "paragraph": "424.32(c)",
+          "summary": "Other prescribed forms are available upon request from specified offices or intermediaries.",
+          "logic": "IF prescribed_claim_form(?c, value) AND form_is_not_cms_1450_or_cms_1500(?c) THEN outcome(?c, pay)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R4-8",
+          "paragraph": "424.32(c)",
+          "summary": "CMS-1490S is available at local Social Security Offices.",
+          "logic": "IF prescribed_claim_form(?c, CMS-1490S) THEN outcome(?c, pay)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R1-9",
+          "paragraph": "424.32(d)(2)",
+          "summary": "Initial claims generally require electronic submission.",
+          "logic": "IF initial_medicare_claim(?c, true) AND electronic_claim_submitted(?c, false) AND electronic_submission_exception(?c, false) THEN outcome(?c, deny)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R2-10",
+          "paragraph": "424.32(d)(2)",
+          "summary": "Electronic initial claims go to the serving intermediary or carrier.",
+          "logic": "IF initial_medicare_claim(?c, true) AND electronic_claim_submitted(?c, true) AND filed_with_serving_intermediary_or_carrier(?c, false) THEN outcome(?c, deny)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R3-11",
+          "paragraph": "424.32(d)(2)",
+          "summary": "Electronic-submission requirement excludes adjustments, appeals, and other transactions.",
+          "logic": "IF transaction_is_adjustment_appeal_or_other_noninitial(?c, true) THEN outcome(?c, pay)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R4-12",
+          "paragraph": "424.32(d)(3)(i)",
+          "summary": "Waive electronic filing when no submission method exists.",
+          "logic": "IF initial_medicare_claim(?c, true) AND no_electronic_submission_method_available(?c, true) THEN outcome(?c, pay)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R5-13",
+          "paragraph": "424.32(d)(3)(i)",
+          "summary": "Waive electronic filing when the standard cannot support necessary payment information.",
+          "logic": "IF initial_medicare_claim(?c, true) AND adopted_standard_lacks_payment_information_support(?c, true) THEN outcome(?c, pay)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R6-14",
+          "paragraph": "424.32(d)(3)(ii)",
+          "summary": "Small providers of services and small suppliers are exempt.",
+          "logic": "IF initial_medicare_claim(?c, true) AND submitter_is_small_provider_or_supplier(?c, true) THEN outcome(?c, pay)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R7-15",
+          "paragraph": "424.32(d)(4)(i)",
+          "summary": "Dental claims qualify for waiver as unusual cases.",
+          "logic": "IF initial_medicare_claim(?c, true) AND dental_claim(?c, true) THEN outcome(?c, pay)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R8-16",
+          "paragraph": "424.32(d)(4)(ii)",
+          "summary": "Out-of-control electronic submission interruptions qualify during the interruption.",
+          "logic": "IF initial_medicare_claim(?c, true) AND electronic_submission_interruption_outside_submitter_control(?c, true) AND claim_submitted_during_interruption(?c, true) THEN outcome(?c, pay)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R9-17",
+          "paragraph": "424.32(d)(4)(iii)",
+          "summary": "Fewer than ten monthly claims on average qualify for waiver.",
+          "logic": "IF initial_medicare_claim(?c, true) AND average_monthly_medicare_claims_below_ten(?c, true) THEN outcome(?c, pay)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R10-18",
+          "paragraph": "424.32(d)(4)(iv)",
+          "summary": "Submitters furnishing services only outside U.S. territory qualify for waiver.",
+          "logic": "IF initial_medicare_claim(?c, true) AND submitter_services_only_outside_us_territory(?c, true) THEN outcome(?c, pay)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R11-19",
+          "paragraph": "424.32(d)(4)(v)",
+          "summary": "Secretary-satisfactory extraordinary circumstances qualify for waiver.",
+          "logic": "IF initial_medicare_claim(?c, true) AND extraordinary_circumstances_preclude_electronic_submission(?c, true) AND demonstration_satisfactory_to_secretary(?c, true) THEN outcome(?c, pay)",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-R12-20",
+          "paragraph": "424.32(d)(5)",
+          "summary": "Apply electronic-submission rules only from the effective date.",
+          "logic": "IF claim_submission_date_on_or_after_2003_10_16(?c, true) THEN outcome(?c, pend)",
+          "origin": "goldfish-corrected",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-G3",
+          "paragraph": "424.32(b)",
+          "summary": "No executable form rule can be derived from the supplied text.",
+          "logic": "IF prescribed_claim_form(?c, unknown) THEN outcome(?c, pend)",
+          "origin": "goldfish",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.32-G4",
+          "paragraph": "424.32(d)(1)",
+          "summary": "Classify claim and submitter using the stated definitions.",
+          "logic": "IF initial_medicare_claim(?c, true) THEN outcome(?c, pend)",
+          "origin": "goldfish",
+          "sop": "424.32",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R1-0",
+          "paragraph": "424.44(a)(1)",
+          "summary": "Post-2009 services have a one-calendar-year filing deadline.",
+          "logic": "IF service_date_on_or_after(?c, 2010-01-01) AND filed_after_one_calendar_year(?c) THEN outcome(?c, deny)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R2-1",
+          "paragraph": "424.44(a)(2)(i)",
+          "summary": "Pre-2010 services furnished in the first nine months are due by December 31 of the following year.",
+          "logic": "IF service_before_2010(?c) AND service_in_first_nine_months(?c) AND filed_after_december_31_following_year(?c) THEN outcome(?c, deny)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R3-2",
+          "paragraph": "424.44(a)(2)(ii)",
+          "summary": "Pre-2010 services furnished in the last three months are due by December 31 of the second following year.",
+          "logic": "IF service_before_2010(?c) AND service_in_last_three_months(?c) AND service_year_not_2009(?c) AND filed_after_december_31_second_following_year(?c) THEN outcome(?c, deny)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R4-3",
+          "paragraph": "424.44(a)(3)",
+          "summary": "Services furnished in the last three months of 2009 are due by December 31, 2010.",
+          "logic": "IF service_in_last_three_months_of_2009(?c) AND filed_after_2010-12-31(?c) THEN outcome(?c, deny)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R1-4",
+          "paragraph": "424.44(b)(1)",
+          "summary": "Extend deadline for qualifying Medicare-function error or misrepresentation.",
+          "logic": "IF cms_or_contractor_determines_deadline_failure_caused_by_authorized_medicare_function_error_or_misrepresentation(?c, true) THEN outcome(?c, extend_filing_deadline)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R2-5",
+          "paragraph": "424.44(b)(2)(i)",
+          "summary": "Beneficiary lacked Medicare entitlement when service was furnished.",
+          "logic": "IF beneficiary_not_entitled_at_time_of_service(?c, true) THEN outcome(?c, extend_filing_deadline)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R3-6",
+          "paragraph": "424.44(b)(2)(ii)",
+          "summary": "Retroactive entitlement notification must cover service date.",
+          "logic": "IF retroactive_medicare_entitlement_notification_on_or_before_service_date(?c, true) THEN outcome(?c, extend_filing_deadline)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R4-7",
+          "paragraph": "424.44(b)(3)",
+          "summary": "Require all entitlement and recovery conditions and causation.",
+          "logic": "IF cms_or_contractor_determines_deadline_failure_caused_by_lack_of_entitlement_retroactive_entitlement_and_medicaid_recovery_at_least_six_months_after_service(?c) THEN outcome(?c, extend_filing_deadline)",
+          "origin": "goldfish-corrected",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R5-8",
+          "paragraph": "424.44(b)(4)(i)",
+          "summary": "Beneficiary was enrolled in Medicare Advantage or PACE when service was furnished.",
+          "logic": "IF enrolled_in_medicare_advantage_or_pace_at_time_of_service(?c, true) THEN outcome(?c, extend_filing_deadline)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R6-9",
+          "paragraph": "424.44(b)(4)(ii)",
+          "summary": "Retroactive disenrollment must cover service date.",
+          "logic": "IF retroactive_ma_or_pace_disenrollment_on_or_before_service_date(?c, true) THEN outcome(?c, extend_filing_deadline)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R7-10",
+          "paragraph": "424.44(b)(4)(iii)",
+          "summary": "Plan or PACE recovery at least six months after service qualifies.",
+          "logic": "IF ma_or_pace_recovery_from_provider_or_supplier_at_least_six_months_after_service(?c, true) THEN outcome(?c, extend_filing_deadline)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R8-11",
+          "paragraph": "424.44(b)(5)(i)",
+          "summary": "Error exception deadline runs six calendar months after correction notice; request barred after four years.",
+          "logic": "IF authorized_medicare_function_error_or_misrepresentation(?c, true) AND exception_request_within_four_years_of_service(?c, true) THEN outcome(?c, deadline_sixth_calendar_month_after_correction_notice)",
+          "sop": "424.44",
+          "paragraph_valid": false
+        },
+        {
+          "id": "424.44-R9-12",
+          "paragraph": "424.44(b)(5)(ii)",
+          "summary": "Entitlement-only exception extends deadline six months after entitlement notice.",
+          "logic": "IF retroactive_entitlement_conditions_met_but_medicaid_recovery_condition_not_met(?c, true) THEN outcome(?c, deadline_sixth_calendar_month_after_entitlement_notice)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R10-13",
+          "paragraph": "424.44(b)(5)(iii)",
+          "summary": "Medicaid recovery exception extends deadline six months after recovery.",
+          "logic": "IF retroactive_entitlement_and_medicaid_recovery_conditions_met(?c, true) THEN outcome(?c, deadline_sixth_calendar_month_after_medicaid_recovery)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R11-14",
+          "paragraph": "424.44(b)(5)(iv)",
+          "summary": "MA/PACE recovery exception extends deadline six months after recovery.",
+          "logic": "IF retroactive_ma_or_pace_disenrollment_and_recovery_conditions_met(?c, true) THEN outcome(?c, deadline_sixth_calendar_month_after_ma_or_pace_recovery)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R1-15",
+          "paragraph": "424.44(c)",
+          "summary": "Extend the deadline when its last day falls on a Federal nonworkday.",
+          "logic": "IF deadline_falls_on_federal_nonworkday(?c, true) THEN extend_deadline_to_next_succeeding_workday(?c, pay)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R1-16",
+          "paragraph": "424.44(d)",
+          "summary": "Pay qualifying training furnished on or after entity approval in half-hour increments.",
+          "logic": "IF outpatient_diabetes_self_management_training(?c) AND entity_approved_under_part_410_subpart_h(?c) AND service_on_or_after_approval_date(?c) THEN outcome(?c, pay)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R2-17",
+          "paragraph": "424.44(d)",
+          "summary": "Do not pay under this provision for training furnished before entity approval.",
+          "logic": "IF outpatient_diabetes_self_management_training(?c) AND service_before_approval_date(?c) THEN outcome(?c, deny)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R3-18",
+          "paragraph": "424.44(d)",
+          "summary": "Calculate payment in half-hour increments.",
+          "logic": "IF outpatient_diabetes_self_management_training(?c) AND entity_approved_under_part_410_subpart_h(?c) AND service_on_or_after_approval_date(?c) THEN payment_increment(?c, half_hour)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R1-19",
+          "paragraph": "424.44(e)",
+          "summary": "Newly enrolled listed suppliers face restrictions on pre-effective-date claims.",
+          "logic": "IF newly_enrolled_supplier(?c, true) AND service_furnished_before_medicare_billing_privileges_effective_date(?c, true) THEN outcome(?c, pend)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R2-20",
+          "paragraph": "424.44(e)(1)",
+          "summary": "Restriction applies to physician or nonphysician practitioner organizations.",
+          "logic": "IF furnished_by_type(?c, PhysicianOrNonphysicianPractitionerOrganization) AND service_furnished_before_medicare_billing_privileges_effective_date(?c, true) THEN outcome(?c, pend)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R3-21",
+          "paragraph": "424.44(e)(2)",
+          "summary": "Restriction applies to physicians.",
+          "logic": "IF furnished_by_type(?c, Physician) AND service_furnished_before_medicare_billing_privileges_effective_date(?c, true) THEN outcome(?c, pend)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R4-22",
+          "paragraph": "424.44(e)(3)",
+          "summary": "Restriction applies to nonphysician practitioners.",
+          "logic": "IF furnished_by_type(?c, NonphysicianPractitioner) AND service_furnished_before_medicare_billing_privileges_effective_date(?c, true) THEN outcome(?c, pend)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-R5-23",
+          "paragraph": "424.44(e)(4)",
+          "summary": "Restriction applies to independent diagnostic testing facilities.",
+          "logic": "IF furnished_by_type(?c, IndependentDiagnosticTestingFacility) AND service_furnished_before_medicare_billing_privileges_effective_date(?c, true) THEN outcome(?c, pend)",
+          "sop": "424.44",
+          "paragraph_valid": true
+        },
+        {
+          "id": "424.44-G3",
+          "paragraph": "424.44(b)(5)(i)",
+          "summary": "Set extension from either party\u2019s notice; bar requests made after four years.",
+          "logic": "IF qualifying_error_exception(?c) AND exception_request_made_within_four_years_of_service(?c) THEN outcome(?c, deadline_sixth_calendar_month_after_either_party_received_correction_notice)",
+          "origin": "goldfish",
+          "sop": "424.44",
+          "paragraph_valid": false
+        },
+        {
+          "id": "424.44-G5",
+          "paragraph": "424.44(c)",
+          "summary": "Set a nonworkday deadline to the next succeeding workday.",
+          "logic": "IF last_day_of_allowed_period_is_federal_nonworkday(?c) THEN outcome(?c, deadline_next_succeeding_workday)",
+          "origin": "goldfish",
+          "sop": "424.44",
+          "paragraph_valid": true
+        }
+      ],
+      "paragraphs": {
+        "424.5(a)": "(a) As a basis for Medicare payment, the following conditions must be met:",
+        "424.5(a)(1)": "(1) Types of services. The services must be\u2014",
+        "424.5(a)(1)(i)": "(i) Covered services, as specified in part 409 or part 410 of this chapter; or",
+        "424.5(a)(1)(ii)": "(ii) Services excluded from coverage as custodial care or services not reasonable and necessary, but reimbursable in accordance with \u00a7\u00a7 405.332 through 405.334 of this chapter, pertaining to limitation of liability.",
+        "424.5(a)(2)": "(2) Sources of services. The services must have been furnished by a provider, nonparticipating hospital, or supplier that was, at the time it furnished the services, qualified to have payment made for them.",
+        "424.5(a)(3)": "(3) Beneficiary of services. Except as provided in \u00a7 409.68 of this chapter, the services must have been furnished while the individual was eligible to have payment made for them. (Section 409.68 provides for payment of inpatient hospital services furnished before the hospital is notified that the beneficiary has exhausted the Medicare benefits available for the current benefit period.)",
+        "424.5(a)(4)": "(4) Certification of need for services. When required, the provider must obtain certification and recertification of the need for the services in accordance with subpart B of this part.",
+        "424.5(a)(5)": "(5) Claim for payment. The provider, supplier, or beneficiary, as appropriate, must file a claim that includes or makes reference to a request for payment, in accordance with subpart C of this part.",
+        "424.5(a)(6)": "(6) Sufficient information. The provider, supplier, or beneficiary, as appropriate, must furnish to the intermediary or carrier sufficient information to determine whether payment is due and the amount of payment.",
+        "424.5(b)": "(b) Additional conditions applicable in certain circumstances or to certain services are set forth in other sections of this part.",
+        "424.32(a)": "(a) A claim must meet the following requirements:",
+        "424.32(a)(1)": "(1) A claim must be filed with the appropriate intermediary or carrier on a form prescribed by CMS in accordance with CMS instructions.",
+        "424.32(a)(2)": "(2) A claim for physician services, clinical psychologist services, or clinical social worker services must include appropriate diagnostic coding for those services using ICD-9-CM.",
+        "424.32(a)(3)": "(3) A claim must be signed by the beneficiary or on behalf of the beneficiary (in accordance with \u00a7 424.36).",
+        "424.32(a)(4)": "(4) A claim must be filed within the time limits specified in \u00a7 424.44.",
+        "424.32(a)(5)": "(5) All Part B claims for services furnished to SNF residents (whether filed by the SNF or by another entity) must include the SNF's Medicare provider number and appropriate HCPCS coding.",
+        "424.32(b)": "(b) The prescribed forms for claims are the following:",
+        "424.32(c)": "(c) Where claims forms are available. Excluding forms CMS-1450 and CMS-1500, all claims forms prescribed for use in the Medicare program are distributed free-of-charge to the public, institutions, or organizations. The CMS-1450 and CMS-1500 may be obtained only by commercial purchase. All other claims forms can be obtained upon request from CMS or any Social Security branch or district office, or from Medicare intermediaries or carriers. The CMS-1490S is also available at local Social Security Offices.",
+        "424.32(d)(1)": "(d) Submission of electronic claims\u2014(1) Definitions. For purposes of this paragraph, the following terms have the following meanings:",
+        "424.32(d)(1)(i)": "(i) Claim means a transaction defined at 45 CFR 162.1101(a).",
+        "424.32(d)(1)(ii)": "(ii) Electronic claim means a claim that is submitted via electronic media. A claim submitted via direct data entry is considered to be an electronic claim.",
+        "424.32(d)(1)(iii)": "(iii) Direct data entry is defined at 45 CFR 162.103.",
+        "424.32(d)(1)(iv)": "(iv) Electronic media is defined at 45 CFR 160.103.",
+        "424.32(d)(1)(v)": "(v) Initial Medicare claim means a claim submitted to Medicare for payment under Part A or Part B of the Medicare Program under title XVIII of the Act for initial processing, including claims sent to Medicare for the first time for secondary payment purposes. Initial Medicare claim excludes any adjustment or appeal of a previously submitted claim, and claims submitted for payment under Part C of the Medicare program under title XVIII of the Act.",
+        "424.32(d)(1)(vi)": "(vi) Physician, practitioner, facility, or supplier is a Medicare provider or supplier other than a provider of services.",
+        "424.32(d)(1)(vii)": "(vii) Provider of services means a provider of services as defined in section 1861(u) of the Act.",
+        "424.32(d)(1)(viii)": "(viii) Small provider of services or small supplier means\u2014",
+        "424.32(d)(1)(viii)(A)": "(A) A provider of services with fewer than 25 full-time equivalent employees; or",
+        "424.32(d)(1)(viii)(B)": "(B) A physician, practitioner, facility, or supplier with fewer than 10 full-time equivalent employees.",
+        "424.32(d)(2)": "(2) Submission of electronic claims required. Except for claims to which paragraph (d)(3) or (d)(4) of this section applies, an initial Medicare claim may be paid only if submitted as an electronic claim for processing by the Medicare fiscal intermediary or carrier that serves the physician, practitioner, facility, supplier, or provider of services. This requirement does not apply to any other transactions, including adjustment or appeal of the initial Medicare claim.",
+        "424.32(d)(3)": "(3) Exceptions to requirement to submit electronic claims. The requirement of paragraph (d)(2) of this section is waived for any initial Medicare claim when\u2014",
+        "424.32(d)(3)(i)": "(i) There is no method available for the submission of an electronic claim. This exception includes claims submitted by Medicare beneficiaries and situations in which the standard adopted by the Secretary at 45 FR 162.1102 does not support all of the information necessary for payment of the claim. The Secretary may identify situations coming within this exception in guidance.",
+        "424.32(d)(3)(ii)": "(ii) The entity submitting the claim is a small provider of services or small supplier.",
+        "424.32(d)(4)": "(4) Unusual cases. The Secretary may waive the requirement of paragraph (d)(2) of this section in unusual cases as the Secretary finds appropriate. Unusual cases are deemed to exist in the following situations:",
+        "424.32(d)(4)(i)": "(i) The submission of dental claims.",
+        "424.32(d)(4)(ii)": "(ii) There is a service interruption in the mode of submitting the electronic claim that is outside the control of the entity submitting the claim, for the period of the interruption.",
+        "424.32(d)(4)(iii)": "(iii) The entity submitting the claim submits fewer than 10 claims to Medicare per month, on average.",
+        "424.32(d)(4)(iv)": "(iv) The entity submitting the claim only furnishes services outside of the U.S. territory.",
+        "424.32(d)(4)(v)": "(v) On demonstration, satisfactory to the Secretary, of other extraordinary circumstances precluding submission of electronic claims.",
+        "424.32(d)(5)": "(5) Effective date. This paragraph (d) is effective October 16, 2003, and applies to claims submitted on or after October 16, 2003.",
+        "424.44(a)(1)": "(a) Time limits. (1) Except as provided in paragraphs (b) and (e) of this section, for services furnished on or after January 1, 2010, the claim must be filed no later than the close of the period ending 1 calendar year after the date of service.",
+        "424.44(a)(2)": "(2) Except as provided in paragraphs (b) and (e) of this section and except for services furnished during the last 3 months of 2009, for services furnished before January 1, 2010, the claim must be filed\u2014",
+        "424.44(a)(2)(i)": "(i) On or before December 31 of the following year for services that were furnished during the first 9 months of a calendar year; and",
+        "424.44(a)(2)(ii)": "(ii) On or before December 31st of the second following year for services that were furnished during the last 3 months of the calendar year.",
+        "424.44(a)(3)": "(3) For services furnished during the last 3 months of CY 2009 all claims must be filed no later than December 31, 2010.",
+        "424.44(b)": "(b) Exceptions to time limits. Exceptions to the time limits for filing claims include the following:",
+        "424.44(b)(1)": "(1) The time for filing a claim will be extended if CMS or one of its contractors determines that a failure to meet the deadline in paragraph (a) of this section was caused by error or misrepresentation of an employee, Medicare contractor (including Medicare Administrative Contractor, intermediary, or carrier), or agent of HHS that was performing Medicare functions and acting within the scope of its authority.",
+        "424.44(b)(2)": "(2) The time for filing a claim will be extended if CMS or one of its contractors determines that a failure to meet the deadline in paragraph (a) of this section is caused by all of the following conditions:",
+        "424.44(b)(2)(i)": "(i) At the time the service was furnished the beneficiary was not entitled to Medicare.",
+        "424.44(b)(2)(ii)": "(ii) The beneficiary subsequently received notification of Medicare entitlement effective retroactively to or before the date of the furnished service.",
+        "424.44(b)(3)": "(3) The time for filing a claim will be extended if CMS or one of its contractors determines that a failure to meet the deadline in paragraph (a) of this section is caused by all of the following conditions:",
+        "424.44(b)(3)(i)": "(i) At the time the service was furnished the beneficiary was not entitled to Medicare.",
+        "424.44(b)(3)(ii)": "(ii) The beneficiary subsequently received notification of Medicare entitlement effective retroactively to or before the date of the furnished service.",
+        "424.44(b)(3)(iii)": "(iii) A State Medicaid agency recovered the Medicaid payment for the furnished service from a provider or supplier 6 months or more after the service was furnished.",
+        "424.44(b)(4)": "(4) The time for filing a claim will be extended if CMS or one of its contractors determines that a failure to meet the deadline in paragraph (a) of this section is caused by all of the following conditions:",
+        "424.44(b)(4)(i)": "(i) At the time the service was furnished the beneficiary was enrolled in a Medicare Advantage plan or Program of All-inclusive Care for the Elderly (PACE) provider organization.",
+        "424.44(b)(4)(ii)": "(ii) The beneficiary was subsequently disenrolled from the Medicare Advantage plan or Program of All-inclusive Care for the Elderly (PACE) provider organization effective retroactively to or before the date of the furnished service.",
+        "424.44(b)(4)(iii)": "(iii) The Medicare Advantage plan or Program of All-inclusive Care for the Elderly (PACE) provider organization recovered its payment for the furnished service from a provider or supplier 6 months or more after the service was furnished.",
+        "424.44(b)(5)": "(5) Extension of time. (i) If CMS or one of its contractors determines that a failure to meet the deadline specified in paragraph (a) of this section was caused by error or misrepresentation of an employee, Medicare contractor (including Medicare Administrative Contractor, intermediary, or carrier), or agent of HHS that was performing Medicare functions and acting within the scope of its authority, the time to file a claim will be extended through the last day of the sixth calendar month following the month in which either the beneficiary or the provider or supplier received notification that the error or misrepresentation referenced in paragraph (b)(1) of this section was corrected. No extension of time will be granted for paragraph (b)(1) when the request for that exception is made to CMS or one of its contractors more than 4 years after the date of service.",
+        "424.44(b)(5)(ii)": "(ii) If CMS or one of its contractors determines that both of the conditions are met in paragraph (b)(2) of this section but that all of the conditions in paragraph (b)(3) are not satisfied, the time to file a claim will be extended through the last day of the sixth calendar month following the month in which either the beneficiary or the provider or supplier received notification of Medicare entitlement effective retroactively to or before the date of the furnished service.",
+        "424.44(b)(5)(iii)": "(iii) If CMS or one of its contractors determines that all of the conditions are met in paragraph (b)(3) of this section, the time to file a claim will be extended through the last day of the sixth calendar month following the month in which the State Medicaid agency recovered the Medicaid payment for the furnished service from the provider or supplier.",
+        "424.44(b)(5)(iv)": "(iv) If CMS or one of its contractors determines that all of the conditions are met in paragraph (b)(4) of this section, the time to file a claim will be extended through the last day of the sixth calendar month following the month in which the Medicare Advantage plan or Program of All-inclusive Care for the Elderly (PACE) provider organization recovered its payment for the furnished service from the provider or supplier.",
+        "424.44(c)": "(c) Extension of period ending on a nonworkday. If the last day of the period allowed under paragraph (a) or (b) of this section falls on a Federal nonworkday (a Saturday, Sunday, legal holiday, or a day which by statute or Executive Order is declared to be a nonworkday for Federal employees), the time is extended to the next succeeding workday.",
+        "424.44(d)": "(d) Outpatient diabetes self-management training. CMS makes payment in half-hour increments to an entity for the furnishing of outpatient diabetes self-management training on or after the approval date CMS approves the entity to furnish the services under part 410, subpart H of this chapter.",
+        "424.44(e)": "(e) As specified in \u00a7\u00a7 424.520 and 424.521 of this subpart, there are restrictions on the ability of the following newly-enrolled suppliers to submit claims for items or services furnished prior to the effective date of their Medicare billing privileges:",
+        "424.44(e)(1)": "(1) Physician or nonphysician practitioner organizations.",
+        "424.44(e)(2)": "(2) Physicians.",
+        "424.44(e)(3)": "(3) Nonphysician practitioners.",
+        "424.44(e)(4)": "(4) Independent diagnostic testing facilities."
+      },
+      "models_seen": [
+        "gpt-6-luna-classic"
+      ]
+    }
+  },
+  "graph_import": {
+    "mode": "egm",
+    "nodes": 135,
+    "edges": 129
+  },
+  "same_model_all_arms": true,
+  "models_seen": {
+    "baseline": [
+      "gpt-6-luna-classic"
+    ],
+    "egm": [
+      "gpt-6-luna-classic"
+    ]
+  }
+}

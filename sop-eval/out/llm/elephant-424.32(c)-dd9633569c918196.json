@@ -1,0 +1,26 @@
+{
+  "tag": "elephant-424.32(c)",
+  "endpoint": "https://text.pollinations.ai/openai",
+  "model": "gpt-6-luna-classic",
+  "usage": {
+    "prompt_tokens": 758,
+    "completion_tokens": 423,
+    "total_tokens": 1181,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "latency_ms": 7843,
+  "content": "{\n  \"classes\": [\n    {\"name\": \"Claim\", \"parent\": null},\n    {\"name\": \"ClaimForm\", \"parent\": null}\n  ],\n  \"properties\": [\n    {\"name\": \"usesClaimForm\", \"type\": \"object\", \"domain\": [\"Claim\"], \"range\": [\"ClaimForm\"]},\n    {\"name\": \"prescribed_claim_form\", \"type\": \"data\", \"domain\": [\"ClaimForm\"], \"range\": [\"xsd:string\"]}\n  ],\n  \"rules\": [\n    {\n      \"id\": \"R1\",\n      \"paragraph\": \"424.32(c)\",\n      \"summary\": \"Prescribed forms other than CMS-1450 and CMS-1500 are distributed free.\",\n      \"logic\": \"IF prescribed_claim_form(?c, value) AND form_is_not_cms_1450_or_cms_1500(?c) THEN outcome(?c, pay)\"\n    },\n    {\n      \"id\": \"R2\",\n      \"paragraph\": \"424.32(c)\",\n      \"summary\": \"CMS-1450 and CMS-1500 forms are available only by commercial purchase.\",\n      \"logic\": \"IF prescribed_claim_form(?c, value) AND form_is_cms_1450_or_cms_1500(?c) THEN outcome(?c, pay)\"\n    },\n    {\n      \"id\": \"R3\",\n      \"paragraph\": \"424.32(c)\",\n      \"summary\": \"Other prescribed forms are available upon request from specified offices or intermediaries.\",\n      \"logic\": \"IF prescribed_claim_form(?c, value) AND form_is_not_cms_1450_or_cms_1500(?c) THEN outcome(?c, pay)\"\n    },\n    {\n      \"id\": \"R4\",\n      \"paragraph\": \"424.32(c)\",\n      \"summary\": \"CMS-1490S is available at local Social Security Offices.\",\n      \"logic\": \"IF prescribed_claim_form(?c, CMS-1490S) THEN outcome(?c, pay)\"\n    }\n  ]\n}",
+  "prompt_chars": 2185
+}

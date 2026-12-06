@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOP → Ontology Evaluation</title>
+<style>
+:root{--bg:#f6f7f9;--panel:#fff;--ink:#14171f;--muted:#5b6474;--line:#e3e6ec;--accent:#2a5bd7;--accent-soft:#e8eefc;
+--ok:#1f8a4c;--ok-soft:#e5f4eb;--bad:#c2372f;--bad-soft:#fbe9e7;--warn:#9a6700;--warn-soft:#fdf3dc;--est:#6b4fbb;--est-soft:#efeafb;
+--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 var(--sans)}
+a{color:var(--accent)}
+.layout{display:grid;grid-template-columns:250px 1fr;min-height:100vh}
+nav{position:sticky;top:0;height:100vh;overflow:auto;padding:24px 14px;border-right:1px solid var(--line);background:var(--panel)}
+nav .brand{font-weight:700;font-size:15px;margin:0 8px 2px}nav .sub{color:var(--muted);font-size:12px;margin:0 8px 18px}
+nav a{display:flex;gap:8px;align-items:center;padding:7px 8px;border-radius:7px;color:var(--muted);text-decoration:none;font-size:13px}
+nav a:hover{background:var(--bg);color:var(--ink)}nav a.active{background:var(--accent-soft);color:var(--accent);font-weight:600}
+nav a .n{font:600 11px var(--mono);width:18px;opacity:.7}
+main{padding:32px 40px 80px;max-width:1260px;min-width:0}
+header.hero h1{margin:0 0 6px;font-size:26px;letter-spacing:-.01em}header.hero p{margin:0;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:14px;margin:12px 0 28px;font-size:12px;color:var(--muted);align-items:center}
+section{margin:0 0 48px}section>h2{font-size:19px;margin:0 0 4px;letter-spacing:-.01em;display:flex;gap:8px;align-items:center}
+section>.lead{color:var(--muted);margin:0 0 16px;max-width:900px}
+h3{font-size:14px;margin:22px 0 10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(185px,1fr));gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.card .k{font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:6px;align-items:flex-start}
+.card .v{font-size:24px;font-weight:700;margin-top:4px;font-variant-numeric:tabular-nums}
+.card .d{font-size:12px;color:var(--muted);margin-top:2px}
+.badge{display:inline-block;font:600 10px/1 var(--sans);padding:3px 6px;border-radius:5px;letter-spacing:.02em;text-transform:uppercase;white-space:nowrap}
+.b-measured{background:var(--accent-soft);color:var(--accent)}.b-estimate{background:var(--est-soft);color:var(--est)}
+.b-pass,.b-low{background:var(--ok-soft);color:var(--ok)}.b-fail,.b-high,.b-blocker{background:var(--bad-soft);color:var(--bad)}
+.b-warn,.b-medium,.b-major{background:var(--warn-soft);color:var(--warn)}.b-nit,.b-info{background:#eef0f3;color:var(--muted)}
+.b-llm{background:var(--warn-soft);color:var(--warn)}.b-deterministic{background:var(--ok-soft);color:var(--ok)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px;min-width:0}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:14px;margin-top:14px}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#fafbfc;font-weight:600;color:var(--muted);font-size:12px;position:sticky;top:0}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}tr:last-child td{border-bottom:0}
+code,.mono{font-family:var(--mono);font-size:12px;word-break:break-word}
+ul.tight,ol.tight{margin:6px 0;padding-left:20px}.tight li{margin:3px 0}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.shot{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;cursor:zoom-in;padding:0;text-align:left;font:inherit;color:inherit}
+.shot:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.shot img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-bottom:1px solid var(--line)}
+.shot div{padding:8px 10px;font-size:12px;display:flex;justify-content:space-between;gap:8px;align-items:center}
+dialog{border:0;border-radius:12px;padding:0;max-width:95vw;max-height:95vh;box-shadow:0 20px 60px #0006}
+dialog img{display:block;max-width:95vw;max-height:88vh}dialog p{margin:0;padding:8px 12px;font-size:13px}
+dialog::backdrop{background:#0b0f19cc}
+.bar{display:flex;align-items:center;gap:10px;margin:7px 0;font-size:12px}
+.bar .lbl{width:170px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:none}
+.bar .track{flex:1;height:10px;background:var(--bg);border-radius:5px;overflow:hidden;border:1px solid var(--line);display:flex}
+.bar .fill{height:100%}.bar .val{width:74px;text-align:right;font-variant-numeric:tabular-nums;flex:none}
+.keyrow{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-top:8px}
+.keyrow span{display:inline-flex;align-items:center;gap:6px}.keyrow i{width:12px;height:10px;border-radius:2px;display:inline-block}
+.flow{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch}
+.flow .stage{flex:1 1 160px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.flow .stage .t{font-weight:600;font-size:13px}.flow .stage .x{font-size:12px;color:var(--muted);margin-top:6px}
+details{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0}
+details summary{cursor:pointer;font-weight:600;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+details[open] summary{margin-bottom:6px}
+.note{font-size:12px;color:var(--muted);margin-top:8px}
+.text{max-width:900px}
+@media (max-width:900px){.layout{grid-template-columns:1fr}nav{position:static;height:auto}main{padding:20px}.row{grid-template-columns:1fr}}
+@media print{nav{display:none}.layout{display:block}details{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="layout"><nav id="nav" aria-label="Sections"></nav><main id="main"></main></div>
+<dialog id="lightbox" aria-label="Screenshot"><img alt=""><p></p></dialog>
+<!-- Reusable template: every word, number and image comes from this JSON block (filled by build_report.py).
+     Shape: {meta:{title,subtitle,short_title,run_date,footer}, sections:[{id,title,badge?,lead?,blocks:[...]}]}
+     Block types: text, list, cards, table, bars, chart, flow, details, shots. -->
+<script id="report-data" type="application/json">/*__REPORT_DATA__*/</script>
+<script>
+const D = JSON.parse(document.getElementById('report-data').textContent);
+const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const fmt = (n, d = 0) => n == null || Number.isNaN(+n) ? '–' : Number(n).toLocaleString('en-US', {maximumFractionDigits: d, minimumFractionDigits: d});
+const badge = (kind, text) => kind ? `<span class="badge b-${esc(String(kind).toLowerCase())}">${esc(text ?? kind)}</span>` : '';
+// Cell values: plain string/number, or {text, badge, code, href} for richer cells.
+const cell = (v) => {
+  if (v == null) return '';
+  if (typeof v !== 'object') return esc(v);
+  let s = v.code ? `<code>${esc(v.code)}</code>` : v.href ? `<a href="${esc(v.href)}" target="_blank" rel="noopener">${esc(v.text ?? v.href)}</a>` : esc(v.text ?? '');
+  if (v.badge) s += (s ? ' ' : '') + badge(v.badge, v.badge_text);
+  if (v.sub) s += `<div class="note" style="margin:2px 0 0">${esc(v.sub)}</div>`;
+  return s;
+};
+const PALETTE = ['#2a5bd7', '#1f8a4c', '#c2372f', '#9a6700', '#6b4fbb', '#0f7c8c'];
+
+const R = {
+  text: (b) => `<div class="text">${(b.paragraphs || [b.text]).map((p) => `<p>${esc(p)}</p>`).join('')}</div>`,
+  list: (b) => `<div class="panel">${b.ordered ? '<ol class="tight">' : '<ul class="tight">'}${b.items.map((i) => `<li>${cell(i)}</li>`).join('')}${b.ordered ? '</ol>' : '</ul>'}</div>`,
+  cards: (b) => `<div class="cards">${b.items.map((c) => `<div class="card"><div class="k"><span>${esc(c.label)}</span>${badge(c.kind)}</div>
+    <div class="v">${esc(c.value)}</div>${c.detail ? `<div class="d">${esc(c.detail)}</div>` : ''}</div>`).join('')}</div>`,
+  table: (b) => `<div class="tablewrap"><table><thead><tr>${b.columns.map((c) => `<th class="${c.num ? 'num' : ''}" scope="col">${esc(c.h ?? c)}</th>`).join('')}</tr></thead>
+    <tbody>${b.rows.map((r) => `<tr>${r.map((v, i) => `<td class="${b.columns[i]?.num ? 'num' : ''}">${cell(v)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`,
+  // Bars: each item may have several series values (stacked); max sets the scale.
+  bars: (b) => {
+    const max = b.max ?? Math.max(...b.items.map((i) => (i.values || [i.value]).reduce((a, x) => a + x, 0)), 1);
+    const series = b.series || [{name: '', color: PALETTE[0]}];
+    return `<div class="panel">${b.items.map((i) => {
+      const vals = i.values || [i.value];
+      const total = vals.reduce((a, x) => a + x, 0);
+      return `<div class="bar"><span class="lbl" title="${esc(i.label)}">${esc(i.label)}</span><span class="track" role="img" aria-label="${esc(i.label)}: ${fmt(total, b.decimals ?? 0)}${esc(b.unit || '')}">
+        ${vals.map((v, k) => `<span class="fill" style="width:${100 * v / max}%;background:${series[k]?.color || PALETTE[k]}"></span>`).join('')}</span>
+        <span class="val">${typeof i.display === 'string' ? esc(i.display) : fmt(i.display ?? total, b.decimals ?? 0) + esc(b.unit || '')}</span></div>`;
+    }).join('')}${b.series ? `<div class="keyrow">${series.map((s) => `<span><i style="background:${s.color}"></i>${esc(s.name)}</span>`).join('')}</div>` : ''}
+    ${b.note ? `<div class="note">${esc(b.note)}</div>` : ''}</div>`;
+  },
+  // Line chart, optional log scale.
+  chart: (b) => {
+    const w = 560, h = 250, pad = {l: 70, r: 16, t: 14, b: 34};
+    const all = b.series.flatMap((s) => s.values).filter((v) => v > 0);
+    const log = b.log !== false;
+    const f = (v) => log ? Math.log10(v) : v;
+    let lo = log ? Math.floor(f(Math.min(...all))) : 0, hi = log ? Math.ceil(f(Math.max(...all))) : Math.max(...all) * 1.1;
+    if (hi === lo) hi = lo + 1;
+    const X = (i) => pad.l + i * (w - pad.l - pad.r) / Math.max(b.x.length - 1, 1);
+    const Y = (v) => pad.t + (hi - f(Math.max(v, log ? 10 ** lo : 0))) * (h - pad.t - pad.b) / (hi - lo);
+    let g = '';
+    const ticks = log ? Array.from({length: hi - lo + 1}, (_, k) => 10 ** (lo + k)) : [0, hi / 4, hi / 2, 3 * hi / 4, hi];
+    ticks.forEach((t) => g += `<line x1="${pad.l}" x2="${w - pad.r}" y1="${Y(t)}" y2="${Y(t)}" stroke="#e3e6ec"/><text x="${pad.l - 6}" y="${Y(t) + 4}" text-anchor="end" font-size="11" fill="#5b6474">${esc(b.prefix || '')}${t < 1 ? t : fmt(t)}${esc(b.suffix || '')}</text>`);
+    b.x.forEach((x, i) => g += `<text x="${X(i)}" y="${h - 12}" text-anchor="middle" font-size="11" fill="#5b6474">${esc(x)}</text>`);
+    b.series.forEach((s, k) => {
+      const c = s.color || PALETTE[k];
+      g += `<polyline fill="none" stroke="${c}" stroke-width="2.2" ${s.dashed ? 'stroke-dasharray="5 4"' : ''} points="${s.values.map((v, i) => `${X(i)},${Y(v)}`).join(' ')}"/>`;
+      s.values.forEach((v, i) => g += `<circle cx="${X(i)}" cy="${Y(v)}" r="3.5" fill="${c}"><title>${esc(s.name)} @ ${esc(b.x[i])}: ${esc(b.prefix || '')}${fmt(v, v < 10 ? 2 : 0)}${esc(b.suffix || '')}</title></circle>`);
+    });
+    return `<div class="panel">${b.title ? `<h3 style="margin-top:0">${esc(b.title)}</h3>` : ''}<svg viewBox="0 0 ${w} ${h}" width="100%" role="img" aria-label="${esc(b.title || 'chart')}">${g}</svg>
+      <div class="keyrow">${b.series.map((s, k) => `<span><i style="background:${s.color || PALETTE[k]};height:3px"></i>${esc(s.name)}</span>`).join('')}${log ? '<span>log scale</span>' : ''}</div>
+      ${b.note ? `<div class="note">${esc(b.note)}</div>` : ''}</div>`;
+  },
+  flow: (b) => `<div class="flow">${b.stages.map((s) => `<div class="stage"><div class="t">${esc(s.title)}</div>
+    <div style="margin-top:6px">${(s.tags || []).map((t) => badge(t)).join(' ')}</div><div class="x">${esc(s.detail)}</div></div>`).join('')}</div>`,
+  details: (b) => b.items.map((d) => `<details><summary>${esc(d.title)} ${(d.badges || []).map((x) => badge(x)).join(' ')}</summary>
+    ${d.text ? `<p>${esc(d.text)}</p>` : ''}${d.list ? `<ul class="tight">${d.list.map((i) => `<li>${cell(i)}</li>`).join('')}</ul>` : ''}
+    ${d.note ? `<p class="note">${esc(d.note)}</p>` : ''}</details>`).join(''),
+  shots: (b) => `<div class="shots">${b.items.map((s) => `<button class="shot" type="button" data-src="${s.src}" data-cap="${esc(s.caption)}">
+    <img src="${s.src}" alt="${esc(s.caption)}" loading="lazy"><div><span>${esc(s.caption)}</span>${badge(s.badge)}</div></button>`).join('')}</div>`,
+};
+
+const block = (b) => (b.title && b.type !== 'chart' ? `<h3>${esc(b.title)} ${badge(b.badge)}</h3>` : '') + (R[b.type] ? R[b.type](b) : '');
+const renderBlocks = (blocks) => blocks.map((b) => Array.isArray(b) ? `<div class="row">${b.map(block).join('')}</div>` : block(b)).join('');
+
+document.getElementById('nav').innerHTML = `<div class="brand">${esc(D.meta.short_title)}</div><div class="sub">${esc(D.meta.run_date)}</div>` +
+  D.sections.map((s, i) => `<a href="#${esc(s.id)}"><span class="n">${String(i + 1).padStart(2, '0')}</span>${esc(s.title)}</a>`).join('');
+document.getElementById('main').innerHTML =
+  `<header class="hero"><h1>${esc(D.meta.title)}</h1><p>${esc(D.meta.subtitle)}</p></header>
+   <div class="legend">${badge('measured')} observed in this run ${badge('estimate')} projected or assumed ${badge('llm', 'LLM')} model step ${badge('deterministic')} code step</div>` +
+  D.sections.map((s) => `<section id="${esc(s.id)}" aria-labelledby="h-${esc(s.id)}"><h2 id="h-${esc(s.id)}">${esc(s.title)} ${badge(s.badge)}</h2>
+    ${s.lead ? `<p class="lead">${esc(s.lead)}</p>` : ''}${renderBlocks(s.blocks || [])}</section>`).join('') +
+  (D.meta.footer ? `<p class="note">${esc(D.meta.footer)}</p>` : '');
+
+const lb = document.getElementById('lightbox');
+document.querySelectorAll('.shot').forEach((b) => b.addEventListener('click', () => {
+  lb.querySelector('img').src = b.dataset.src; lb.querySelector('img').alt = b.dataset.cap;
+  lb.querySelector('p').textContent = b.dataset.cap; lb.showModal();
+}));
+lb.addEventListener('click', () => lb.close());
+
+const links = [...document.querySelectorAll('nav a')];
+const io = new IntersectionObserver((entries) => entries.forEach((e) => {
+  if (e.isIntersecting) links.forEach((a) => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+}), {rootMargin: '-15% 0px -75% 0px'});
+document.querySelectorAll('section').forEach((s) => io.observe(s));
+</script>
+</body>
+</html>

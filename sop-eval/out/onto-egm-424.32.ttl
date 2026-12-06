@@ -1,0 +1,126 @@
+@prefix : <https://example.org/claims-sop#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+: a owl:Ontology ;
+    rdfs:label "42 CFR 424.32" ;
+    owl:versionInfo "1.0" .
+
+:Beneficiary a owl:Class ;
+    rdfs:label "Beneficiary" .
+
+:Claim a owl:Class ;
+    rdfs:label "Claim" .
+
+:ClaimForm a owl:Class ;
+    rdfs:label "ClaimForm" .
+
+:ClaimSubmitter a owl:Class ;
+    rdfs:label "ClaimSubmitter" .
+
+:DiagnosticCode a owl:Class ;
+    rdfs:label "DiagnosticCode" .
+
+:FilingDeadline a owl:Class ;
+    rdfs:label "FilingDeadline" .
+
+:FilingRecipient a owl:Class ;
+    rdfs:label "FilingRecipient" .
+
+:HCPCSCode a owl:Class ;
+    rdfs:label "HCPCSCode" .
+
+:PaymentClaim a owl:Class ;
+    rdfs:label "PaymentClaim" .
+
+:PaymentInformation a owl:Class ;
+    rdfs:label "PaymentInformation" .
+
+:ProviderNumber a owl:Class ;
+    rdfs:label "ProviderNumber" .
+
+:ProviderOfServices a owl:Class ;
+    rdfs:label "ProviderOfServices" .
+
+:SNF a owl:Class ;
+    rdfs:label "SNF" .
+
+:SNFProviderNumber a owl:ObjectProperty ;
+    rdfs:label "SNFProviderNumber" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range <https://example.org/Providernumber> .
+
+:Service a owl:Class ;
+    rdfs:label "Service" .
+
+:Signature a owl:Class ;
+    rdfs:label "Signature" .
+
+:SmallProviderOrSupplier a owl:Class ;
+    rdfs:label "SmallProviderOrSupplier" .
+
+:filedWith a owl:ObjectProperty ;
+    rdfs:label "filedWith" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range <https://example.org/Filingrecipient> .
+
+:forBeneficiary a owl:ObjectProperty ;
+    rdfs:label "forBeneficiary" ;
+    rdfs:domain <https://example.org/Service> ;
+    rdfs:range <https://example.org/Beneficiary> .
+
+:furnishedBy a owl:ObjectProperty ;
+    rdfs:label "furnishedBy" ;
+    rdfs:domain <https://example.org/Service> ;
+    rdfs:range <https://example.org/Servicefurnisher> .
+
+:furnishedToSNFResident a owl:ObjectProperty ;
+    rdfs:label "furnishedToSNFResident" ;
+    rdfs:domain <https://example.org/Service> ;
+    rdfs:range <https://example.org/Beneficiary> .
+
+:hasDiagnosticCode a owl:ObjectProperty ;
+    rdfs:label "hasDiagnosticCode" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range <https://example.org/Diagnosticcode> .
+
+:hasFilingDeadline a owl:ObjectProperty ;
+    rdfs:label "hasFilingDeadline" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range <https://example.org/Filingdeadline> .
+
+:hasHCPCSCode a owl:ObjectProperty ;
+    rdfs:label "hasHCPCSCode" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range <https://example.org/Hcpcscode> .
+
+:hasPaymentClaim a owl:ObjectProperty ;
+    rdfs:label "hasPaymentClaim" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range <https://example.org/Paymentclaim> .
+
+:hasPaymentInformation a owl:ObjectProperty ;
+    rdfs:label "hasPaymentInformation" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range <https://example.org/Paymentinformation> .
+
+:hasService a owl:ObjectProperty ;
+    rdfs:label "hasService" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range <https://example.org/Service> .
+
+:hasSignature a owl:ObjectProperty ;
+    rdfs:label "hasSignature" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range <https://example.org/Signature> .
+
+:prescribed_claim_form a owl:ObjectProperty ;
+    rdfs:label "prescribed_claim_form" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range <https://example.org/Claimform> .
+
+:usesClaimForm a owl:ObjectProperty ;
+    rdfs:label "usesClaimForm" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range <https://example.org/Claimform> .
+

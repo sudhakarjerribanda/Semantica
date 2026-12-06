@@ -1,0 +1,26 @@
+{
+  "tag": "decide-egm-claim-B",
+  "endpoint": "https://text.pollinations.ai/openai",
+  "model": "gpt-6-luna-classic",
+  "usage": {
+    "prompt_tokens": 1143,
+    "completion_tokens": 104,
+    "total_tokens": 1247,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1140,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "latency_ms": 5417,
+  "content": "{\"outcome\":\"deny\",\"reasoning\":\"The service date is on or after 2010-01-01, and the claim was filed more than one calendar year after the service date. The filing-deadline rule therefore directs denial.\",\"cited_paragraphs\":[\"424.44(a)(1)\"],\"confidence\":1,\"facts\":[\"service_date_on_or_after(c1, 2010-01-01)\",\"filed_after_one_calendar_year(c1, true)\"]}",
+  "prompt_chars": 3355
+}

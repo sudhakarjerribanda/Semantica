@@ -1,0 +1,25 @@
+{
+  "tag": "decide-claim-C",
+  "model": "gpt-6-luna-classic",
+  "usage": {
+    "prompt_tokens": 2858,
+    "completion_tokens": 128,
+    "total_tokens": 2986,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 2855,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "latency_ms": 9662,
+  "content": "{\"outcome\":\"deny\",\"reasoning\":\"The claim is missing the beneficiary\u2019s or an authorized representative\u2019s signature, which requires denial. The enrolled provider and timely filing do not overcome that requirement.\",\"cited_paragraphs\":[\"424.32(a)(3)\"],\"confidence\":1.0,\"facts\":[\"signed_by_beneficiary_or_authorized_representative(c1, false)\",\"furnished_by_qualified_source_at_service_time(c1, true)\",\"service_date(c1, on_or_after_2010_01_01)\",\"filed_within_one_year(c1, true)\"]}",
+  "prompt_chars": 9838
+}

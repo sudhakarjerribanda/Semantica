@@ -1,0 +1,25 @@
+{
+  "tag": "rules-424.5",
+  "model": "gpt-6-luna-classic",
+  "usage": {
+    "prompt_tokens": 828,
+    "completion_tokens": 526,
+    "total_tokens": 1354,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "latency_ms": 8432,
+  "content": "{\"rules\":[{\"id\":\"R1\",\"paragraph\":\"424.5(a)(1)(i)\",\"summary\":\"Pay covered services specified in part 409 or 410, subject to other requirements.\",\"logic\":\"IF covered_service(?c, true) AND specified_in_part_409_or_410(?c, true) THEN pay(?c, pay)\"},{\"id\":\"R2\",\"paragraph\":\"424.5(a)(1)(ii)\",\"summary\":\"Allow qualifying excluded services reimbursable under limitation-of-liability rules.\",\"logic\":\"IF excluded_as_custodial_or_not_reasonable_and_necessary(?c, true) AND reimbursable_under_405_332_through_405_334(?c, true) THEN pay(?c, pay)\"},{\"id\":\"R3\",\"paragraph\":\"424.5(a)(2)\",\"summary\":\"Services must come from a qualified provider, nonparticipating hospital, or supplier.\",\"logic\":\"IF furnished_by_qualified_source_at_service_time(?c, false) THEN deny(?c, deny)\"},{\"id\":\"R4\",\"paragraph\":\"424.5(a)(3)\",\"summary\":\"Services must be furnished while the individual is eligible, except for \u00a7 409.68 inpatient services.\",\"logic\":\"IF beneficiary_eligible_when_services_furnished(?c, false) AND inpatient_services_before_exhaustion_notice_under_409_68(?c, false) THEN deny(?c, deny)\"},{\"id\":\"R5\",\"paragraph\":\"424.5(a)(4)\",\"summary\":\"Obtain required certification and recertification of service need under subpart B.\",\"logic\":\"IF certification_required(?c, true) AND certification_and_recertification_obtained_under_subpart_b(?c, false) THEN deny(?c, deny)\"},{\"id\":\"R6\",\"paragraph\":\"424.5(a)(5)\",\"summary\":\"The appropriate party must file a claim requesting payment under subpart C.\",\"logic\":\"IF claim_filed_by_appropriate_party_under_subpart_c(?c, false) THEN return(?c, return)\"},{\"id\":\"R7\",\"paragraph\":\"424.5(a)(6)\",\"summary\":\"Provide sufficient information to determine payment eligibility and amount.\",\"logic\":\"IF sufficient_information_to_determine_payment_and_amount(?c, false) THEN pend(?c, pend)\"},{\"id\":\"R8\",\"paragraph\":\"424.5(b)\",\"summary\":\"Apply additional conditions specified elsewhere for relevant circumstances or services.\",\"logic\":\"IF additional_conditions_apply(?c, true) AND additional_conditions_met(?c, false) THEN deny(?c, deny)\"}]}",
+  "prompt_chars": 2462
+}

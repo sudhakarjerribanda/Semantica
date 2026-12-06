@@ -1,0 +1,186 @@
+{
+  "url": "http://localhost:5174",
+  "run_at": "2026-12-06T21:30:46.138Z",
+  "results": [
+    {
+      "id": "open",
+      "feature": "Open application",
+      "steps": [
+        "Navigate to the Explorer",
+        "Wait for the Ontology Hub to render"
+      ],
+      "status": "pass",
+      "ms": 2853,
+      "error": null,
+      "detail": null,
+      "screenshot": "shots/01-open.png"
+    },
+    {
+      "id": "upload",
+      "feature": "Upload generated ontology (file upload)",
+      "steps": [
+        "Load Ontology → File Upload",
+        "Choose merged-ontology.ttl",
+        "Load File",
+        "Wait for /api/ontology/load"
+      ],
+      "status": "pass",
+      "ms": 5521,
+      "error": null,
+      "detail": {
+        "nodes_added": 46,
+        "edges_added": 37,
+        "name": "Claims SOP Ontology (42 CFR 424.5, 424.32, 424.44)"
+      },
+      "screenshot": "shots/02-upload.png"
+    },
+    {
+      "id": "registry",
+      "feature": "Browse registry and search",
+      "steps": [
+        "Search \"Claims\"",
+        "Verify ontology card"
+      ],
+      "status": "pass",
+      "ms": 764,
+      "error": null,
+      "detail": null,
+      "screenshot": "shots/03-registry.png"
+    },
+    {
+      "id": "editor",
+      "feature": "Browse ontology in the editor",
+      "steps": [
+        "Open Editor tab",
+        "Select the ontology",
+        "Render class graph"
+      ],
+      "status": "pass",
+      "ms": 1064,
+      "error": null,
+      "detail": {
+        "rendered_nodes": 64
+      },
+      "screenshot": "shots/04-editor.png"
+    },
+    {
+      "id": "edit",
+      "feature": "Edit ontology (add class, propose change)",
+      "steps": [
+        "Add Class",
+        "Propose (saves a draft)",
+        "Wait for PATCH /api/ontology/draft"
+      ],
+      "status": "pass",
+      "ms": 861,
+      "error": null,
+      "detail": {
+        "nodes_before": 64,
+        "nodes_after": 65,
+        "draft_id": "draft_e8361d1268b0"
+      },
+      "screenshot": "shots/05-edit.png"
+    },
+    {
+      "id": "shacl",
+      "feature": "Generate SHACL shapes from the ontology",
+      "steps": [
+        "Open SHACL tab",
+        "Generate strict",
+        "Wait for /api/ontology/shacl/generate"
+      ],
+      "status": "pass",
+      "ms": 1162,
+      "error": null,
+      "detail": {
+        "shapes": 27
+      },
+      "screenshot": "shots/06-shacl.png"
+    },
+    {
+      "id": "import",
+      "feature": "Upload SOP paragraphs, rules, claims and decisions",
+      "steps": [
+        "Enrich → Import",
+        "Choose explorer-import.json",
+        "Upload to Graph",
+        "Wait for /api/import"
+      ],
+      "status": "pass",
+      "ms": 1164,
+      "error": null,
+      "detail": {
+        "nodes_added": 135,
+        "edges_added": 129,
+        "expected_nodes": 135
+      },
+      "screenshot": "shots/07-import.png"
+    },
+    {
+      "id": "dedup",
+      "feature": "Entity resolution (duplicate scan)",
+      "steps": [
+        "Enrich → Entity Resolution",
+        "Run Dedup Scan",
+        "Wait for /api/enrich/dedup"
+      ],
+      "status": "pass",
+      "ms": 994,
+      "error": null,
+      "detail": {
+        "total_flagged": 1629
+      },
+      "screenshot": "shots/08-dedup.png"
+    },
+    {
+      "id": "sparql",
+      "feature": "Trace decisions to SOP paragraphs and rules (SPARQL)",
+      "steps": [
+        "Analyze → SPARQL Querying",
+        "Enter traceability query",
+        "Run Query"
+      ],
+      "status": "pass",
+      "ms": 3319,
+      "error": null,
+      "detail": {
+        "rows": 2
+      },
+      "screenshot": "shots/09-sparql.png"
+    },
+    {
+      "id": "decisions",
+      "feature": "Review claim decisions",
+      "steps": [
+        "Open Decisions",
+        "Select first decision",
+        "Show reasoning and chain"
+      ],
+      "status": "pass",
+      "ms": 3492,
+      "error": null,
+      "detail": {
+        "decisions_listed": 3,
+        "items": [
+          "decision-claim-A claim_adjudication PEND",
+          "decision-claim-B claim_adjudication DENY",
+          "decision-claim-C claim_adjudication DENY"
+        ]
+      },
+      "screenshot": "shots/10-decisions.png"
+    },
+    {
+      "id": "graph",
+      "feature": "Explore the knowledge graph",
+      "steps": [
+        "Open Knowledge Explorer",
+        "Render canvas"
+      ],
+      "status": "pass",
+      "ms": 4227,
+      "error": null,
+      "detail": null,
+      "screenshot": "shots/11-graph.png"
+    }
+  ]
+}

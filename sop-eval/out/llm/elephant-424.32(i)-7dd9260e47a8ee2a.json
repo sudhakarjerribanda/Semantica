@@ -1,0 +1,26 @@
+{
+  "tag": "elephant-424.32(i)",
+  "endpoint": "https://text.pollinations.ai/openai",
+  "model": "gpt-6-luna-classic",
+  "usage": {
+    "prompt_tokens": 657,
+    "completion_tokens": 114,
+    "total_tokens": 771,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "latency_ms": 4964,
+  "content": "{\"classes\":[{\"name\":\"Claim\",\"parent\":null},{\"name\":\"Transaction\",\"parent\":null}],\"properties\":[{\"name\":\"claimTransaction\",\"type\":\"object\",\"domain\":[\"Claim\"],\"range\":[\"Transaction\"]}],\"rules\":[{\"id\":\"R1\",\"paragraph\":\"424.32(i)\",\"summary\":\"A claim is a transaction defined at 45 CFR 162.1101(a).\",\"logic\":\"IF claim_definition_applies(?c, 45_CFR_162.1101_a) THEN outcome(?c, pay)\"}]}",
+  "prompt_chars": 1685
+}

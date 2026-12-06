@@ -1,0 +1,26 @@
+{
+  "tag": "decide-egm-claim-C",
+  "endpoint": "https://text.pollinations.ai/openai",
+  "model": "gpt-6-luna-classic",
+  "usage": {
+    "prompt_tokens": 1197,
+    "completion_tokens": 118,
+    "total_tokens": 1315,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1194,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "latency_ms": 7697,
+  "content": "{\"outcome\":\"deny\",\"reasoning\":\"The claim is missing the beneficiary or authorized representative\u2019s signature, which requires denial under the stated rules. The service was filed within one calendar year, and no other provided rule changes the outcome.\",\"cited_paragraphs\":[\"424.32(a)(3)\"],\"confidence\":1,\"facts\":[\"beneficiary_or_authorized_representative_signature_present(c1, false)\",\"service_date_on_or_after(c1, 2026-01-01)\",\"filed_after_one_calendar_year(c1, false)\"]}",
+  "prompt_chars": 3506
+}

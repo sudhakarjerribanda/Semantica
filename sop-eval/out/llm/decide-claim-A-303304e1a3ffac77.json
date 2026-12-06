@@ -1,0 +1,25 @@
+{
+  "tag": "decide-claim-A",
+  "model": "gpt-6-luna-classic",
+  "usage": {
+    "prompt_tokens": 2855,
+    "completion_tokens": 304,
+    "total_tokens": 3159,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 2852,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "latency_ms": 5951,
+  "content": "{\"outcome\":\"pend\",\"reasoning\":\"The claim information provided does not establish whether the service is covered and specified in part 409 or 410, whether the provider was a qualified source at the time of service, or whether the beneficiary was eligible. The filing date is within one year of the service date, and no stated fact triggers a denial or return rule; the service and eligibility details are insufficient to determine payment.\",\"cited_paragraphs\":[\"424.5(a)(1)(i)\",\"424.5(a)(2)\",\"424.5(a)(3)\",\"424.5(a)(6)\",\"424.44(a)(1)\"],\"confidence\":0.64,\"facts\":[\"service_date(c1, on_or_after_2010_01_01)\",\"filed_within_one_year(c1, true)\",\"claim_filed_by_appropriate_party_under_subpart_c(c1, true)\",\"signed_by_beneficiary_or_authorized_representative(c1, true)\",\"certification_required(c1, true)\",\"certification_and_recertification_obtained_under_subpart_b(c1, true)\",\"furnished_by_qualified_source_at_service_time(c1, unknown)\",\"beneficiary_eligible_when_services_furnished(c1, unknown)\",\"covered_service(c1, unknown)\",\"specified_in_part_409_or_410(c1, unknown)\",\"sufficient_information_to_determine_payment_and_amount(c1, false)\"]}",
+  "prompt_chars": 9823
+}

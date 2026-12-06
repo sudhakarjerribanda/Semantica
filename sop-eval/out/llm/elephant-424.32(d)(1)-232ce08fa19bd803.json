@@ -1,0 +1,26 @@
+{
+  "tag": "elephant-424.32(d)(1)",
+  "endpoint": "https://text.pollinations.ai/openai",
+  "model": "gpt-6-luna-classic",
+  "usage": {
+    "prompt_tokens": 1567,
+    "completion_tokens": 1177,
+    "total_tokens": 2744,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1564,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "latency_ms": 9877,
+  "content": "{\n  \"classes\": [\n    {\"name\": \"Claim\", \"parent\": null},\n    {\"name\": \"Service\", \"parent\": null},\n    {\"name\": \"Beneficiary\", \"parent\": null},\n    {\"name\": \"PaymentClaim\", \"parent\": null},\n    {\"name\": \"PaymentInformation\", \"parent\": null},\n    {\"name\": \"ClaimSubmitter\", \"parent\": null},\n    {\"name\": \"ProviderOfServices\", \"parent\": null},\n    {\"name\": \"SmallProviderOrSupplier\", \"parent\": null}\n  ],\n  \"properties\": [\n    {\"name\": \"hasService\", \"type\": \"object\", \"domain\": [\"Claim\"], \"range\": [\"Service\"]},\n    {\"name\": \"furnishedBy\", \"type\": \"object\", \"domain\": [\"Service\"], \"range\": [\"ClaimSubmitter\"]},\n    {\"name\": \"forBeneficiary\", \"type\": \"object\", \"domain\": [\"Service\"], \"range\": [\"Beneficiary\"]},\n    {\"name\": \"hasPaymentClaim\", \"type\": \"object\", \"domain\": [\"Claim\"], \"range\": [\"PaymentClaim\"]},\n    {\"name\": \"hasPaymentInformation\", \"type\": \"object\", \"domain\": [\"PaymentClaim\"], \"range\": [\"PaymentInformation\"]}\n  ],\n  \"rules\": [\n    {\"id\": \"R1\", \"paragraph\": \"424.32(d)(2)\", \"summary\": \"Initial claims generally require electronic submission.\", \"logic\": \"IF initial_medicare_claim(?c, true) AND electronic_claim_submitted(?c, false) AND electronic_submission_exception(?c, false) THEN outcome(?c, deny)\"},\n    {\"id\": \"R2\", \"paragraph\": \"424.32(d)(2)\", \"summary\": \"Electronic initial claims go to the serving intermediary or carrier.\", \"logic\": \"IF initial_medicare_claim(?c, true) AND electronic_claim_submitted(?c, true) AND filed_with_serving_intermediary_or_carrier(?c, false) THEN outcome(?c, deny)\"},\n    {\"id\": \"R3\", \"paragraph\": \"424.32(d)(2)\", \"summary\": \"Electronic-submission requirement excludes adjustments, appeals, and other transactions.\", \"logic\": \"IF transaction_is_adjustment_appeal_or_other_noninitial(?c, true) THEN outcome(?c, pay)\"},\n    {\"id\": \"R4\", \"paragraph\": \"424.32(d)(3)(i)\", \"summary\": \"Waive electronic filing when no submission method exists.\", \"logic\": \"IF initial_medicare_claim(?c, true) AND no_electronic_submission_method_available(?c, true) THEN outcome(?c, pay)\"},\n    {\"id\": \"R5\", \"paragraph\": \"424.32(d)(3)(i)\", \"summary\": \"Waive electronic filing when the standard cannot support necessary payment information.\", \"logic\": \"IF initial_medicare_claim(?c, true) AND adopted_standard_lacks_payment_information_support(?c, true) THEN outcome(?c, pay)\"},\n    {\"id\": \"R6\", \"paragraph\": \"424.32(d)(3)(ii)\", \"summary\": \"Small providers of services and small suppliers are exempt.\", \"logic\": \"IF initial_medicare_claim(?c, true) AND submitter_is_small_provider_or_supplier(?c, true) THEN outcome(?c, pay)\"},\n    {\"id\": \"R7\", \"paragraph\": \"424.32(d)(4)(i)\", \"summary\": \"Dental claims qualify for waiver as unusual cases.\", \"logic\": \"IF initial_medicare_claim(?c, true) AND dental_claim(?c, true) THEN outcome(?c, pay)\"},\n    {\"id\": \"R8\", \"paragraph\": \"424.32(d)(4)(ii)\", \"summary\": \"Out-of-control electronic submission interruptions qualify during the interruption.\", \"logic\": \"IF initial_medicare_claim(?c, true) AND electronic_submission_interruption_outside_submitter_control(?c, true) AND claim_submitted_during_interruption(?c, true) THEN outcome(?c, pay)\"},\n    {\"id\": \"R9\", \"paragraph\": \"424.32(d)(4)(iii)\", \"summary\": \"Fewer than ten monthly claims on average qualify for waiver.\", \"logic\": \"IF initial_medicare_claim(?c, true) AND average_monthly_medicare_claims_below_ten(?c, true) THEN outcome(?c, pay)\"},\n    {\"id\": \"R10\", \"paragraph\": \"424.32(d)(4)(iv)\", \"summary\": \"Submitters furnishing services only outside U.S. territory qualify for waiver.\", \"logic\": \"IF initial_medicare_claim(?c, true) AND submitter_services_only_outside_us_territory(?c, true) THEN outcome(?c, pay)\"},\n    {\"id\": \"R11\", \"paragraph\": \"424.32(d)(4)(v)\", \"summary\": \"Secretary-satisfactory extraordinary circumstances qualify for waiver.\", \"logic\": \"IF initial_medicare_claim(?c, true) AND extraordinary_circumstances_preclude_electronic_submission(?c, true) AND demonstration_satisfactory_to_secretary(?c, true) THEN outcome(?c, pay)\"},\n    {\"id\": \"R12\", \"paragraph\": \"424.32(d)(5)\", \"summary\": \"Requirement applies to claims submitted on or after October 16, 2003.\", \"logic\": \"IF claim_submission_date_on_or_after_2003_10_16(?c, false) THEN outcome(?c, pay)\"}\n  ]\n}",
+  "prompt_chars": 5555
+}

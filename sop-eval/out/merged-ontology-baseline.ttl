@@ -1,0 +1,307 @@
+@prefix : <https://example.org/claims-sop#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+: a owl:Ontology ;
+    rdfs:label "Claims SOP Ontology (42 CFR 424.5, 424.32, 424.44)" ;
+    owl:versionInfo "1.0" .
+
+:AdditionalCondition a owl:Class ;
+    rdfs:label "Additional payment condition" .
+
+:Beneficiary a owl:Class ;
+    rdfs:label "Beneficiary" .
+
+:Certification a owl:Class ;
+    rdfs:label "Certification of need" .
+
+:Claim a owl:Class ;
+    rdfs:label "Medicare Claim" .
+
+:ClaimForm a owl:Class ;
+    rdfs:label "Prescribed Claim Form" .
+
+:ClaimRequirement a owl:Class ;
+    rdfs:label "Claim Requirement" .
+
+:ClaimSubmitter a owl:Class ;
+    rdfs:label "Claim Submitter" .
+
+:CoveredService a owl:Class ;
+    rdfs:label "Covered service" .
+
+:DeadlineExtension a owl:Class ;
+    rdfs:label "Deadline Extension" .
+
+:Determination a owl:Class ;
+    rdfs:label "CMS or Contractor Determination" .
+
+:ElectronicClaim a owl:Class ;
+    rdfs:label "Electronic Claim" .
+
+:ElectronicSubmissionException a owl:Class ;
+    rdfs:label "Electronic Submission Exception" .
+
+:ExceptionCondition a owl:Class ;
+    rdfs:label "Filing Deadline Exception Condition" .
+
+:FilingDeadline a owl:Class ;
+    rdfs:label "Claim Filing Deadline" .
+
+:InitialMedicareClaim a owl:Class ;
+    rdfs:label "Initial Medicare Claim" .
+
+:MedicareAdvantageOrPACE a owl:Class ;
+    rdfs:label "Medicare Advantage Plan or PACE Organization" .
+
+:MedicareIntermediaryOrCarrier a owl:Class ;
+    rdfs:label "Medicare Fiscal Intermediary or Carrier" .
+
+:NewlyEnrolledSupplier a owl:Class ;
+    rdfs:label "Newly Enrolled Supplier" .
+
+:NonparticipatingHospital a owl:Class ;
+    rdfs:label "Nonparticipating hospital" .
+
+:OutpatientDiabetesTraining a owl:Class ;
+    rdfs:label "Outpatient Diabetes Self-Management Training" .
+
+:PaymentClaim a owl:Class ;
+    rdfs:label "Claim for payment" .
+
+:PaymentCondition a owl:Class ;
+    rdfs:label "Medicare payment condition" .
+
+:PaymentInformation a owl:Class ;
+    rdfs:label "Information for payment determination" .
+
+:Provider a owl:Class ;
+    rdfs:label "Provider" .
+
+:ProviderOrSupplier a owl:Class ;
+    rdfs:label "Provider or Supplier" .
+
+:Recertification a owl:Class ;
+    rdfs:label "Recertification of need" .
+
+:Recovery a owl:Class ;
+    rdfs:label "Payment Recovery" .
+
+:ReimbursableExcludedService a owl:Class ;
+    rdfs:label "Excluded but reimbursable service" .
+
+:Service a owl:Class ;
+    rdfs:label "Service" .
+
+:ServiceSource a owl:Class ;
+    rdfs:label "Service source" .
+
+:SmallProviderOrSupplier a owl:Class ;
+    rdfs:label "Small Provider of Services or Small Supplier" .
+
+:Supplier a owl:Class ;
+    rdfs:label "Supplier" .
+
+:appliesInCircumstance a owl:DatatypeProperty ;
+    rdfs:label "applies in circumstance" ;
+    rdfs:domain <https://example.org/Additionalcondition> ;
+    rdfs:range xsd:string .
+
+:basedOnCondition a owl:ObjectProperty ;
+    rdfs:label "Based on exception condition" ;
+    rdfs:domain <https://example.org/Deadlineextension> ;
+    rdfs:range <https://example.org/Exceptioncondition> .
+
+:beneficiaryEligibleWhenServiceFurnished a owl:DatatypeProperty ;
+    rdfs:label "eligible when service furnished" ;
+    rdfs:domain <https://example.org/Beneficiary> ;
+    rdfs:range xsd:boolean .
+
+:claimType a owl:DatatypeProperty ;
+    rdfs:label "Claim Type" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range xsd:string .
+
+:concernsService a owl:ObjectProperty ;
+    rdfs:label "concerns service" ;
+    rdfs:domain <https://example.org/Paymentcondition> ;
+    rdfs:range <https://example.org/Service> .
+
+:coveredByPlan a owl:ObjectProperty ;
+    rdfs:label "Covered by plan or PACE organization" ;
+    rdfs:domain <https://example.org/Service> ;
+    rdfs:range <https://example.org/Medicareadvantageorpace> .
+
+:deadlineDate a owl:DatatypeProperty ;
+    rdfs:label "Deadline date" ;
+    rdfs:domain <https://example.org/Filingdeadline> ;
+    rdfs:range xsd:date .
+
+:determinedBy a owl:ObjectProperty ;
+    rdfs:label "Determined by CMS or contractor" ;
+    rdfs:domain <https://example.org/Deadlineextension> ;
+    rdfs:range <https://example.org/Determination> .
+
+:determinesPaymentDueAndAmount a owl:ObjectProperty ;
+    rdfs:label "supports payment determination" ;
+    rdfs:domain <https://example.org/Paymentinformation> ;
+    rdfs:range <https://example.org/Paymentclaim> .
+
+:effectiveDate a owl:DatatypeProperty ;
+    rdfs:label "Effective Date" ;
+    rdfs:domain <https://example.org/Claimrequirement> ;
+    rdfs:range xsd:date .
+
+:entitlementEffectiveDate a owl:DatatypeProperty ;
+    rdfs:label "Retroactive entitlement effective date" ;
+    rdfs:domain <https://example.org/Beneficiary> ;
+    rdfs:range xsd:date .
+
+:extendedDeadlineDate a owl:DatatypeProperty ;
+    rdfs:label "Extended deadline" ;
+    rdfs:domain <https://example.org/Deadlineextension> ;
+    rdfs:range xsd:date .
+
+:filedBy a owl:ObjectProperty ;
+    rdfs:label "filed by" ;
+    rdfs:domain <https://example.org/Paymentclaim> ;
+    rdfs:range <https://example.org/Beneficiary>,
+        <https://example.org/Servicesource> .
+
+:filedWith a owl:ObjectProperty ;
+    rdfs:label "Filed With" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range <https://example.org/Medicareintermediaryorcarrier> .
+
+:filedWithinTimeLimit a owl:DatatypeProperty ;
+    rdfs:label "Filed Within Time Limit" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range xsd:boolean .
+
+:forService a owl:ObjectProperty ;
+    rdfs:label "For service" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range <https://example.org/Service> .
+
+:fullTimeEquivalentEmployees a owl:DatatypeProperty ;
+    rdfs:label "Full-Time Equivalent Employees" ;
+    rdfs:domain <https://example.org/Smallproviderorsupplier> ;
+    rdfs:range xsd:integer .
+
+:furnishedBy a owl:ObjectProperty ;
+    rdfs:label "furnished by" ;
+    rdfs:domain <https://example.org/Service> ;
+    rdfs:range <https://example.org/Servicesource> .
+
+:furnishedTo a owl:ObjectProperty ;
+    rdfs:label "furnished to" ;
+    rdfs:domain <https://example.org/Service> ;
+    rdfs:range <https://example.org/Beneficiary> .
+
+:hasCertification a owl:ObjectProperty ;
+    rdfs:label "has certification" ;
+    rdfs:domain <https://example.org/Service> ;
+    rdfs:range <https://example.org/Certification> .
+
+:hasCondition a owl:ObjectProperty ;
+    rdfs:label "has condition" ;
+    rdfs:domain <https://example.org/Paymentclaim> ;
+    rdfs:range <https://example.org/Paymentcondition> .
+
+:hasException a owl:ObjectProperty ;
+    rdfs:label "Has Electronic Submission Exception" ;
+    rdfs:domain <https://example.org/Initialmedicareclaim> ;
+    rdfs:range <https://example.org/Electronicsubmissionexception> .
+
+:hasExtension a owl:ObjectProperty ;
+    rdfs:label "Has deadline extension" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range <https://example.org/Deadlineextension> .
+
+:hasFilingDeadline a owl:ObjectProperty ;
+    rdfs:label "Has filing deadline" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range <https://example.org/Filingdeadline> .
+
+:hasMedicareEntitlement a owl:DatatypeProperty ;
+    rdfs:label "Medicare entitlement" ;
+    rdfs:domain <https://example.org/Beneficiary> ;
+    rdfs:range xsd:boolean .
+
+:hasRecertification a owl:ObjectProperty ;
+    rdfs:label "has recertification" ;
+    rdfs:domain <https://example.org/Service> ;
+    rdfs:range <https://example.org/Recertification> .
+
+:includesDiagnosticCoding a owl:DatatypeProperty ;
+    rdfs:label "Includes Diagnostic Coding" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range xsd:boolean .
+
+:includesSNFProviderNumberAndHCPCS a owl:DatatypeProperty ;
+    rdfs:label "Includes SNF Provider Number and HCPCS Coding" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range xsd:boolean .
+
+:isNewlyEnrolledSupplier a owl:DatatypeProperty ;
+    rdfs:label "Newly enrolled supplier" ;
+    rdfs:domain <https://example.org/Providerorsupplier> ;
+    rdfs:range xsd:boolean .
+
+:providesInformation a owl:ObjectProperty ;
+    rdfs:label "provides information" ;
+    rdfs:domain <https://example.org/Beneficiary>,
+        <https://example.org/Servicesource> ;
+    rdfs:range <https://example.org/Paymentinformation> .
+
+:recoveredFrom a owl:ObjectProperty ;
+    rdfs:label "Recovered from" ;
+    rdfs:domain <https://example.org/Recovery> ;
+    rdfs:range <https://example.org/Providerorsupplier> .
+
+:recoveryDate a owl:DatatypeProperty ;
+    rdfs:label "Payment recovery date" ;
+    rdfs:domain <https://example.org/Recovery> ;
+    rdfs:range xsd:date .
+
+:requestsPaymentFor a owl:ObjectProperty ;
+    rdfs:label "requests payment for" ;
+    rdfs:domain <https://example.org/Paymentclaim> ;
+    rdfs:range <https://example.org/Service> .
+
+:serviceDate a owl:DatatypeProperty ;
+    rdfs:label "Date of service" ;
+    rdfs:domain <https://example.org/Service> ;
+    rdfs:range xsd:date .
+
+:signedBy a owl:ObjectProperty ;
+    rdfs:label "Signed By" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range <https://example.org/Beneficiary> .
+
+:sourceQualifiedAtTimeOfService a owl:DatatypeProperty ;
+    rdfs:label "qualified at time of service" ;
+    rdfs:domain <https://example.org/Servicesource> ;
+    rdfs:range xsd:boolean .
+
+:submissionMethod a owl:DatatypeProperty ;
+    rdfs:label "Submission Method" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range xsd:string .
+
+:submittedBy a owl:ObjectProperty ;
+    rdfs:label "Submitted By" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range <https://example.org/Claimsubmitter> .
+
+:submittedElectronically a owl:DatatypeProperty ;
+    rdfs:label "Submitted Electronically" ;
+    rdfs:domain <https://example.org/Initialmedicareclaim> ;
+    rdfs:range xsd:boolean .
+
+:usesForm a owl:ObjectProperty ;
+    rdfs:label "Uses Form" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range <https://example.org/Claimform> .
+

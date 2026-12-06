@@ -1,0 +1,25 @@
+{
+  "tag": "onto-424.5",
+  "model": "gpt-6-luna-classic",
+  "usage": {
+    "prompt_tokens": 890,
+    "completion_tokens": 808,
+    "total_tokens": 1698,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "latency_ms": 8399,
+  "content": "{\n  \"name\": \"Claims SOP 424.5\",\n  \"base_uri\": \"https://example.org/claims-sop#\",\n  \"classes\": [\n    {\"name\": \"PaymentCondition\", \"label\": \"Medicare payment condition\"},\n    {\"name\": \"Service\", \"label\": \"Service\"},\n    {\"name\": \"CoveredService\", \"label\": \"Covered service\", \"parent\": \"Service\"},\n    {\"name\": \"ReimbursableExcludedService\", \"label\": \"Excluded but reimbursable service\", \"parent\": \"Service\"},\n    {\"name\": \"ServiceSource\", \"label\": \"Service source\"},\n    {\"name\": \"Provider\", \"label\": \"Provider\", \"parent\": \"ServiceSource\"},\n    {\"name\": \"NonparticipatingHospital\", \"label\": \"Nonparticipating hospital\", \"parent\": \"ServiceSource\"},\n    {\"name\": \"Supplier\", \"label\": \"Supplier\", \"parent\": \"ServiceSource\"},\n    {\"name\": \"Beneficiary\", \"label\": \"Beneficiary\"},\n    {\"name\": \"Certification\", \"label\": \"Certification of need\"},\n    {\"name\": \"Recertification\", \"label\": \"Recertification of need\"},\n    {\"name\": \"PaymentClaim\", \"label\": \"Claim for payment\"},\n    {\"name\": \"PaymentInformation\", \"label\": \"Information for payment determination\"},\n    {\"name\": \"AdditionalCondition\", \"label\": \"Additional payment condition\"}\n  ],\n  \"properties\": [\n    {\"name\": \"hasCondition\", \"type\": \"object\", \"domain\": [\"PaymentClaim\"], \"range\": [\"PaymentCondition\"], \"label\": \"has condition\"},\n    {\"name\": \"concernsService\", \"type\": \"object\", \"domain\": [\"PaymentCondition\"], \"range\": [\"Service\"], \"label\": \"concerns service\"},\n    {\"name\": \"furnishedBy\", \"type\": \"object\", \"domain\": [\"Service\"], \"range\": [\"ServiceSource\"], \"label\": \"furnished by\"},\n    {\"name\": \"furnishedTo\", \"type\": \"object\", \"domain\": [\"Service\"], \"range\": [\"Beneficiary\"], \"label\": \"furnished to\"},\n    {\"name\": \"sourceQualifiedAtTimeOfService\", \"type\": \"data\", \"domain\": [\"ServiceSource\"], \"range\": [\"xsd:boolean\"], \"label\": \"qualified at time of service\"},\n    {\"name\": \"beneficiaryEligibleWhenServiceFurnished\", \"type\": \"data\", \"domain\": [\"Beneficiary\"], \"range\": [\"xsd:boolean\"], \"label\": \"eligible when service furnished\"},\n    {\"name\": \"hasCertification\", \"type\": \"object\", \"domain\": [\"Service\"], \"range\": [\"Certification\"], \"label\": \"has certification\"},\n    {\"name\": \"hasRecertification\", \"type\": \"object\", \"domain\": [\"Service\"], \"range\": [\"Recertification\"], \"label\": \"has recertification\"},\n    {\"name\": \"filedBy\", \"type\": \"object\", \"domain\": [\"PaymentClaim\"], \"range\": [\"ServiceSource\", \"Beneficiary\"], \"label\": \"filed by\"},\n    {\"name\": \"requestsPaymentFor\", \"type\": \"object\", \"domain\": [\"PaymentClaim\"], \"range\": [\"Service\"], \"label\": \"requests payment for\"},\n    {\"name\": \"providesInformation\", \"type\": \"object\", \"domain\": [\"ServiceSource\", \"Beneficiary\"], \"range\": [\"PaymentInformation\"], \"label\": \"provides information\"},\n    {\"name\": \"determinesPaymentDueAndAmount\", \"type\": \"object\", \"domain\": [\"PaymentInformation\"], \"range\": [\"PaymentClaim\"], \"label\": \"supports payment determination\"},\n    {\"name\": \"appliesInCircumstance\", \"type\": \"data\", \"domain\": [\"AdditionalCondition\"], \"range\": [\"xsd:string\"], \"label\": \"applies in circumstance\"}\n  ]\n}",
+  "prompt_chars": 2656
+}

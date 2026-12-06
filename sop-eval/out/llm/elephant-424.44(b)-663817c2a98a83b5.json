@@ -1,0 +1,26 @@
+{
+  "tag": "elephant-424.44(b)",
+  "endpoint": "https://text.pollinations.ai/openai",
+  "model": "gpt-6-luna-classic",
+  "usage": {
+    "prompt_tokens": 1879,
+    "completion_tokens": 958,
+    "total_tokens": 2837,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1876,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "latency_ms": 8432,
+  "content": "{\"classes\":[{\"name\":\"Claim\",\"parent\":null},{\"name\":\"Service\",\"parent\":null},{\"name\":\"Beneficiary\",\"parent\":null},{\"name\":\"PaymentClaim\",\"parent\":\"Claim\"},{\"name\":\"FilingDeadline\",\"parent\":null},{\"name\":\"ProviderOfServices\",\"parent\":null}],\"properties\":[{\"name\":\"hasService\",\"type\":\"object\",\"domain\":[\"Claim\"],\"range\":[\"Service\"]},{\"name\":\"furnishedBy\",\"type\":\"object\",\"domain\":[\"Service\"],\"range\":[\"ProviderOfServices\"]},{\"name\":\"forBeneficiary\",\"type\":\"object\",\"domain\":[\"Claim\"],\"range\":[\"Beneficiary\"]},{\"name\":\"hasPaymentClaim\",\"type\":\"object\",\"domain\":[\"Claim\"],\"range\":[\"PaymentClaim\"]},{\"name\":\"filedWith\",\"type\":\"object\",\"domain\":[\"PaymentClaim\"],\"range\":[\"ProviderOfServices\"]},{\"name\":\"hasFilingDeadline\",\"type\":\"object\",\"domain\":[\"PaymentClaim\"],\"range\":[\"FilingDeadline\"]}],\"rules\":[{\"id\":\"R1\",\"paragraph\":\"424.44(b)(1)\",\"summary\":\"Extend deadline for qualifying Medicare-function error or misrepresentation.\",\"logic\":\"IF cms_or_contractor_determines_deadline_failure_caused_by_authorized_medicare_function_error_or_misrepresentation(?c, true) THEN outcome(?c, extend_filing_deadline)\"},{\"id\":\"R2\",\"paragraph\":\"424.44(b)(2)(i)\",\"summary\":\"Beneficiary lacked Medicare entitlement when service was furnished.\",\"logic\":\"IF beneficiary_not_entitled_at_time_of_service(?c, true) THEN outcome(?c, extend_filing_deadline)\"},{\"id\":\"R3\",\"paragraph\":\"424.44(b)(2)(ii)\",\"summary\":\"Retroactive entitlement notification must cover service date.\",\"logic\":\"IF retroactive_medicare_entitlement_notification_on_or_before_service_date(?c, true) THEN outcome(?c, extend_filing_deadline)\"},{\"id\":\"R4\",\"paragraph\":\"424.44(b)(3)(iii)\",\"summary\":\"Medicaid recovery at least six months after service qualifies for extension.\",\"logic\":\"IF medicaid_recovery_from_provider_or_supplier_at_least_six_months_after_service(?c, true) THEN outcome(?c, extend_filing_deadline)\"},{\"id\":\"R5\",\"paragraph\":\"424.44(b)(4)(i)\",\"summary\":\"Beneficiary was enrolled in Medicare Advantage or PACE when service was furnished.\",\"logic\":\"IF enrolled_in_medicare_advantage_or_pace_at_time_of_service(?c, true) THEN outcome(?c, extend_filing_deadline)\"},{\"id\":\"R6\",\"paragraph\":\"424.44(b)(4)(ii)\",\"summary\":\"Retroactive disenrollment must cover service date.\",\"logic\":\"IF retroactive_ma_or_pace_disenrollment_on_or_before_service_date(?c, true) THEN outcome(?c, extend_filing_deadline)\"},{\"id\":\"R7\",\"paragraph\":\"424.44(b)(4)(iii)\",\"summary\":\"Plan or PACE recovery at least six months after service qualifies.\",\"logic\":\"IF ma_or_pace_recovery_from_provider_or_supplier_at_least_six_months_after_service(?c, true) THEN outcome(?c, extend_filing_deadline)\"},{\"id\":\"R8\",\"paragraph\":\"424.44(b)(5)(i)\",\"summary\":\"Error exception deadline runs six calendar months after correction notice; request barred after four years.\",\"logic\":\"IF authorized_medicare_function_error_or_misrepresentation(?c, true) AND exception_request_within_four_years_of_service(?c, true) THEN outcome(?c, deadline_sixth_calendar_month_after_correction_notice)\"},{\"id\":\"R9\",\"paragraph\":\"424.44(b)(5)(ii)\",\"summary\":\"Entitlement-only exception extends deadline six months after entitlement notice.\",\"logic\":\"IF retroactive_entitlement_conditions_met_but_medicaid_recovery_condition_not_met(?c, true) THEN outcome(?c, deadline_sixth_calendar_month_after_entitlement_notice)\"},{\"id\":\"R10\",\"paragraph\":\"424.44(b)(5)(iii)\",\"summary\":\"Medicaid recovery exception extends deadline six months after recovery.\",\"logic\":\"IF retroactive_entitlement_and_medicaid_recovery_conditions_met(?c, true) THEN outcome(?c, deadline_sixth_calendar_month_after_medicaid_recovery)\"},{\"id\":\"R11\",\"paragraph\":\"424.44(b)(5)(iv)\",\"summary\":\"MA/PACE recovery exception extends deadline six months after recovery.\",\"logic\":\"IF retroactive_ma_or_pace_disenrollment_and_recovery_conditions_met(?c, true) THEN outcome(?c, deadline_sixth_calendar_month_after_ma_or_pace_recovery)\"}]}",
+  "prompt_chars": 7481
+}

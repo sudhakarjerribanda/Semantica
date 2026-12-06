@@ -1,0 +1,26 @@
+{
+  "tag": "elephant-424.32(v)",
+  "endpoint": "https://text.pollinations.ai/openai",
+  "model": "gpt-6-luna-classic",
+  "usage": {
+    "prompt_tokens": 750,
+    "completion_tokens": 317,
+    "total_tokens": 1067,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "latency_ms": 6516,
+  "content": "{\n  \"classes\": [\n    {\"name\": \"Claim\", \"parent\": null},\n    {\"name\": \"PaymentClaim\", \"parent\": \"Claim\"},\n    {\"name\": \"InitialMedicareClaim\", \"parent\": \"PaymentClaim\"}\n  ],\n  \"properties\": [\n    {\"name\": \"isInitialMedicareClaim\", \"type\": \"data\", \"domain\": [\"Claim\"], \"range\": [\"xsd:string\"]}\n  ],\n  \"rules\": [\n    {\n      \"id\": \"R1\",\n      \"paragraph\": \"424.32(v)\",\n      \"summary\": \"Part A or B claims for initial processing, including first-time secondary payment claims, are initial claims.\",\n      \"logic\": \"IF submitted_for_medicare_payment(?c, part_a_or_part_b) AND submitted_for_initial_processing(?c) THEN outcome(?c, pay)\"\n    },\n    {\n      \"id\": \"R2\",\n      \"paragraph\": \"424.32(v)\",\n      \"summary\": \"Adjustments or appeals of previously submitted claims are excluded from initial claims.\",\n      \"logic\": \"IF adjustment_or_appeal_of_previously_submitted_claim(?c, true) THEN outcome(?c, return)\"\n    },\n    {\n      \"id\": \"R3\",\n      \"paragraph\": \"424.32(v)\",\n      \"summary\": \"Part C payment claims are excluded from initial Medicare claims.\",\n      \"logic\": \"IF submitted_for_medicare_payment(?c, part_c) THEN outcome(?c, return)\"\n    }\n  ]\n}",
+  "prompt_chars": 2213
+}

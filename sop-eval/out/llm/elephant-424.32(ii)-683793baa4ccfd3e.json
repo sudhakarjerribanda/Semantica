@@ -1,0 +1,26 @@
+{
+  "tag": "elephant-424.32(ii)",
+  "endpoint": "https://text.pollinations.ai/openai",
+  "model": "gpt-6-luna-classic",
+  "usage": {
+    "prompt_tokens": 673,
+    "completion_tokens": 178,
+    "total_tokens": 851,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "latency_ms": 5340,
+  "content": "{\"classes\":[{\"name\":\"Claim\",\"parent\":null},{\"name\":\"ElectronicClaim\",\"parent\":\"Claim\"}],\"properties\":[{\"name\":\"submittedViaElectronicMedia\",\"type\":\"data\",\"domain\":[\"Claim\"],\"range\":[\"xsd:string\"]},{\"name\":\"submittedViaDirectDataEntry\",\"type\":\"data\",\"domain\":[\"Claim\"],\"range\":[\"xsd:string\"]}],\"rules\":[{\"id\":\"R1\",\"paragraph\":\"424.32(ii)\",\"summary\":\"A claim submitted via electronic media is an electronic claim.\",\"logic\":\"IF submitted_via_electronic_media(?c, true) THEN outcome(?c, pay)\"},{\"id\":\"R2\",\"paragraph\":\"424.32(ii)\",\"summary\":\"A claim submitted via direct data entry is considered electronic.\",\"logic\":\"IF submitted_via_direct_data_entry(?c, true) THEN outcome(?c, pay)\"}]}",
+  "prompt_chars": 1808
+}

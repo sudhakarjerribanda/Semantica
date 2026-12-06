@@ -1,0 +1,26 @@
+{
+  "tag": "decide-egm-claim-A",
+  "endpoint": "https://text.pollinations.ai/openai",
+  "model": "gpt-6-luna-classic",
+  "usage": {
+    "prompt_tokens": 1143,
+    "completion_tokens": 135,
+    "total_tokens": 1278,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1140,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "latency_ms": 5076,
+  "content": "{\"outcome\":\"pend\",\"reasoning\":\"The claim was filed within one calendar year of the service date, so the stated filing-deadline denial rule does not apply. The supplied facts do not establish the conditions needed to determine payment or denial under the other rules, including SNF-resident status, required coding, and supplier effective-date status.\",\"cited_paragraphs\":[],\"confidence\":0.18,\"facts\":[\"service_date_on_or_after(c1, 2026-02-10)\",\"filed_after_one_calendar_year(c1, false)\",\"beneficiary_or_authorized_representative_signature_present(c1, true)\"]}",
+  "prompt_chars": 3355
+}

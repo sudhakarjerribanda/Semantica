@@ -1,0 +1,26 @@
+{
+  "tag": "elephant-424.44(a)(1)",
+  "endpoint": "https://text.pollinations.ai/openai",
+  "model": "gpt-6-luna-classic",
+  "usage": {
+    "prompt_tokens": 1027,
+    "completion_tokens": 507,
+    "total_tokens": 1534,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1024,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "latency_ms": 6549,
+  "content": "{\n  \"classes\": [\n    {\"name\": \"Claim\", \"parent\": null},\n    {\"name\": \"Service\", \"parent\": null}\n  ],\n  \"properties\": [\n    {\"name\": \"hasService\", \"type\": \"object\", \"domain\": [\"Claim\"], \"range\": [\"Service\"]},\n    {\"name\": \"furnishedBy\", \"type\": \"object\", \"domain\": [\"Service\"], \"range\": []},\n    {\"name\": \"filedWith\", \"type\": \"object\", \"domain\": [\"Claim\"], \"range\": []}\n  ],\n  \"rules\": [\n    {\n      \"id\": \"R1\",\n      \"paragraph\": \"424.44(a)(1)\",\n      \"summary\": \"Post-2009 services have a one-calendar-year filing deadline.\",\n      \"logic\": \"IF service_date_on_or_after(?c, 2010-01-01) AND filed_after_one_calendar_year(?c) THEN outcome(?c, deny)\"\n    },\n    {\n      \"id\": \"R2\",\n      \"paragraph\": \"424.44(a)(2)(i)\",\n      \"summary\": \"Pre-2010 services furnished in the first nine months are due by December 31 of the following year.\",\n      \"logic\": \"IF service_before_2010(?c) AND service_in_first_nine_months(?c) AND filed_after_december_31_following_year(?c) THEN outcome(?c, deny)\"\n    },\n    {\n      \"id\": \"R3\",\n      \"paragraph\": \"424.44(a)(2)(ii)\",\n      \"summary\": \"Pre-2010 services furnished in the last three months are due by December 31 of the second following year.\",\n      \"logic\": \"IF service_before_2010(?c) AND service_in_last_three_months(?c) AND service_year_not_2009(?c) AND filed_after_december_31_second_following_year(?c) THEN outcome(?c, deny)\"\n    },\n    {\n      \"id\": \"R4\",\n      \"paragraph\": \"424.44(a)(3)\",\n      \"summary\": \"Services furnished in the last three months of 2009 are due by December 31, 2010.\",\n      \"logic\": \"IF service_in_last_three_months_of_2009(?c) AND filed_after_2010-12-31(?c) THEN outcome(?c, deny)\"\n    }\n  ]\n}",
+  "prompt_chars": 3238
+}

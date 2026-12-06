@@ -1,0 +1,26 @@
+{
+  "tag": "goldfish-decision-claim-B",
+  "endpoint": "https://text.pollinations.ai/openai",
+  "model": "gpt-6-luna-classic",
+  "usage": {
+    "prompt_tokens": 563,
+    "completion_tokens": 63,
+    "total_tokens": 626,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "latency_ms": 6631,
+  "content": "{\"verdict\":\"agree\",\"correct_outcome\":\"deny\",\"severity\":\"none\",\"detail\":\"The service was furnished after January 1, 2010, and the claim was filed more than one calendar year after the date of service. Under the cited paragraph, the filing deadline was missed.\"}",
+  "prompt_chars": 1132
+}

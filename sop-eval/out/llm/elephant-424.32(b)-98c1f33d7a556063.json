@@ -1,0 +1,26 @@
+{
+  "tag": "elephant-424.32(b)",
+  "endpoint": "https://text.pollinations.ai/openai",
+  "model": "gpt-6-luna-classic",
+  "usage": {
+    "prompt_tokens": 651,
+    "completion_tokens": 55,
+    "total_tokens": 706,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "latency_ms": 6844,
+  "content": "{\"classes\":[{\"name\":\"Claim\",\"parent\":null},{\"name\":\"ClaimForm\",\"parent\":null}],\"properties\":[{\"name\":\"prescribed_claim_form\",\"type\":\"object\",\"domain\":[\"Claim\"],\"range\":[\"ClaimForm\"]}],\"rules\":[]}",
+  "prompt_chars": 1674
+}

@@ -1,0 +1,100 @@
+@prefix : <https://example.org/claims-sop#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+: a owl:Ontology ;
+    rdfs:label "42 CFR 424.44" ;
+    owl:versionInfo "1.0" .
+
+:Beneficiary a owl:Class ;
+    rdfs:label "Beneficiary" .
+
+:Claim a owl:Class ;
+    rdfs:label "Claim" .
+
+:Deadline a owl:Class ;
+    rdfs:label "Deadline" .
+
+:Entity a owl:Class ;
+    rdfs:label "Entity" .
+
+:FederalNonworkday a owl:Class ;
+    rdfs:label "FederalNonworkday" .
+
+:FilingDeadline a owl:Class ;
+    rdfs:label "FilingDeadline" .
+
+:IndependentDiagnosticTestingFacility a owl:Class ;
+    rdfs:label "IndependentDiagnosticTestingFacility" .
+
+:NonphysicianPractitioner a owl:Class ;
+    rdfs:label "NonphysicianPractitioner" .
+
+:PaymentClaim a owl:Class ;
+    rdfs:label "PaymentClaim" .
+
+:Physician a owl:Class ;
+    rdfs:label "Physician" .
+
+:PhysicianOrNonphysicianPractitionerOrganization a owl:Class ;
+    rdfs:label "PhysicianOrNonphysicianPractitionerOrganization" .
+
+:ProviderOfServices a owl:Class ;
+    rdfs:label "ProviderOfServices" .
+
+:Service a owl:Class ;
+    rdfs:label "Service" .
+
+:Supplier a owl:Class ;
+    rdfs:label "Supplier" .
+
+:Workday a owl:Class ;
+    rdfs:label "Workday" .
+
+:deadlineFallsOn a owl:ObjectProperty ;
+    rdfs:label "deadlineFallsOn" ;
+    rdfs:domain <https://example.org/Deadline> ;
+    rdfs:range <https://example.org/Federalnonworkday>,
+        <https://example.org/Workday> .
+
+:extendedDeadlineFallsOn a owl:ObjectProperty ;
+    rdfs:label "extendedDeadlineFallsOn" ;
+    rdfs:domain <https://example.org/Deadline> ;
+    rdfs:range <https://example.org/Workday> .
+
+:filedWith a owl:ObjectProperty ;
+    rdfs:label "filedWith" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range <https://example.org/Filingrecipient> .
+
+:forBeneficiary a owl:ObjectProperty ;
+    rdfs:label "forBeneficiary" ;
+    rdfs:domain <https://example.org/Service> ;
+    rdfs:range <https://example.org/Beneficiary> .
+
+:furnishedBy a owl:ObjectProperty ;
+    rdfs:label "furnishedBy" ;
+    rdfs:domain <https://example.org/Service> ;
+    rdfs:range <https://example.org/Servicefurnisher> .
+
+:hasFilingDeadline a owl:ObjectProperty ;
+    rdfs:label "hasFilingDeadline" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range <https://example.org/Filingdeadline> .
+
+:hasPaymentClaim a owl:ObjectProperty ;
+    rdfs:label "hasPaymentClaim" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range <https://example.org/Paymentclaim> .
+
+:hasService a owl:ObjectProperty ;
+    rdfs:label "hasService" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range <https://example.org/Service> .
+
+:isNextSucceedingWorkday a owl:DatatypeProperty ;
+    rdfs:label "isNextSucceedingWorkday" ;
+    rdfs:domain <https://example.org/Workday> ;
+    rdfs:range xsd:string .
+

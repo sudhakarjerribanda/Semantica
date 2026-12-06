@@ -1,0 +1,828 @@
+{
+ "nodes": {
+  "class:claim": {
+   "name": "Claim",
+   "kind": "class",
+   "sops": [
+    "424.5",
+    "424.32",
+    "424.44"
+   ],
+   "item": {
+    "name": "Claim",
+    "uri": "https://example.org/claims-sop#Claim",
+    "label": null,
+    "comment": null,
+    "parent": null
+   }
+  },
+  "class:servic": {
+   "name": "Service",
+   "kind": "class",
+   "sops": [
+    "424.5",
+    "424.32",
+    "424.44"
+   ],
+   "item": {
+    "name": "Service",
+    "uri": "https://example.org/claims-sop#Service",
+    "label": null,
+    "comment": null,
+    "parent": null
+   }
+  },
+  "class:servicfurnisher": {
+   "name": "ServiceFurnisher",
+   "kind": "class",
+   "sops": [
+    "424.5"
+   ],
+   "item": {
+    "name": "ServiceFurnisher",
+    "uri": "https://example.org/claims-sop#ServiceFurnisher",
+    "label": null,
+    "comment": null,
+    "parent": null
+   }
+  },
+  "class:beneficiary": {
+   "name": "Beneficiary",
+   "kind": "class",
+   "sops": [
+    "424.5",
+    "424.32",
+    "424.44"
+   ],
+   "item": {
+    "name": "Beneficiary",
+    "uri": "https://example.org/claims-sop#Beneficiary",
+    "label": null,
+    "comment": null,
+    "parent": null
+   }
+  },
+  "class:certification": {
+   "name": "Certification",
+   "kind": "class",
+   "sops": [
+    "424.5"
+   ],
+   "item": {
+    "name": "Certification",
+    "uri": "https://example.org/claims-sop#Certification",
+    "label": null,
+    "comment": null,
+    "parent": null
+   }
+  },
+  "class:paymentclaim": {
+   "name": "PaymentClaim",
+   "kind": "class",
+   "sops": [
+    "424.5",
+    "424.32",
+    "424.44"
+   ],
+   "item": {
+    "name": "PaymentClaim",
+    "uri": "https://example.org/claims-sop#PaymentClaim",
+    "label": null,
+    "comment": null,
+    "parent": null
+   }
+  },
+  "class:paymentinformation": {
+   "name": "PaymentInformation",
+   "kind": "class",
+   "sops": [
+    "424.5",
+    "424.32"
+   ],
+   "item": {
+    "name": "PaymentInformation",
+    "uri": "https://example.org/claims-sop#PaymentInformation",
+    "label": null,
+    "comment": null,
+    "parent": null
+   }
+  },
+  "property:haservic": {
+   "name": "hasService",
+   "kind": "property",
+   "sops": [
+    "424.5",
+    "424.32",
+    "424.44"
+   ],
+   "item": {
+    "name": "hasService",
+    "type": "object",
+    "domain": [
+     "Claim"
+    ],
+    "range": [
+     "Service"
+    ],
+    "label": null,
+    "comment": null,
+    "uri": "https://example.org/claims-sop#hasService"
+   }
+  },
+  "property:furnishby": {
+   "name": "furnishedBy",
+   "kind": "property",
+   "sops": [
+    "424.5",
+    "424.32",
+    "424.44"
+   ],
+   "item": {
+    "name": "furnishedBy",
+    "type": "object",
+    "domain": [
+     "Service"
+    ],
+    "range": [
+     "ServiceFurnisher"
+    ],
+    "label": null,
+    "comment": null,
+    "uri": "https://example.org/claims-sop#furnishedBy"
+   }
+  },
+  "property:forbeneficiary": {
+   "name": "forBeneficiary",
+   "kind": "property",
+   "sops": [
+    "424.5",
+    "424.32",
+    "424.44"
+   ],
+   "item": {
+    "name": "forBeneficiary",
+    "type": "object",
+    "domain": [
+     "Service"
+    ],
+    "range": [
+     "Beneficiary"
+    ],
+    "label": null,
+    "comment": null,
+    "uri": "https://example.org/claims-sop#forBeneficiary"
+   }
+  },
+  "property:hacertification": {
+   "name": "hasCertification",
+   "kind": "property",
+   "sops": [
+    "424.5"
+   ],
+   "item": {
+    "name": "hasCertification",
+    "type": "object",
+    "domain": [
+     "Claim"
+    ],
+    "range": [
+     "Certification"
+    ],
+    "label": null,
+    "comment": null,
+    "uri": "https://example.org/claims-sop#hasCertification"
+   }
+  },
+  "property:hapaymentclaim": {
+   "name": "hasPaymentClaim",
+   "kind": "property",
+   "sops": [
+    "424.5",
+    "424.32",
+    "424.44"
+   ],
+   "item": {
+    "name": "hasPaymentClaim",
+    "type": "object",
+    "domain": [
+     "Claim"
+    ],
+    "range": [
+     "PaymentClaim"
+    ],
+    "label": null,
+    "comment": null,
+    "uri": "https://example.org/claims-sop#hasPaymentClaim"
+   }
+  },
+  "property:hapaymentinformation": {
+   "name": "hasPaymentInformation",
+   "kind": "property",
+   "sops": [
+    "424.5",
+    "424.32"
+   ],
+   "item": {
+    "name": "hasPaymentInformation",
+    "type": "object",
+    "domain": [
+     "Claim"
+    ],
+    "range": [
+     "PaymentInformation"
+    ],
+    "label": null,
+    "comment": null,
+    "uri": "https://example.org/claims-sop#hasPaymentInformation"
+   }
+  },
+  "class:filrecipient": {
+   "name": "FilingRecipient",
+   "kind": "class",
+   "sops": [
+    "424.32"
+   ],
+   "item": {
+    "name": "FilingRecipient",
+    "uri": "https://example.org/claims-sop#FilingRecipient",
+    "label": null,
+    "comment": null,
+    "parent": null
+   }
+  },
+  "class:claimform": {
+   "name": "ClaimForm",
+   "kind": "class",
+   "sops": [
+    "424.32"
+   ],
+   "item": {
+    "name": "ClaimForm",
+    "uri": "https://example.org/claims-sop#ClaimForm",
+    "label": null,
+    "comment": null,
+    "parent": null
+   }
+  },
+  "class:diagnosticcod": {
+   "name": "DiagnosticCode",
+   "kind": "class",
+   "sops": [
+    "424.32"
+   ],
+   "item": {
+    "name": "DiagnosticCode",
+    "uri": "https://example.org/claims-sop#DiagnosticCode",
+    "label": null,
+    "comment": null,
+    "parent": null
+   }
+  },
+  "class:signatur": {
+   "name": "Signature",
+   "kind": "class",
+   "sops": [
+    "424.32"
+   ],
+   "item": {
+    "name": "Signature",
+    "uri": "https://example.org/claims-sop#Signature",
+    "label": null,
+    "comment": null,
+    "parent": null
+   }
+  },
+  "class:fildeadlin": {
+   "name": "FilingDeadline",
+   "kind": "class",
+   "sops": [
+    "424.32",
+    "424.44"
+   ],
+   "item": {
+    "name": "FilingDeadline",
+    "uri": "https://example.org/claims-sop#FilingDeadline",
+    "label": null,
+    "comment": null,
+    "parent": null
+   }
+  },
+  "class:snf": {
+   "name": "SNF",
+   "kind": "class",
+   "sops": [
+    "424.32"
+   ],
+   "item": {
+    "name": "SNF",
+    "uri": "https://example.org/claims-sop#SNF",
+    "label": null,
+    "comment": null,
+    "parent": null
+   }
+  },
+  "class:providernumber": {
+   "name": "ProviderNumber",
+   "kind": "class",
+   "sops": [
+    "424.32"
+   ],
+   "item": {
+    "name": "ProviderNumber",
+    "uri": "https://example.org/claims-sop#ProviderNumber",
+    "label": null,
+    "comment": null,
+    "parent": null
+   }
+  },
+  "class:hcpccod": {
+   "name": "HCPCSCode",
+   "kind": "class",
+   "sops": [
+    "424.32"
+   ],
+   "item": {
+    "name": "HCPCSCode",
+    "uri": "https://example.org/claims-sop#HCPCSCode",
+    "label": null,
+    "comment": null,
+    "parent": null
+   }
+  },
+  "property:filwith": {
+   "name": "filedWith",
+   "kind": "property",
+   "sops": [
+    "424.32",
+    "424.44"
+   ],
+   "item": {
+    "name": "filedWith",
+    "type": "object",
+    "domain": [
+     "Claim"
+    ],
+    "range": [
+     "FilingRecipient"
+    ],
+    "label": null,
+    "comment": null,
+    "uri": "https://example.org/claims-sop#filedWith"
+   }
+  },
+  "property:usclaimform": {
+   "name": "usesClaimForm",
+   "kind": "property",
+   "sops": [
+    "424.32"
+   ],
+   "item": {
+    "name": "usesClaimForm",
+    "type": "object",
+    "domain": [
+     "Claim"
+    ],
+    "range": [
+     "ClaimForm"
+    ],
+    "label": null,
+    "comment": null,
+    "uri": "https://example.org/claims-sop#usesClaimForm"
+   }
+  },
+  "property:hadiagnosticcod": {
+   "name": "hasDiagnosticCode",
+   "kind": "property",
+   "sops": [
+    "424.32"
+   ],
+   "item": {
+    "name": "hasDiagnosticCode",
+    "type": "object",
+    "domain": [
+     "Claim"
+    ],
+    "range": [
+     "DiagnosticCode"
+    ],
+    "label": null,
+    "comment": null,
+    "uri": "https://example.org/claims-sop#hasDiagnosticCode"
+   }
+  },
+  "property:hasignatur": {
+   "name": "hasSignature",
+   "kind": "property",
+   "sops": [
+    "424.32"
+   ],
+   "item": {
+    "name": "hasSignature",
+    "type": "object",
+    "domain": [
+     "Claim"
+    ],
+    "range": [
+     "Signature"
+    ],
+    "label": null,
+    "comment": null,
+    "uri": "https://example.org/claims-sop#hasSignature"
+   }
+  },
+  "property:hafildeadlin": {
+   "name": "hasFilingDeadline",
+   "kind": "property",
+   "sops": [
+    "424.32",
+    "424.44"
+   ],
+   "item": {
+    "name": "hasFilingDeadline",
+    "type": "object",
+    "domain": [
+     "Claim"
+    ],
+    "range": [
+     "FilingDeadline"
+    ],
+    "label": null,
+    "comment": null,
+    "uri": "https://example.org/claims-sop#hasFilingDeadline"
+   }
+  },
+  "property:furnishtosnfresident": {
+   "name": "furnishedToSNFResident",
+   "kind": "property",
+   "sops": [
+    "424.32"
+   ],
+   "item": {
+    "name": "furnishedToSNFResident",
+    "type": "object",
+    "domain": [
+     "Service"
+    ],
+    "range": [
+     "Beneficiary"
+    ],
+    "label": null,
+    "comment": null,
+    "uri": "https://example.org/claims-sop#furnishedToSNFResident"
+   }
+  },
+  "property:snfprovidernumber": {
+   "name": "SNFProviderNumber",
+   "kind": "property",
+   "sops": [
+    "424.32"
+   ],
+   "item": {
+    "name": "SNFProviderNumber",
+    "type": "object",
+    "domain": [
+     "Claim"
+    ],
+    "range": [
+     "ProviderNumber"
+    ],
+    "label": null,
+    "comment": null,
+    "uri": "https://example.org/claims-sop#SNFProviderNumber"
+   }
+  },
+  "property:hahcpccod": {
+   "name": "hasHCPCSCode",
+   "kind": "property",
+   "sops": [
+    "424.32"
+   ],
+   "item": {
+    "name": "hasHCPCSCode",
+    "type": "object",
+    "domain": [
+     "Claim"
+    ],
+    "range": [
+     "HCPCSCode"
+    ],
+    "label": null,
+    "comment": null,
+    "uri": "https://example.org/claims-sop#hasHCPCSCode"
+   }
+  },
+  "property:prescribclaimform": {
+   "name": "prescribed_claim_form",
+   "kind": "property",
+   "sops": [
+    "424.32"
+   ],
+   "item": {
+    "name": "prescribed_claim_form",
+    "type": "object",
+    "domain": [
+     "Claim"
+    ],
+    "range": [
+     "ClaimForm"
+    ],
+    "label": null,
+    "comment": null,
+    "uri": "https://example.org/claims-sop#prescribed_claim_form"
+   }
+  },
+  "class:claimsubmitter": {
+   "name": "ClaimSubmitter",
+   "kind": "class",
+   "sops": [
+    "424.32"
+   ],
+   "item": {
+    "name": "ClaimSubmitter",
+    "uri": "https://example.org/claims-sop#ClaimSubmitter",
+    "label": null,
+    "comment": null,
+    "parent": null
+   }
+  },
+  "class:providerofservic": {
+   "name": "ProviderOfServices",
+   "kind": "class",
+   "sops": [
+    "424.32",
+    "424.44"
+   ],
+   "item": {
+    "name": "ProviderOfServices",
+    "uri": "https://example.org/claims-sop#ProviderOfServices",
+    "label": null,
+    "comment": null,
+    "parent": null
+   }
+  },
+  "class:smallproviderorsupplier": {
+   "name": "SmallProviderOrSupplier",
+   "kind": "class",
+   "sops": [
+    "424.32"
+   ],
+   "item": {
+    "name": "SmallProviderOrSupplier",
+    "uri": "https://example.org/claims-sop#SmallProviderOrSupplier",
+    "label": null,
+    "comment": null,
+    "parent": null
+   }
+  },
+  "class:deadlin": {
+   "name": "Deadline",
+   "kind": "class",
+   "sops": [
+    "424.44"
+   ],
+   "item": {
+    "name": "Deadline",
+    "uri": "https://example.org/claims-sop#Deadline",
+    "label": null,
+    "comment": null,
+    "parent": null
+   }
+  },
+  "class:federalnonworkday": {
+   "name": "FederalNonworkday",
+   "kind": "class",
+   "sops": [
+    "424.44"
+   ],
+   "item": {
+    "name": "FederalNonworkday",
+    "uri": "https://example.org/claims-sop#FederalNonworkday",
+    "label": null,
+    "comment": null,
+    "parent": null
+   }
+  },
+  "class:workday": {
+   "name": "Workday",
+   "kind": "class",
+   "sops": [
+    "424.44"
+   ],
+   "item": {
+    "name": "Workday",
+    "uri": "https://example.org/claims-sop#Workday",
+    "label": null,
+    "comment": null,
+    "parent": null
+   }
+  },
+  "property:deadlinfallon": {
+   "name": "deadlineFallsOn",
+   "kind": "property",
+   "sops": [
+    "424.44"
+   ],
+   "item": {
+    "name": "deadlineFallsOn",
+    "type": "object",
+    "domain": [
+     "Deadline"
+    ],
+    "range": [
+     "FederalNonworkday",
+     "Workday"
+    ],
+    "label": null,
+    "comment": null,
+    "uri": "https://example.org/claims-sop#deadlineFallsOn"
+   }
+  },
+  "property:extenddeadlinfallon": {
+   "name": "extendedDeadlineFallsOn",
+   "kind": "property",
+   "sops": [
+    "424.44"
+   ],
+   "item": {
+    "name": "extendedDeadlineFallsOn",
+    "type": "object",
+    "domain": [
+     "Deadline"
+    ],
+    "range": [
+     "Workday"
+    ],
+    "label": null,
+    "comment": null,
+    "uri": "https://example.org/claims-sop#extendedDeadlineFallsOn"
+   }
+  },
+  "property:inextsucceedworkday": {
+   "name": "isNextSucceedingWorkday",
+   "kind": "property",
+   "sops": [
+    "424.44"
+   ],
+   "item": {
+    "name": "isNextSucceedingWorkday",
+    "type": "data",
+    "domain": [
+     "Workday"
+    ],
+    "range": [
+     "xsd:string"
+    ],
+    "label": null,
+    "comment": null,
+    "uri": "https://example.org/claims-sop#isNextSucceedingWorkday"
+   }
+  },
+  "class:entity": {
+   "name": "Entity",
+   "kind": "class",
+   "sops": [
+    "424.44"
+   ],
+   "item": {
+    "name": "Entity",
+    "uri": "https://example.org/claims-sop#Entity",
+    "label": null,
+    "comment": null,
+    "parent": null
+   }
+  },
+  "class:supplier": {
+   "name": "Supplier",
+   "kind": "class",
+   "sops": [
+    "424.44"
+   ],
+   "item": {
+    "name": "Supplier",
+    "uri": "https://example.org/claims-sop#Supplier",
+    "label": null,
+    "comment": null,
+    "parent": null
+   }
+  },
+  "class:physicianornonphysicianpractitionerorganization": {
+   "name": "PhysicianOrNonphysicianPractitionerOrganization",
+   "kind": "class",
+   "sops": [
+    "424.44"
+   ],
+   "item": {
+    "name": "PhysicianOrNonphysicianPractitionerOrganization",
+    "uri": "https://example.org/claims-sop#PhysicianOrNonphysicianPractitionerOrganization",
+    "label": null,
+    "comment": null,
+    "parent": "Supplier"
+   }
+  },
+  "class:physician": {
+   "name": "Physician",
+   "kind": "class",
+   "sops": [
+    "424.44"
+   ],
+   "item": {
+    "name": "Physician",
+    "uri": "https://example.org/claims-sop#Physician",
+    "label": null,
+    "comment": null,
+    "parent": "Supplier"
+   }
+  },
+  "class:nonphysicianpractitioner": {
+   "name": "NonphysicianPractitioner",
+   "kind": "class",
+   "sops": [
+    "424.44"
+   ],
+   "item": {
+    "name": "NonphysicianPractitioner",
+    "uri": "https://example.org/claims-sop#NonphysicianPractitioner",
+    "label": null,
+    "comment": null,
+    "parent": "Supplier"
+   }
+  },
+  "class:independentdiagnostictestfacility": {
+   "name": "IndependentDiagnosticTestingFacility",
+   "kind": "class",
+   "sops": [
+    "424.44"
+   ],
+   "item": {
+    "name": "IndependentDiagnosticTestingFacility",
+    "uri": "https://example.org/claims-sop#IndependentDiagnosticTestingFacility",
+    "label": null,
+    "comment": null,
+    "parent": "Supplier"
+   }
+  }
+ },
+ "predicates": [
+  "_cm_diagnostic_coding_included",
+  "_following_year",
+  "_second_following_year",
+  "_subpart_h",
+  "_time_limit",
+  "adopted_standard_lacks_payment_information_support",
+  "appropriate_hcpcs_coding_included",
+  "authorized_medicare_function_error_or_misrepresentation",
+  "average_monthly_medicare_claims_below_ten",
+  "beneficiary_eligible_at_time_of_service",
+  "beneficiary_not_entitled_at_time_of_service",
+  "beneficiary_or_authorized_representative_signature_present",
+  "certification_and_recertification_obtained",
+  "certification_required",
+  "claim_for_physician_or_clinical_psychologist_or_clinical_social_worker_services",
+  "claim_submitted_during_interruption",
+  "cms_or_contractor_determines_deadline_failure_caused_by_authorized_medicare_function_error_or_misrepresentation",
+  "cms_prescribed_form_and_instructions_followed",
+  "deadline_falls_on_federal_nonworkday",
+  "demonstration_satisfactory_to_secretary",
+  "dental_claim",
+  "electronic_claim_submitted",
+  "electronic_submission_exception",
+  "electronic_submission_interruption_outside_submitter_control",
+  "enrolled_in_medicare_advantage_or_pace_at_time_of_service",
+  "exception_request_within_four_years_of_service",
+  "excluded_as_custodial_or_not_reasonable_and_necessary",
+  "extend_deadline_to_next_succeeding_workday",
+  "extraordinary_circumstances_preclude_electronic_submission",
+  "filed_after_one_calendar_year",
+  "filed_with_appropriate_intermediary_or_carrier",
+  "filed_with_serving_intermediary_or_carrier",
+  "furnished_by_type",
+  "furnisher_qualified_at_time_of_service",
+  "initial_medicare_claim",
+  "ma_or_pace_recovery_from_provider_or_supplier_at_least_six_months_after_service",
+  "medicaid_recovery_from_provider_or_supplier_at_least_six_months_after_service",
+  "newly_enrolled_supplier",
+  "no_electronic_submission_method_available",
+  "outcome",
+  "outpatient_diabetes_self_management_training",
+  "part_b_claim_for_service_furnished_to_snf_resident",
+  "payment_claim_filed_by_appropriate_party",
+  "payment_increment",
+  "prescribed_claim_form",
+  "retroactive_entitlement_and_medicaid_recovery_conditions_met",
+  "retroactive_entitlement_conditions_met_but_medicaid_recovery_condition_not_met",
+  "retroactive_ma_or_pace_disenrollment_and_recovery_conditions_met",
+  "retroactive_ma_or_pace_disenrollment_on_or_before_service_date",
+  "retroactive_medicare_entitlement_notification_on_or_before_service_date",
+  "service_before_approval_date",
+  "service_date_on_or_after",
+  "service_furnished_before_medicare_billing_privileges_effective_date",
+  "service_in_first_nine_months",
+  "service_in_last_three_months",
+  "service_on_or_after_approval_date",
+  "snf_medicare_provider_number_included",
+  "submitter_is_small_provider_or_supplier",
+  "submitter_services_only_outside_us_territory",
+  "sufficient_payment_information_furnished",
+  "transaction_is_adjustment_appeal_or_other_noninitial"
+ ]
+}

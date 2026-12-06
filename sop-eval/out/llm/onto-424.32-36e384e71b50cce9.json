@@ -1,0 +1,26 @@
+{
+  "tag": "onto-424.32",
+  "endpoint": "https://text.pollinations.ai/openai",
+  "model": "gpt-6-luna-classic",
+  "usage": {
+    "prompt_tokens": 1680,
+    "completion_tokens": 737,
+    "total_tokens": 2417,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1677,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "latency_ms": 8358,
+  "content": "{\n  \"name\": \"Claims SOP 424.32\",\n  \"base_uri\": \"https://example.org/claims-sop#\",\n  \"classes\": [\n    {\"name\": \"Claim\", \"label\": \"Medicare Claim\"},\n    {\"name\": \"InitialMedicareClaim\", \"label\": \"Initial Medicare Claim\", \"parent\": \"Claim\"},\n    {\"name\": \"ElectronicClaim\", \"label\": \"Electronic Claim\", \"parent\": \"Claim\"},\n    {\"name\": \"ClaimSubmitter\", \"label\": \"Claim Submitter\"},\n    {\"name\": \"SmallProviderOrSupplier\", \"label\": \"Small Provider of Services or Small Supplier\"},\n    {\"name\": \"MedicareIntermediaryOrCarrier\", \"label\": \"Medicare Fiscal Intermediary or Carrier\"},\n    {\"name\": \"Beneficiary\", \"label\": \"Medicare Beneficiary\"},\n    {\"name\": \"ClaimForm\", \"label\": \"Prescribed Claim Form\"},\n    {\"name\": \"ClaimRequirement\", \"label\": \"Claim Requirement\"},\n    {\"name\": \"ElectronicSubmissionException\", \"label\": \"Electronic Submission Exception\"}\n  ],\n  \"properties\": [\n    {\"name\": \"filedWith\", \"type\": \"object\", \"domain\": [\"Claim\"], \"range\": [\"MedicareIntermediaryOrCarrier\"], \"label\": \"Filed With\"},\n    {\"name\": \"usesForm\", \"type\": \"object\", \"domain\": [\"Claim\"], \"range\": [\"ClaimForm\"], \"label\": \"Uses Form\"},\n    {\"name\": \"signedBy\", \"type\": \"object\", \"domain\": [\"Claim\"], \"range\": [\"Beneficiary\"], \"label\": \"Signed By\"},\n    {\"name\": \"includesDiagnosticCoding\", \"type\": \"data\", \"domain\": [\"Claim\"], \"range\": [\"xsd:boolean\"], \"label\": \"Includes Diagnostic Coding\"},\n    {\"name\": \"includesSNFProviderNumberAndHCPCS\", \"type\": \"data\", \"domain\": [\"Claim\"], \"range\": [\"xsd:boolean\"], \"label\": \"Includes SNF Provider Number and HCPCS Coding\"},\n    {\"name\": \"filedWithinTimeLimit\", \"type\": \"data\", \"domain\": [\"Claim\"], \"range\": [\"xsd:boolean\"], \"label\": \"Filed Within Time Limit\"},\n    {\"name\": \"submittedElectronically\", \"type\": \"data\", \"domain\": [\"InitialMedicareClaim\"], \"range\": [\"xsd:boolean\"], \"label\": \"Submitted Electronically\"},\n    {\"name\": \"submittedBy\", \"type\": \"object\", \"domain\": [\"Claim\"], \"range\": [\"ClaimSubmitter\"], \"label\": \"Submitted By\"},\n    {\"name\": \"hasException\", \"type\": \"object\", \"domain\": [\"InitialMedicareClaim\"], \"range\": [\"ElectronicSubmissionException\"], \"label\": \"Has Electronic Submission Exception\"},\n    {\"name\": \"fullTimeEquivalentEmployees\", \"type\": \"data\", \"domain\": [\"SmallProviderOrSupplier\"], \"range\": [\"xsd:integer\"], \"label\": \"Full-Time Equivalent Employees\"},\n    {\"name\": \"claimType\", \"type\": \"data\", \"domain\": [\"Claim\"], \"range\": [\"xsd:string\"], \"label\": \"Claim Type\"},\n    {\"name\": \"submissionMethod\", \"type\": \"data\", \"domain\": [\"Claim\"], \"range\": [\"xsd:string\"], \"label\": \"Submission Method\"},\n    {\"name\": \"effectiveDate\", \"type\": \"data\", \"domain\": [\"ClaimRequirement\"], \"range\": [\"xsd:date\"], \"label\": \"Effective Date\"}\n  ]\n}",
+  "prompt_chars": 5914
+}

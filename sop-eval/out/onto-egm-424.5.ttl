@@ -1,0 +1,59 @@
+@prefix : <https://example.org/claims-sop#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+: a owl:Ontology ;
+    rdfs:label "42 CFR 424.5" ;
+    owl:versionInfo "1.0" .
+
+:Beneficiary a owl:Class ;
+    rdfs:label "Beneficiary" .
+
+:Certification a owl:Class ;
+    rdfs:label "Certification" .
+
+:Claim a owl:Class ;
+    rdfs:label "Claim" .
+
+:PaymentClaim a owl:Class ;
+    rdfs:label "PaymentClaim" .
+
+:PaymentInformation a owl:Class ;
+    rdfs:label "PaymentInformation" .
+
+:Service a owl:Class ;
+    rdfs:label "Service" .
+
+:ServiceFurnisher a owl:Class ;
+    rdfs:label "ServiceFurnisher" .
+
+:forBeneficiary a owl:ObjectProperty ;
+    rdfs:label "forBeneficiary" ;
+    rdfs:domain <https://example.org/Service> ;
+    rdfs:range <https://example.org/Beneficiary> .
+
+:furnishedBy a owl:ObjectProperty ;
+    rdfs:label "furnishedBy" ;
+    rdfs:domain <https://example.org/Service> ;
+    rdfs:range <https://example.org/Servicefurnisher> .
+
+:hasCertification a owl:ObjectProperty ;
+    rdfs:label "hasCertification" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range <https://example.org/Certification> .
+
+:hasPaymentClaim a owl:ObjectProperty ;
+    rdfs:label "hasPaymentClaim" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range <https://example.org/Paymentclaim> .
+
+:hasPaymentInformation a owl:ObjectProperty ;
+    rdfs:label "hasPaymentInformation" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range <https://example.org/Paymentinformation> .
+
+:hasService a owl:ObjectProperty ;
+    rdfs:label "hasService" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range <https://example.org/Service> .
+

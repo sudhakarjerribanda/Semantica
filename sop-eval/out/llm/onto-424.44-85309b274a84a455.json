@@ -1,0 +1,25 @@
+{
+  "tag": "onto-424.44",
+  "model": "gpt-6-luna-classic",
+  "usage": {
+    "prompt_tokens": 2003,
+    "completion_tokens": 838,
+    "total_tokens": 2841,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 2000,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "latency_ms": 7809,
+  "content": "{\n  \"name\": \"Claims SOP 424.44\",\n  \"base_uri\": \"https://example.org/claims-sop#\",\n  \"classes\": [\n    {\"name\": \"Claim\", \"label\": \"Medicare Claim\"},\n    {\"name\": \"Service\", \"label\": \"Furnished Service\"},\n    {\"name\": \"Beneficiary\", \"label\": \"Medicare Beneficiary\"},\n    {\"name\": \"ProviderOrSupplier\", \"label\": \"Provider or Supplier\"},\n    {\"name\": \"FilingDeadline\", \"label\": \"Claim Filing Deadline\"},\n    {\"name\": \"DeadlineExtension\", \"label\": \"Deadline Extension\"},\n    {\"name\": \"ExceptionCondition\", \"label\": \"Filing Deadline Exception Condition\"},\n    {\"name\": \"Determination\", \"label\": \"CMS or Contractor Determination\"},\n    {\"name\": \"Recovery\", \"label\": \"Payment Recovery\"},\n    {\"name\": \"MedicareAdvantageOrPACE\", \"label\": \"Medicare Advantage Plan or PACE Organization\"},\n    {\"name\": \"NewlyEnrolledSupplier\", \"label\": \"Newly Enrolled Supplier\"},\n    {\"name\": \"OutpatientDiabetesTraining\", \"label\": \"Outpatient Diabetes Self-Management Training\"}\n  ],\n  \"properties\": [\n    {\"name\": \"forService\", \"type\": \"object\", \"domain\": [\"Claim\"], \"range\": [\"Service\"], \"label\": \"For service\"},\n    {\"name\": \"submittedBy\", \"type\": \"object\", \"domain\": [\"Claim\"], \"range\": [\"ProviderOrSupplier\"], \"label\": \"Submitted by\"},\n    {\"name\": \"hasFilingDeadline\", \"type\": \"object\", \"domain\": [\"Claim\"], \"range\": [\"FilingDeadline\"], \"label\": \"Has filing deadline\"},\n    {\"name\": \"deadlineDate\", \"type\": \"data\", \"domain\": [\"FilingDeadline\"], \"range\": [\"xsd:date\"], \"label\": \"Deadline date\"},\n    {\"name\": \"serviceDate\", \"type\": \"data\", \"domain\": [\"Service\"], \"range\": [\"xsd:date\"], \"label\": \"Date of service\"},\n    {\"name\": \"hasExtension\", \"type\": \"object\", \"domain\": [\"Claim\"], \"range\": [\"DeadlineExtension\"], \"label\": \"Has deadline extension\"},\n    {\"name\": \"basedOnCondition\", \"type\": \"object\", \"domain\": [\"DeadlineExtension\"], \"range\": [\"ExceptionCondition\"], \"label\": \"Based on exception condition\"},\n    {\"name\": \"determinedBy\", \"type\": \"object\", \"domain\": [\"DeadlineExtension\"], \"range\": [\"Determination\"], \"label\": \"Determined by CMS or contractor\"},\n    {\"name\": \"extendedDeadlineDate\", \"type\": \"data\", \"domain\": [\"DeadlineExtension\"], \"range\": [\"xsd:date\"], \"label\": \"Extended deadline\"},\n    {\"name\": \"hasMedicareEntitlement\", \"type\": \"data\", \"domain\": [\"Beneficiary\"], \"range\": [\"xsd:boolean\"], \"label\": \"Medicare entitlement\"},\n    {\"name\": \"entitlementEffectiveDate\", \"type\": \"data\", \"domain\": [\"Beneficiary\"], \"range\": [\"xsd:date\"], \"label\": \"Retroactive entitlement effective date\"},\n    {\"name\": \"recoveryDate\", \"type\": \"data\", \"domain\": [\"Recovery\"], \"range\": [\"xsd:date\"], \"label\": \"Payment recovery date\"},\n    {\"name\": \"recoveredFrom\", \"type\": \"object\", \"domain\": [\"Recovery\"], \"range\": [\"ProviderOrSupplier\"], \"label\": \"Recovered from\"},\n    {\"name\": \"coveredByPlan\", \"type\": \"object\", \"domain\": [\"Service\"], \"range\": [\"MedicareAdvantageOrPACE\"], \"label\": \"Covered by plan or PACE organization\"},\n    {\"name\": \"isNewlyEnrolledSupplier\", \"type\": \"data\", \"domain\": [\"ProviderOrSupplier\"], \"range\": [\"xsd:boolean\"], \"label\": \"Newly enrolled supplier\"}\n  ]\n}",
+  "prompt_chars": 7677
+}

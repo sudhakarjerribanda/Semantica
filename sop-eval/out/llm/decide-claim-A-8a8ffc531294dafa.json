@@ -1,0 +1,26 @@
+{
+  "tag": "decide-claim-A",
+  "endpoint": "https://text.pollinations.ai/openai",
+  "model": "gpt-6-luna-classic",
+  "usage": {
+    "prompt_tokens": 2923,
+    "completion_tokens": 267,
+    "total_tokens": 3190,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 2920,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "latency_ms": 6826,
+  "content": "{\"outcome\":\"pend\",\"reasoning\":\"The claim was filed within one calendar year of the service date, so the supplied filing-deadline rule does not require denial. The facts do not establish all conditions for payment, including whether the service is covered and specified in Part 409 or 410, whether the claim was properly filed with an appropriate intermediary or carrier following CMS instructions, and whether sufficient information is available to determine payment and amount.\",\"cited_paragraphs\":[\"424.5(a)(1)(i)\",\"424.5(a)(6)\",\"424.32(a)(1)\",\"424.44(a)(1)\"],\"confidence\":0.48,\"facts\":[\"service_date(c1, on_or_after_2010_01_01)\",\"filed_within_one_year(c1, true)\",\"claim_filed(c1, true)\",\"cms_prescribed_form_used(c1, true)\",\"appropriate_icd9_cm_diagnostic_coding(c1, false)\",\"signed_by_beneficiary_or_authorized_representative(c1, true)\",\"certification_required(c1, true)\",\"certification_and_recertification_obtained_under_subpart_b(c1, false)\",\"furnished_by_qualified_source_at_service_time(c1, true)\"]}",
+  "prompt_chars": 10068
+}

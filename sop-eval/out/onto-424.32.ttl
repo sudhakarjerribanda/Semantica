@@ -1,0 +1,104 @@
+@prefix : <https://example.org/claims-sop#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+: a owl:Ontology ;
+    rdfs:label "42 CFR 424.32" ;
+    owl:versionInfo "1.0" .
+
+:Claim a owl:Class ;
+    rdfs:label "Medicare Claim" .
+
+:ClaimForm a owl:Class ;
+    rdfs:label "Prescribed Claim Form" .
+
+:ClaimSubmitter a owl:Class ;
+    rdfs:label "Claim Submitter" .
+
+:ElectronicClaim a owl:Class ;
+    rdfs:label "Electronic Claim" .
+
+:ElectronicSubmissionException a owl:Class ;
+    rdfs:label "Electronic Submission Exception" .
+
+:InitialMedicareClaim a owl:Class ;
+    rdfs:label "Initial Medicare Claim" .
+
+:IntermediaryOrCarrier a owl:Class ;
+    rdfs:label "Medicare Fiscal Intermediary or Carrier" .
+
+:MedicareEntity a owl:Class ;
+    rdfs:label "Medicare Provider or Supplier" .
+
+:ProviderOfServices a owl:Class ;
+    rdfs:label "Provider of Services" .
+
+:SmallProviderOrSupplier a owl:Class ;
+    rdfs:label "Small Provider of Services or Small Supplier" .
+
+:employeeCountFTE a owl:DatatypeProperty ;
+    rdfs:label "Full-Time Equivalent Employee Count" ;
+    rdfs:domain <https://example.org/Medicareentity> ;
+    rdfs:range xsd:integer .
+
+:filedWith a owl:ObjectProperty ;
+    rdfs:label "Filed With" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range <https://example.org/Intermediaryorcarrier> .
+
+:filingDeadline a owl:DatatypeProperty ;
+    rdfs:label "Filing Time Limit" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range xsd:string .
+
+:formAvailability a owl:DatatypeProperty ;
+    rdfs:label "Availability or Purchase Method" ;
+    rdfs:domain <https://example.org/Claimform> ;
+    rdfs:range xsd:string .
+
+:hasDiagnosticCoding a owl:DatatypeProperty ;
+    rdfs:label "Diagnostic Coding" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range xsd:string .
+
+:hasHCPCSCode a owl:DatatypeProperty ;
+    rdfs:label "HCPCS Code" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range xsd:string .
+
+:hasSNFProviderNumber a owl:DatatypeProperty ;
+    rdfs:label "SNF Medicare Provider Number" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range xsd:string .
+
+:hasSubmissionException a owl:ObjectProperty ;
+    rdfs:label "Has Electronic Submission Exception" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range <https://example.org/Electronicsubmissionexception> .
+
+:isElectronicallySubmitted a owl:DatatypeProperty ;
+    rdfs:label "Submitted Electronically" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range xsd:boolean .
+
+:onBehalfOf a owl:ObjectProperty ;
+    rdfs:label "Acts on Behalf Of" ;
+    rdfs:domain <https://example.org/Claimsubmitter> ;
+    rdfs:range <https://example.org/Claimsubmitter> .
+
+:signedByBeneficiary a owl:DatatypeProperty ;
+    rdfs:label "Signed by Beneficiary or Representative" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range xsd:boolean .
+
+:submittedBy a owl:ObjectProperty ;
+    rdfs:label "Submitted By" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range <https://example.org/Claimsubmitter> .
+
+:usesForm a owl:ObjectProperty ;
+    rdfs:label "Uses Prescribed Form" ;
+    rdfs:domain <https://example.org/Claim> ;
+    rdfs:range <https://example.org/Claimform> .
+

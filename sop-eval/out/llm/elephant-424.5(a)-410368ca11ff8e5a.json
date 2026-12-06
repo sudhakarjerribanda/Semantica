@@ -1,0 +1,26 @@
+{
+  "tag": "elephant-424.5(a)",
+  "endpoint": "https://text.pollinations.ai/openai",
+  "model": "gpt-6-luna-classic",
+  "usage": {
+    "prompt_tokens": 875,
+    "completion_tokens": 809,
+    "total_tokens": 1684,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "latency_ms": 7505,
+  "content": "{\n  \"classes\": [\n    {\"name\": \"Claim\", \"parent\": null},\n    {\"name\": \"Service\", \"parent\": null},\n    {\"name\": \"ServiceFurnisher\", \"parent\": null},\n    {\"name\": \"Beneficiary\", \"parent\": null},\n    {\"name\": \"Certification\", \"parent\": null},\n    {\"name\": \"PaymentClaim\", \"parent\": null},\n    {\"name\": \"PaymentInformation\", \"parent\": null}\n  ],\n  \"properties\": [\n    {\"name\": \"hasService\", \"type\": \"object\", \"domain\": [\"Claim\"], \"range\": [\"Service\"]},\n    {\"name\": \"furnishedBy\", \"type\": \"object\", \"domain\": [\"Service\"], \"range\": [\"ServiceFurnisher\"]},\n    {\"name\": \"forBeneficiary\", \"type\": \"object\", \"domain\": [\"Service\"], \"range\": [\"Beneficiary\"]},\n    {\"name\": \"hasCertification\", \"type\": \"object\", \"domain\": [\"Claim\"], \"range\": [\"Certification\"]},\n    {\"name\": \"hasPaymentClaim\", \"type\": \"object\", \"domain\": [\"Claim\"], \"range\": [\"PaymentClaim\"]},\n    {\"name\": \"hasPaymentInformation\", \"type\": \"object\", \"domain\": [\"Claim\"], \"range\": [\"PaymentInformation\"]}\n  ],\n  \"rules\": [\n    {\"id\": \"R1\", \"paragraph\": \"424.5(a)(1)(i)\", \"summary\": \"Services are covered under part 409 or part 410.\", \"logic\": \"IF covered_under_part_409_or_410(?c, true) THEN outcome(?c, <pay>)\"},\n    {\"id\": \"R2\", \"paragraph\": \"424.5(a)(1)(ii)\", \"summary\": \"Excluded services may qualify under limitation of liability provisions.\", \"logic\": \"IF excluded_as_custodial_or_not_reasonable_and_necessary(?c, true) AND reimbursable_under_405_332_through_405_334(?c, true) THEN outcome(?c, <pay>)\"},\n    {\"id\": \"R3\", \"paragraph\": \"424.5(a)(2)\", \"summary\": \"Furnisher must be qualified when services are furnished.\", \"logic\": \"IF furnisher_qualified_at_time_of_service(?c, false) THEN outcome(?c, <deny>)\"},\n    {\"id\": \"R4\", \"paragraph\": \"424.5(a)(3)\", \"summary\": \"Beneficiary must be eligible when services are furnished, subject to section 409.68.\", \"logic\": \"IF beneficiary_eligible_at_time_of_service(?c, false) AND inpatient_before_exhaustion_notice_409_68(?c, false) THEN outcome(?c, <deny>)\"},\n    {\"id\": \"R5\", \"paragraph\": \"424.5(a)(4)\", \"summary\": \"Obtain required certification and recertification of need.\", \"logic\": \"IF certification_required(?c, true) AND certification_and_recertification_obtained(?c, false) THEN outcome(?c, <deny>)\"},\n    {\"id\": \"R6\", \"paragraph\": \"424.5(a)(5)\", \"summary\": \"Appropriate party must file a claim requesting payment.\", \"logic\": \"IF payment_claim_filed_by_appropriate_party(?c, false) THEN outcome(?c, <deny>)\"},\n    {\"id\": \"R7\", \"paragraph\": \"424.5(a)(6)\", \"summary\": \"Furnish sufficient information to determine payment eligibility and amount.\", \"logic\": \"IF sufficient_payment_information_furnished(?c, false) THEN outcome(?c, <return>)\"}\n  ],\n  \"shared_nodes\": [],\n  \"new_nodes\": [\"Claim\", \"Service\", \"ServiceFurnisher\", \"Beneficiary\", \"Certification\", \"PaymentClaim\", \"PaymentInformation\"]\n}",
+  "prompt_chars": 2631
+}

@@ -1,0 +1,26 @@
+{
+  "tag": "elephant-424.44(e)",
+  "endpoint": "https://text.pollinations.ai/openai",
+  "model": "gpt-6-luna-classic",
+  "usage": {
+    "prompt_tokens": 988,
+    "completion_tokens": 466,
+    "total_tokens": 1454,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "latency_ms": 5761,
+  "content": "{\"classes\":[{\"name\":\"Claim\",\"parent\":null},{\"name\":\"Service\",\"parent\":null},{\"name\":\"Supplier\",\"parent\":null},{\"name\":\"PhysicianOrNonphysicianPractitionerOrganization\",\"parent\":\"Supplier\"},{\"name\":\"Physician\",\"parent\":\"Supplier\"},{\"name\":\"NonphysicianPractitioner\",\"parent\":\"Supplier\"},{\"name\":\"IndependentDiagnosticTestingFacility\",\"parent\":\"Supplier\"}],\"properties\":[{\"name\":\"hasService\",\"type\":\"object\",\"domain\":[\"Claim\"],\"range\":[\"Service\"]},{\"name\":\"furnishedBy\",\"type\":\"object\",\"domain\":[\"Service\"],\"range\":[\"Supplier\"]}],\"rules\":[{\"id\":\"R1\",\"paragraph\":\"424.44(e)\",\"summary\":\"Newly enrolled listed suppliers face restrictions on pre-effective-date claims.\",\"logic\":\"IF newly_enrolled_supplier(?c, true) AND service_furnished_before_medicare_billing_privileges_effective_date(?c, true) THEN outcome(?c, pend)\"},{\"id\":\"R2\",\"paragraph\":\"424.44(e)(1)\",\"summary\":\"Restriction applies to physician or nonphysician practitioner organizations.\",\"logic\":\"IF furnished_by_type(?c, PhysicianOrNonphysicianPractitionerOrganization) AND service_furnished_before_medicare_billing_privileges_effective_date(?c, true) THEN outcome(?c, pend)\"},{\"id\":\"R3\",\"paragraph\":\"424.44(e)(2)\",\"summary\":\"Restriction applies to physicians.\",\"logic\":\"IF furnished_by_type(?c, Physician) AND service_furnished_before_medicare_billing_privileges_effective_date(?c, true) THEN outcome(?c, pend)\"},{\"id\":\"R4\",\"paragraph\":\"424.44(e)(3)\",\"summary\":\"Restriction applies to nonphysician practitioners.\",\"logic\":\"IF furnished_by_type(?c, NonphysicianPractitioner) AND service_furnished_before_medicare_billing_privileges_effective_date(?c, true) THEN outcome(?c, pend)\"},{\"id\":\"R5\",\"paragraph\":\"424.44(e)(4)\",\"summary\":\"Restriction applies to independent diagnostic testing facilities.\",\"logic\":\"IF furnished_by_type(?c, IndependentDiagnosticTestingFacility) AND service_furnished_before_medicare_billing_privileges_effective_date(?c, true) THEN outcome(?c, pend)\"}]}",
+  "prompt_chars": 3174
+}

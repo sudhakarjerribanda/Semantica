@@ -1,0 +1,26 @@
+{
+  "tag": "decide-claim-C",
+  "endpoint": "https://text.pollinations.ai/openai",
+  "model": "gpt-6-luna-classic",
+  "usage": {
+    "prompt_tokens": 2926,
+    "completion_tokens": 139,
+    "total_tokens": 3065,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 2923,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "latency_ms": 4905,
+  "content": "{\"outcome\":\"return\",\"reasoning\":\"The claim is missing the beneficiary\u2019s or an authorized representative\u2019s signature, so it must be returned. The claim was filed within one year of the service date, and the stated facts do not establish another applicable reason to deny or return it.\",\"cited_paragraphs\":[\"424.32(a)(3)\",\"424.44(a)(1)\"],\"confidence\":0.99,\"facts\":[\"signed_by_beneficiary_or_authorized_representative(c1, false)\",\"service_date(c1, on_or_after_2010_01_01)\",\"filed_within_one_year(c1, true)\"]}",
+  "prompt_chars": 10083
+}
