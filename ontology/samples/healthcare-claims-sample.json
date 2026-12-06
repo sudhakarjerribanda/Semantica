@@ -1,0 +1,949 @@
+{
+  "nodes": [
+    {
+      "id": "carc-1",
+      "type": "https://example.org/healthcare-claims#AdjustmentReasonCode",
+      "content": "CARC 1: Deductible amount",
+      "properties": {
+        "source": "X12 CARC (paraphrased)",
+        "code": "1"
+      }
+    },
+    {
+      "id": "carc-2",
+      "type": "https://example.org/healthcare-claims#AdjustmentReasonCode",
+      "content": "CARC 2: Coinsurance amount",
+      "properties": {
+        "source": "X12 CARC (paraphrased)",
+        "code": "2"
+      }
+    },
+    {
+      "id": "carc-50",
+      "type": "https://example.org/healthcare-claims#AdjustmentReasonCode",
+      "content": "CARC 50: Not covered: not deemed medically necessary",
+      "properties": {
+        "source": "X12 CARC (paraphrased)",
+        "code": "50"
+      }
+    },
+    {
+      "id": "carc-197",
+      "type": "https://example.org/healthcare-claims#AdjustmentReasonCode",
+      "content": "CARC 197: Precertification / authorization absent",
+      "properties": {
+        "source": "X12 CARC (paraphrased)",
+        "code": "197"
+      }
+    },
+    {
+      "id": "pos-11",
+      "type": "https://example.org/healthcare-claims#PlaceOfService",
+      "content": "POS 11: Office",
+      "properties": {
+        "source": "CMS Place of Service",
+        "code": "11"
+      }
+    },
+    {
+      "id": "pos-12",
+      "type": "https://example.org/healthcare-claims#PlaceOfService",
+      "content": "POS 12: Home",
+      "properties": {
+        "source": "CMS Place of Service",
+        "code": "12"
+      }
+    },
+    {
+      "id": "pos-22",
+      "type": "https://example.org/healthcare-claims#PlaceOfService",
+      "content": "POS 22: On Campus-Outpatient Hospital",
+      "properties": {
+        "source": "CMS Place of Service",
+        "code": "22"
+      }
+    },
+    {
+      "id": "status-Submitted",
+      "type": "https://example.org/healthcare-claims#ClaimStatus",
+      "content": "Submitted",
+      "properties": {
+        "source": "ontology"
+      }
+    },
+    {
+      "id": "status-Pended",
+      "type": "https://example.org/healthcare-claims#ClaimStatus",
+      "content": "Pended",
+      "properties": {
+        "source": "ontology"
+      }
+    },
+    {
+      "id": "status-Adjudicated",
+      "type": "https://example.org/healthcare-claims#ClaimStatus",
+      "content": "Adjudicated",
+      "properties": {
+        "source": "ontology"
+      }
+    },
+    {
+      "id": "status-Paid",
+      "type": "https://example.org/healthcare-claims#ClaimStatus",
+      "content": "Paid",
+      "properties": {
+        "source": "ontology"
+      }
+    },
+    {
+      "id": "status-PartiallyPaid",
+      "type": "https://example.org/healthcare-claims#ClaimStatus",
+      "content": "PartiallyPaid",
+      "properties": {
+        "source": "ontology"
+      }
+    },
+    {
+      "id": "status-Denied",
+      "type": "https://example.org/healthcare-claims#ClaimStatus",
+      "content": "Denied",
+      "properties": {
+        "source": "ontology"
+      }
+    },
+    {
+      "id": "dx-E11.9",
+      "type": "https://example.org/healthcare-claims#DiagnosisCode",
+      "content": "E11.9 Type 2 diabetes mellitus without complications",
+      "properties": {
+        "source": "ICD-10-CM",
+        "code": "E11.9",
+        "codeSystem": "http://hl7.org/fhir/sid/icd-10-cm"
+      }
+    },
+    {
+      "id": "dx-J06.9",
+      "type": "https://example.org/healthcare-claims#DiagnosisCode",
+      "content": "J06.9 Acute upper respiratory infection, unspecified",
+      "properties": {
+        "source": "ICD-10-CM",
+        "code": "J06.9",
+        "codeSystem": "http://hl7.org/fhir/sid/icd-10-cm"
+      }
+    },
+    {
+      "id": "dx-Z23",
+      "type": "https://example.org/healthcare-claims#DiagnosisCode",
+      "content": "Z23 Encounter for immunization",
+      "properties": {
+        "source": "ICD-10-CM",
+        "code": "Z23",
+        "codeSystem": "http://hl7.org/fhir/sid/icd-10-cm"
+      }
+    },
+    {
+      "id": "dx-I10",
+      "type": "https://example.org/healthcare-claims#DiagnosisCode",
+      "content": "I10 Essential (primary) hypertension",
+      "properties": {
+        "source": "ICD-10-CM",
+        "code": "I10",
+        "codeSystem": "http://hl7.org/fhir/sid/icd-10-cm"
+      }
+    },
+    {
+      "id": "proc-G0108",
+      "type": "https://example.org/healthcare-claims#ProcedureCode",
+      "content": "G0108 Diabetes self-management training, individual, per 30 min",
+      "properties": {
+        "source": "HCPCS Level II",
+        "code": "G0108",
+        "codeSystem": "https://www.cms.gov/medicare/coding-billing/healthcare-common-procedure-system"
+      }
+    },
+    {
+      "id": "proc-J0696",
+      "type": "https://example.org/healthcare-claims#ProcedureCode",
+      "content": "J0696 Injection, ceftriaxone sodium, per 250 mg",
+      "properties": {
+        "source": "HCPCS Level II",
+        "code": "J0696",
+        "codeSystem": "https://www.cms.gov/medicare/coding-billing/healthcare-common-procedure-system"
+      }
+    },
+    {
+      "id": "proc-G0008",
+      "type": "https://example.org/healthcare-claims#ProcedureCode",
+      "content": "G0008 Administration of influenza virus vaccine",
+      "properties": {
+        "source": "HCPCS Level II",
+        "code": "G0008",
+        "codeSystem": "https://www.cms.gov/medicare/coding-billing/healthcare-common-procedure-system"
+      }
+    },
+    {
+      "id": "proc-G0463",
+      "type": "https://example.org/healthcare-claims#ProcedureCode",
+      "content": "G0463 Hospital outpatient clinic visit",
+      "properties": {
+        "source": "HCPCS Level II",
+        "code": "G0463",
+        "codeSystem": "https://www.cms.gov/medicare/coding-billing/healthcare-common-procedure-system"
+      }
+    },
+    {
+      "id": "proc-E0607",
+      "type": "https://example.org/healthcare-claims#ProcedureCode",
+      "content": "E0607 Home blood glucose monitor",
+      "properties": {
+        "source": "HCPCS Level II",
+        "code": "E0607",
+        "codeSystem": "https://www.cms.gov/medicare/coding-billing/healthcare-common-procedure-system"
+      }
+    },
+    {
+      "id": "org-1",
+      "type": "https://example.org/healthcare-claims#ProviderOrganization",
+      "content": "Organization/1 (FHIR example provider)",
+      "properties": {
+        "source": "HL7 FHIR R4 example (CC0)"
+      }
+    },
+    {
+      "id": "org-2",
+      "type": "https://example.org/healthcare-claims#Payer",
+      "content": "Organization/2 (FHIR example insurer)",
+      "properties": {
+        "source": "HL7 FHIR R4 example (CC0)"
+      }
+    },
+    {
+      "id": "practitioner-example",
+      "type": "https://example.org/healthcare-claims#Practitioner",
+      "content": "Practitioner/example",
+      "properties": {
+        "source": "HL7 FHIR R4 example (CC0)"
+      }
+    },
+    {
+      "id": "patient-1",
+      "type": "https://example.org/healthcare-claims#Patient",
+      "content": "Patient/1",
+      "properties": {
+        "source": "HL7 FHIR R4 example (CC0)"
+      }
+    },
+    {
+      "id": "patient-4",
+      "type": "https://example.org/healthcare-claims#Patient",
+      "content": "Patient/4",
+      "properties": {
+        "source": "HL7 FHIR R4 example (CC0)"
+      }
+    },
+    {
+      "id": "plan-B37FC",
+      "type": "https://example.org/healthcare-claims#InsurancePlan",
+      "content": "B37FC Full Coverage: Medical, Dental, Pharmacy, Vision, EHC",
+      "properties": {
+        "source": "HL7 FHIR R4 example (CC0)",
+        "groupNumber": "CB135",
+        "groupName": "Corporate Baker's Inc. Local #35",
+        "planClass": "SILVER"
+      }
+    },
+    {
+      "id": "coverage-9876B1",
+      "type": "https://example.org/healthcare-claims#Coverage",
+      "content": "Coverage 9876B1",
+      "properties": {
+        "source": "HL7 FHIR R4 example (CC0)",
+        "memberId": "12345",
+        "periodStart": "2011-05-23",
+        "periodEnd": "2012-05-23"
+      }
+    },
+    {
+      "id": "dx-123456",
+      "type": "https://example.org/healthcare-claims#DiagnosisCode",
+      "content": "123456 (FHIR example placeholder)",
+      "properties": {
+        "source": "HL7 FHIR R4 example (CC0)",
+        "code": "123456"
+      }
+    },
+    {
+      "id": "dx-654456",
+      "type": "https://example.org/healthcare-claims#DiagnosisCode",
+      "content": "654456 (FHIR example placeholder)",
+      "properties": {
+        "source": "HL7 FHIR R4 example (CC0)",
+        "code": "654456"
+      }
+    },
+    {
+      "id": "proc-1200",
+      "type": "https://example.org/healthcare-claims#ProcedureCode",
+      "content": "1200 (FHIR dental example)",
+      "properties": {
+        "source": "HL7 FHIR R4 example (CC0)",
+        "code": "1200"
+      }
+    },
+    {
+      "id": "proc-exam",
+      "type": "https://example.org/healthcare-claims#ProcedureCode",
+      "content": "exam (FHIR ex-serviceproduct)",
+      "properties": {
+        "source": "HL7 FHIR R4 example (CC0)",
+        "code": "exam",
+        "codeSystem": "http://hl7.org/fhir/ex-serviceproduct"
+      }
+    },
+    {
+      "id": "claim-100150",
+      "type": "https://example.org/healthcare-claims#DentalClaim",
+      "content": "Claim 100150 (dental)",
+      "properties": {
+        "source": "HL7 FHIR R4 example (CC0)",
+        "claimNumber": "12345",
+        "createdDate": "2014-08-16"
+      }
+    },
+    {
+      "id": "line-100150-1",
+      "type": "https://example.org/healthcare-claims#ClaimLine",
+      "content": "100150 line 1",
+      "properties": {
+        "source": "HL7 FHIR R4 example (CC0)",
+        "sequence": 1,
+        "serviceDate": "2014-08-16",
+        "chargedAmount": 135.57,
+        "allowedAmount": 120.0,
+        "paidAmount": 96.0,
+        "patientResponsibility": 24.0,
+        "currency": "USD"
+      }
+    },
+    {
+      "id": "eob-EB3500",
+      "type": "https://example.org/healthcare-claims#ExplanationOfBenefit",
+      "content": "EOB EB3500",
+      "properties": {
+        "source": "HL7 FHIR R4 example (CC0)",
+        "outcome": "complete",
+        "disposition": "Claim settled as per contract.",
+        "paidAmount": 96.0,
+        "currency": "USD"
+      }
+    },
+    {
+      "id": "claim-860150",
+      "type": "https://example.org/healthcare-claims#ProfessionalClaim",
+      "content": "Claim 860150 (professional)",
+      "properties": {
+        "source": "HL7 FHIR R4 example (CC0)",
+        "claimNumber": "8612345",
+        "createdDate": "2014-08-16"
+      }
+    },
+    {
+      "id": "line-860150-1",
+      "type": "https://example.org/healthcare-claims#ClaimLine",
+      "content": "860150 line 1",
+      "properties": {
+        "source": "HL7 FHIR R4 example (CC0)",
+        "sequence": 1,
+        "serviceDate": "2014-08-16",
+        "chargedAmount": 75.0,
+        "currency": "USD"
+      }
+    },
+    {
+      "id": "payer-acme",
+      "type": "https://example.org/healthcare-claims#Payer",
+      "content": "Acme Health Plan",
+      "properties": {
+        "source": "synthetic sample"
+      }
+    },
+    {
+      "id": "prov-riverside",
+      "type": "https://example.org/healthcare-claims#ProviderOrganization",
+      "content": "Riverside Family Medicine",
+      "properties": {
+        "source": "synthetic sample"
+      }
+    },
+    {
+      "id": "prov-lakeside",
+      "type": "https://example.org/healthcare-claims#Hospital",
+      "content": "Lakeside Community Hospital",
+      "properties": {
+        "source": "synthetic sample"
+      }
+    },
+    {
+      "id": "practitioner-chen",
+      "type": "https://example.org/healthcare-claims#Practitioner",
+      "content": "Dr. Maya Chen",
+      "properties": {
+        "source": "synthetic sample"
+      }
+    },
+    {
+      "id": "patient-A",
+      "type": "https://example.org/healthcare-claims#Patient",
+      "content": "Member A-2001",
+      "properties": {
+        "source": "synthetic sample"
+      }
+    },
+    {
+      "id": "patient-B",
+      "type": "https://example.org/healthcare-claims#Patient",
+      "content": "Member B-2002",
+      "properties": {
+        "source": "synthetic sample"
+      }
+    },
+    {
+      "id": "plan-acme-silver",
+      "type": "https://example.org/healthcare-claims#InsurancePlan",
+      "content": "Acme Silver PPO",
+      "properties": {
+        "source": "synthetic sample",
+        "groupNumber": "ACME-100"
+      }
+    },
+    {
+      "id": "coverage-acme-A",
+      "type": "https://example.org/healthcare-claims#Coverage",
+      "content": "Acme coverage A",
+      "properties": {
+        "source": "synthetic sample",
+        "memberId": "A-2001",
+        "periodStart": "2026-01-01",
+        "periodEnd": "2026-12-31"
+      }
+    },
+    {
+      "id": "coverage-acme-B",
+      "type": "https://example.org/healthcare-claims#Coverage",
+      "content": "Acme coverage B",
+      "properties": {
+        "source": "synthetic sample",
+        "memberId": "B-2001",
+        "periodStart": "2026-01-01",
+        "periodEnd": "2026-12-31"
+      }
+    },
+    {
+      "id": "claim-CLM-1001",
+      "type": "https://example.org/healthcare-claims#ProfessionalClaim",
+      "content": "Claim CLM-1001",
+      "properties": {
+        "source": "synthetic sample",
+        "claimNumber": "CLM-1001",
+        "createdDate": "2026-03-02"
+      }
+    },
+    {
+      "id": "line-CLM-1001-1",
+      "type": "https://example.org/healthcare-claims#ClaimLine",
+      "content": "CLM-1001 line 1",
+      "properties": {
+        "source": "synthetic sample",
+        "sequence": 1,
+        "serviceDate": "2026-03-02",
+        "quantity": 2,
+        "chargedAmount": 180.0,
+        "allowedAmount": 140.0,
+        "paidAmount": 112.0,
+        "patientResponsibility": 28.0,
+        "currency": "USD"
+      }
+    },
+    {
+      "id": "claim-CLM-1002",
+      "type": "https://example.org/healthcare-claims#ProfessionalClaim",
+      "content": "Claim CLM-1002",
+      "properties": {
+        "source": "synthetic sample",
+        "claimNumber": "CLM-1002",
+        "createdDate": "2026-03-09"
+      }
+    },
+    {
+      "id": "line-CLM-1002-1",
+      "type": "https://example.org/healthcare-claims#ClaimLine",
+      "content": "CLM-1002 line 1",
+      "properties": {
+        "source": "synthetic sample",
+        "sequence": 1,
+        "serviceDate": "2026-03-09",
+        "quantity": 1,
+        "chargedAmount": 45.0,
+        "allowedAmount": 0.0,
+        "paidAmount": 0.0,
+        "patientResponsibility": 0.0,
+        "currency": "USD"
+      }
+    },
+    {
+      "id": "line-CLM-1002-2",
+      "type": "https://example.org/healthcare-claims#ClaimLine",
+      "content": "CLM-1002 line 2",
+      "properties": {
+        "source": "synthetic sample",
+        "sequence": 2,
+        "serviceDate": "2026-03-09",
+        "quantity": 1,
+        "chargedAmount": 30.0,
+        "allowedAmount": 30.0,
+        "paidAmount": 30.0,
+        "patientResponsibility": 0.0,
+        "currency": "USD"
+      }
+    },
+    {
+      "id": "claim-CLM-1003",
+      "type": "https://example.org/healthcare-claims#InstitutionalClaim",
+      "content": "Claim CLM-1003",
+      "properties": {
+        "source": "synthetic sample",
+        "claimNumber": "CLM-1003",
+        "createdDate": "2026-04-15"
+      }
+    },
+    {
+      "id": "line-CLM-1003-1",
+      "type": "https://example.org/healthcare-claims#ClaimLine",
+      "content": "CLM-1003 line 1",
+      "properties": {
+        "source": "synthetic sample",
+        "sequence": 1,
+        "serviceDate": "2026-04-15",
+        "quantity": 1,
+        "chargedAmount": 350.0,
+        "allowedAmount": 210.0,
+        "paidAmount": 0.0,
+        "patientResponsibility": 210.0,
+        "currency": "USD"
+      }
+    },
+    {
+      "id": "claim-CLM-1004",
+      "type": "https://example.org/healthcare-claims#ProfessionalClaim",
+      "content": "Claim CLM-1004",
+      "properties": {
+        "source": "synthetic sample",
+        "claimNumber": "CLM-1004",
+        "createdDate": "2026-05-20"
+      }
+    },
+    {
+      "id": "line-CLM-1004-1",
+      "type": "https://example.org/healthcare-claims#ClaimLine",
+      "content": "CLM-1004 line 1",
+      "properties": {
+        "source": "synthetic sample",
+        "sequence": 1,
+        "serviceDate": "2026-05-20",
+        "quantity": 1,
+        "chargedAmount": 95.0,
+        "allowedAmount": 0.0,
+        "paidAmount": 0.0,
+        "patientResponsibility": 0.0,
+        "currency": "USD"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "coverage-9876B1",
+      "target": "patient-4",
+      "type": "beneficiary"
+    },
+    {
+      "source": "coverage-9876B1",
+      "target": "org-2",
+      "type": "issuedBy"
+    },
+    {
+      "source": "coverage-9876B1",
+      "target": "plan-B37FC",
+      "type": "enrolledIn"
+    },
+    {
+      "source": "eob-EB3500",
+      "target": "claim-100150",
+      "type": "adjudicates"
+    },
+    {
+      "source": "line-100150-1",
+      "target": "proc-1200",
+      "type": "hasProcedure"
+    },
+    {
+      "source": "line-100150-1",
+      "target": "practitioner-example",
+      "type": "renderedBy"
+    },
+    {
+      "source": "claim-100150",
+      "target": "status-Paid",
+      "type": "hasStatus"
+    },
+    {
+      "source": "line-860150-1",
+      "target": "proc-exam",
+      "type": "hasProcedure"
+    },
+    {
+      "source": "line-860150-1",
+      "target": "practitioner-example",
+      "type": "renderedBy"
+    },
+    {
+      "source": "claim-860150",
+      "target": "status-Submitted",
+      "type": "hasStatus"
+    },
+    {
+      "source": "claim-100150",
+      "target": "patient-1",
+      "type": "forPatient"
+    },
+    {
+      "source": "claim-100150",
+      "target": "org-1",
+      "type": "billedBy"
+    },
+    {
+      "source": "claim-100150",
+      "target": "org-2",
+      "type": "billedTo"
+    },
+    {
+      "source": "claim-100150",
+      "target": "coverage-9876B1",
+      "type": "underCoverage"
+    },
+    {
+      "source": "claim-100150",
+      "target": "dx-123456",
+      "type": "hasDiagnosis"
+    },
+    {
+      "source": "claim-100150",
+      "target": "line-100150-1",
+      "type": "hasLine"
+    },
+    {
+      "source": "claim-860150",
+      "target": "patient-1",
+      "type": "forPatient"
+    },
+    {
+      "source": "claim-860150",
+      "target": "org-1",
+      "type": "billedBy"
+    },
+    {
+      "source": "claim-860150",
+      "target": "org-2",
+      "type": "billedTo"
+    },
+    {
+      "source": "claim-860150",
+      "target": "coverage-9876B1",
+      "type": "underCoverage"
+    },
+    {
+      "source": "claim-860150",
+      "target": "dx-654456",
+      "type": "hasDiagnosis"
+    },
+    {
+      "source": "claim-860150",
+      "target": "line-860150-1",
+      "type": "hasLine"
+    },
+    {
+      "source": "coverage-acme-A",
+      "target": "patient-A",
+      "type": "beneficiary"
+    },
+    {
+      "source": "coverage-acme-A",
+      "target": "payer-acme",
+      "type": "issuedBy"
+    },
+    {
+      "source": "coverage-acme-A",
+      "target": "plan-acme-silver",
+      "type": "enrolledIn"
+    },
+    {
+      "source": "coverage-acme-B",
+      "target": "patient-B",
+      "type": "beneficiary"
+    },
+    {
+      "source": "coverage-acme-B",
+      "target": "payer-acme",
+      "type": "issuedBy"
+    },
+    {
+      "source": "coverage-acme-B",
+      "target": "plan-acme-silver",
+      "type": "enrolledIn"
+    },
+    {
+      "source": "claim-CLM-1001",
+      "target": "patient-A",
+      "type": "forPatient"
+    },
+    {
+      "source": "claim-CLM-1001",
+      "target": "prov-riverside",
+      "type": "billedBy"
+    },
+    {
+      "source": "claim-CLM-1001",
+      "target": "payer-acme",
+      "type": "billedTo"
+    },
+    {
+      "source": "claim-CLM-1001",
+      "target": "coverage-acme-A",
+      "type": "underCoverage"
+    },
+    {
+      "source": "claim-CLM-1001",
+      "target": "status-Paid",
+      "type": "hasStatus"
+    },
+    {
+      "source": "claim-CLM-1001",
+      "target": "dx-E11.9",
+      "type": "hasDiagnosis"
+    },
+    {
+      "source": "claim-CLM-1001",
+      "target": "line-CLM-1001-1",
+      "type": "hasLine"
+    },
+    {
+      "source": "line-CLM-1001-1",
+      "target": "proc-G0108",
+      "type": "hasProcedure"
+    },
+    {
+      "source": "line-CLM-1001-1",
+      "target": "pos-11",
+      "type": "atPlaceOfService"
+    },
+    {
+      "source": "line-CLM-1001-1",
+      "target": "practitioner-chen",
+      "type": "renderedBy"
+    },
+    {
+      "source": "line-CLM-1001-1",
+      "target": "carc-2",
+      "type": "adjustedFor"
+    },
+    {
+      "source": "claim-CLM-1002",
+      "target": "patient-B",
+      "type": "forPatient"
+    },
+    {
+      "source": "claim-CLM-1002",
+      "target": "prov-riverside",
+      "type": "billedBy"
+    },
+    {
+      "source": "claim-CLM-1002",
+      "target": "payer-acme",
+      "type": "billedTo"
+    },
+    {
+      "source": "claim-CLM-1002",
+      "target": "coverage-acme-B",
+      "type": "underCoverage"
+    },
+    {
+      "source": "claim-CLM-1002",
+      "target": "status-PartiallyPaid",
+      "type": "hasStatus"
+    },
+    {
+      "source": "claim-CLM-1002",
+      "target": "dx-J06.9",
+      "type": "hasDiagnosis"
+    },
+    {
+      "source": "claim-CLM-1002",
+      "target": "dx-Z23",
+      "type": "hasDiagnosis"
+    },
+    {
+      "source": "claim-CLM-1002",
+      "target": "line-CLM-1002-1",
+      "type": "hasLine"
+    },
+    {
+      "source": "line-CLM-1002-1",
+      "target": "proc-J0696",
+      "type": "hasProcedure"
+    },
+    {
+      "source": "line-CLM-1002-1",
+      "target": "pos-11",
+      "type": "atPlaceOfService"
+    },
+    {
+      "source": "line-CLM-1002-1",
+      "target": "practitioner-chen",
+      "type": "renderedBy"
+    },
+    {
+      "source": "line-CLM-1002-1",
+      "target": "carc-50",
+      "type": "adjustedFor"
+    },
+    {
+      "source": "claim-CLM-1002",
+      "target": "line-CLM-1002-2",
+      "type": "hasLine"
+    },
+    {
+      "source": "line-CLM-1002-2",
+      "target": "proc-G0008",
+      "type": "hasProcedure"
+    },
+    {
+      "source": "line-CLM-1002-2",
+      "target": "pos-11",
+      "type": "atPlaceOfService"
+    },
+    {
+      "source": "line-CLM-1002-2",
+      "target": "practitioner-chen",
+      "type": "renderedBy"
+    },
+    {
+      "source": "claim-CLM-1003",
+      "target": "patient-A",
+      "type": "forPatient"
+    },
+    {
+      "source": "claim-CLM-1003",
+      "target": "prov-lakeside",
+      "type": "billedBy"
+    },
+    {
+      "source": "claim-CLM-1003",
+      "target": "payer-acme",
+      "type": "billedTo"
+    },
+    {
+      "source": "claim-CLM-1003",
+      "target": "coverage-acme-A",
+      "type": "underCoverage"
+    },
+    {
+      "source": "claim-CLM-1003",
+      "target": "status-Adjudicated",
+      "type": "hasStatus"
+    },
+    {
+      "source": "claim-CLM-1003",
+      "target": "dx-I10",
+      "type": "hasDiagnosis"
+    },
+    {
+      "source": "claim-CLM-1003",
+      "target": "line-CLM-1003-1",
+      "type": "hasLine"
+    },
+    {
+      "source": "line-CLM-1003-1",
+      "target": "proc-G0463",
+      "type": "hasProcedure"
+    },
+    {
+      "source": "line-CLM-1003-1",
+      "target": "pos-22",
+      "type": "atPlaceOfService"
+    },
+    {
+      "source": "line-CLM-1003-1",
+      "target": "practitioner-chen",
+      "type": "renderedBy"
+    },
+    {
+      "source": "line-CLM-1003-1",
+      "target": "carc-1",
+      "type": "adjustedFor"
+    },
+    {
+      "source": "claim-CLM-1004",
+      "target": "patient-A",
+      "type": "forPatient"
+    },
+    {
+      "source": "claim-CLM-1004",
+      "target": "prov-riverside",
+      "type": "billedBy"
+    },
+    {
+      "source": "claim-CLM-1004",
+      "target": "payer-acme",
+      "type": "billedTo"
+    },
+    {
+      "source": "claim-CLM-1004",
+      "target": "coverage-acme-A",
+      "type": "underCoverage"
+    },
+    {
+      "source": "claim-CLM-1004",
+      "target": "status-Pended",
+      "type": "hasStatus"
+    },
+    {
+      "source": "claim-CLM-1004",
+      "target": "dx-E11.9",
+      "type": "hasDiagnosis"
+    },
+    {
+      "source": "claim-CLM-1004",
+      "target": "line-CLM-1004-1",
+      "type": "hasLine"
+    },
+    {
+      "source": "line-CLM-1004-1",
+      "target": "proc-E0607",
+      "type": "hasProcedure"
+    },
+    {
+      "source": "line-CLM-1004-1",
+      "target": "pos-12",
+      "type": "atPlaceOfService"
+    },
+    {
+      "source": "line-CLM-1004-1",
+      "target": "practitioner-chen",
+      "type": "renderedBy"
+    },
+    {
+      "source": "line-CLM-1004-1",
+      "target": "carc-197",
+      "type": "adjustedFor"
+    }
+  ]
+}

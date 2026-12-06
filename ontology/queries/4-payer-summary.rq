@@ -1,0 +1,12 @@
+# Financial summary per payer: claims, total charged and total paid.
+PREFIX prop: <http://semantica.local/prop/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX hc:   <http://semantica.local/entity/https://example.org/healthcare-claims#>
+
+SELECT ?payer (COUNT(DISTINCT ?c) AS ?claims) (SUM(?charged) AS ?totalCharged) (SUM(?paid) AS ?totalPaid) WHERE {
+  ?c prop:billedTo ?py ; prop:hasLine ?l .
+  ?py rdfs:label ?payer .
+  ?l prop:chargedAmount ?charged .
+  OPTIONAL { ?l prop:paidAmount ?p0 }
+  BIND(COALESCE(?p0, 0) AS ?paid)
+} GROUP BY ?payer ORDER BY ?payer

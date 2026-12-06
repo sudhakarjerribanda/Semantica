@@ -1,0 +1,180 @@
+@prefix :      <https://example.org/healthcare-claims#> .
+@prefix owl:   <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct:   <http://purl.org/dc/terms/> .
+
+# Healthcare Claims Processing Ontology
+# Models the life of a health insurance claim: coverage, submission, coding,
+# adjudication, denial reasons and payment. Aligned by reference to HL7 FHIR R4
+# (Claim, ExplanationOfBenefit, Coverage). Code-set individuals use public
+# ICD-10-CM / HCPCS Level II / CMS Place of Service codes; reason-code labels are
+# short paraphrases of X12 Claim Adjustment Reason Codes (CARC).
+
+<https://example.org/healthcare-claims> a owl:Ontology ;
+    rdfs:label "Healthcare Claims Processing Ontology" ;
+    rdfs:comment "Patients, coverage, providers, payers, claims, claim lines, clinical codes, adjudication, denial reasons and payments." ;
+    owl:versionInfo "1.0.0" ;
+    owl:versionIRI <https://raw.githubusercontent.com/sudhakarjerribanda/Semantica/healthcare-claims-ontology-v1.0.0/ontology/healthcare-claims.ttl> ;
+    dct:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    rdfs:seeAlso <https://hl7.org/fhir/R4/claim.html> , <https://hl7.org/fhir/R4/explanationofbenefit.html> , <https://hl7.org/fhir/R4/coverage.html> .
+
+# =====================================================================
+# Parties
+# =====================================================================
+:Party a owl:Class ;
+    rdfs:label "Party" ; rdfs:comment "A person or organization taking part in a claim." .
+
+:Person a owl:Class ; rdfs:subClassOf :Party ; rdfs:label "Person" .
+:Patient a owl:Class ; rdfs:subClassOf :Person ;
+    rdfs:label "Patient" ; rdfs:comment "Person who received the services billed on a claim." ;
+    rdfs:seeAlso <https://hl7.org/fhir/R4/patient.html> .
+:Subscriber a owl:Class ; rdfs:subClassOf :Person ;
+    rdfs:label "Subscriber" ; rdfs:comment "Person who holds the insurance policy (may also be the patient)." .
+:Practitioner a owl:Class ; rdfs:subClassOf :Person ;
+    rdfs:label "Practitioner" ; rdfs:comment "Clinician who rendered a service on a claim line." .
+
+:Organization a owl:Class ; rdfs:subClassOf :Party ; rdfs:label "Organization" .
+:Payer a owl:Class ; rdfs:subClassOf :Organization ;
+    rdfs:label "Payer" ; rdfs:comment "Insurer or health plan that adjudicates and pays claims." .
+:ProviderOrganization a owl:Class ; rdfs:subClassOf :Organization ;
+    rdfs:label "Provider Organization" ; rdfs:comment "Clinic, practice or supplier that bills claims." .
+:Hospital a owl:Class ; rdfs:subClassOf :ProviderOrganization ;
+    rdfs:label "Hospital" ; rdfs:comment "Facility that bills institutional claims." .
+
+:Person owl:disjointWith :Organization .
+
+# =====================================================================
+# Coverage
+# =====================================================================
+:Coverage a owl:Class ;
+    rdfs:label "Coverage" ;
+    rdfs:comment "Insurance policy that pays for a beneficiary's care during a coverage period." ;
+    rdfs:seeAlso <https://hl7.org/fhir/R4/coverage.html> .
+:InsurancePlan a owl:Class ;
+    rdfs:label "Insurance Plan" ; rdfs:comment "Benefit plan a coverage is enrolled in (group, plan, class)." .
+
+# =====================================================================
+# Claims
+# =====================================================================
+:Claim a owl:Class ;
+    rdfs:label "Claim" ;
+    rdfs:comment "Request from a provider to a payer for payment of services rendered to a patient." ;
+    rdfs:seeAlso <https://hl7.org/fhir/R4/claim.html> .
+:ProfessionalClaim a owl:Class ; rdfs:subClassOf :Claim ;
+    rdfs:label "Professional Claim" ; rdfs:comment "Physician / supplier claim (CMS-1500, X12 837P)." .
+:InstitutionalClaim a owl:Class ; rdfs:subClassOf :Claim ;
+    rdfs:label "Institutional Claim" ; rdfs:comment "Facility claim (UB-04, X12 837I)." .
+:DentalClaim a owl:Class ; rdfs:subClassOf :Claim ;
+    rdfs:label "Dental Claim" ; rdfs:comment "Oral health claim (X12 837D)." .
+:PharmacyClaim a owl:Class ; rdfs:subClassOf :Claim ;
+    rdfs:label "Pharmacy Claim" ; rdfs:comment "Prescription drug claim (NCPDP)." .
+:ProfessionalClaim owl:disjointWith :InstitutionalClaim , :DentalClaim , :PharmacyClaim .
+
+:ClaimLine a owl:Class ;
+    rdfs:label "Claim Line" ; rdfs:comment "One billed service on a claim, with its procedure, date and charge." .
+
+# =====================================================================
+# Clinical and billing codes
+# =====================================================================
+:ClinicalCode a owl:Class ;
+    rdfs:label "Clinical Code" ; rdfs:comment "A code from an external code system." .
+:DiagnosisCode a owl:Class ; rdfs:subClassOf :ClinicalCode ;
+    rdfs:label "Diagnosis Code" ; rdfs:comment "Reason for the service, normally ICD-10-CM." .
+:ProcedureCode a owl:Class ; rdfs:subClassOf :ClinicalCode ;
+    rdfs:label "Procedure Code" ; rdfs:comment "Service or item billed, e.g. HCPCS Level II." .
+:PlaceOfService a owl:Class ; rdfs:subClassOf :ClinicalCode ;
+    rdfs:label "Place of Service" ; rdfs:comment "CMS two-digit code for where the service was rendered." .
+:AdjustmentReasonCode a owl:Class ; rdfs:subClassOf :ClinicalCode ;
+    rdfs:label "Adjustment Reason Code" ; rdfs:comment "Why a payer paid less than billed (X12 CARC)." .
+
+# =====================================================================
+# Adjudication and payment
+# =====================================================================
+:ExplanationOfBenefit a owl:Class ;
+    rdfs:label "Explanation of Benefit" ;
+    rdfs:comment "Payer's adjudication result for a claim: what was allowed, paid and owed by the patient." ;
+    rdfs:seeAlso <https://hl7.org/fhir/R4/explanationofbenefit.html> .
+:Payment a owl:Class ;
+    rdfs:label "Payment" ; rdfs:comment "Money sent by the payer to the payee for an adjudicated claim." .
+
+:ClaimStatus a owl:Class ;
+    rdfs:label "Claim Status" ; rdfs:comment "Where a claim is in its processing lifecycle." ;
+    owl:oneOf ( :Submitted :Pended :Adjudicated :Paid :PartiallyPaid :Denied :Appealed ) .
+
+# =====================================================================
+# Object properties
+# =====================================================================
+:forPatient a owl:ObjectProperty ; rdfs:label "for patient" ; rdfs:domain :Claim ; rdfs:range :Patient .
+:billedBy a owl:ObjectProperty ; rdfs:label "billed by" ; rdfs:domain :Claim ; rdfs:range :ProviderOrganization .
+:billedTo a owl:ObjectProperty ; rdfs:label "billed to" ; rdfs:domain :Claim ; rdfs:range :Payer .
+:underCoverage a owl:ObjectProperty ; rdfs:label "under coverage" ; rdfs:domain :Claim ; rdfs:range :Coverage .
+:hasLine a owl:ObjectProperty ; rdfs:label "has line" ; rdfs:domain :Claim ; rdfs:range :ClaimLine .
+:hasDiagnosis a owl:ObjectProperty ; rdfs:label "has diagnosis" ; rdfs:domain :Claim ; rdfs:range :DiagnosisCode .
+:hasStatus a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:label "has status" ; rdfs:domain :Claim ; rdfs:range :ClaimStatus .
+
+:hasProcedure a owl:ObjectProperty ; rdfs:label "has procedure" ; rdfs:domain :ClaimLine ; rdfs:range :ProcedureCode .
+:atPlaceOfService a owl:ObjectProperty ; rdfs:label "at place of service" ; rdfs:domain :ClaimLine ; rdfs:range :PlaceOfService .
+:renderedBy a owl:ObjectProperty ; rdfs:label "rendered by" ; rdfs:domain :ClaimLine ; rdfs:range :Practitioner .
+:adjustedFor a owl:ObjectProperty ; rdfs:label "adjusted for" ;
+    rdfs:comment "Reason a line was paid below its charge or denied." ;
+    rdfs:domain :ClaimLine ; rdfs:range :AdjustmentReasonCode .
+
+:beneficiary a owl:ObjectProperty ; rdfs:label "beneficiary" ; rdfs:domain :Coverage ; rdfs:range :Patient .
+:subscriber a owl:ObjectProperty ; rdfs:label "subscriber" ; rdfs:domain :Coverage ; rdfs:range :Person .
+:issuedBy a owl:ObjectProperty ; rdfs:label "issued by" ; rdfs:domain :Coverage ; rdfs:range :Payer .
+:enrolledIn a owl:ObjectProperty ; rdfs:label "enrolled in" ; rdfs:domain :Coverage ; rdfs:range :InsurancePlan .
+
+:adjudicates a owl:ObjectProperty ; rdfs:label "adjudicates" ; rdfs:domain :ExplanationOfBenefit ; rdfs:range :Claim .
+:adjudicatedBy a owl:ObjectProperty ; rdfs:label "adjudicated by" ; owl:inverseOf :adjudicates .
+:hasPayment a owl:ObjectProperty ; rdfs:label "has payment" ; rdfs:domain :ExplanationOfBenefit ; rdfs:range :Payment .
+:paidTo a owl:ObjectProperty ; rdfs:label "paid to" ; rdfs:domain :Payment ; rdfs:range :Party .
+
+# =====================================================================
+# Datatype properties
+# =====================================================================
+:claimNumber a owl:DatatypeProperty ; rdfs:label "claim number" ; rdfs:domain :Claim ; rdfs:range xsd:string .
+:createdDate a owl:DatatypeProperty ; rdfs:label "created date" ; rdfs:domain :Claim ; rdfs:range xsd:date .
+:sequence a owl:DatatypeProperty ; rdfs:label "sequence" ; rdfs:domain :ClaimLine ; rdfs:range xsd:positiveInteger .
+:serviceDate a owl:DatatypeProperty ; rdfs:label "service date" ; rdfs:domain :ClaimLine ; rdfs:range xsd:date .
+:quantity a owl:DatatypeProperty ; rdfs:label "quantity" ; rdfs:domain :ClaimLine ; rdfs:range xsd:decimal .
+:chargedAmount a owl:DatatypeProperty ; rdfs:label "charged amount" ; rdfs:domain :ClaimLine ; rdfs:range xsd:decimal .
+:allowedAmount a owl:DatatypeProperty ; rdfs:label "allowed amount" ; rdfs:domain :ClaimLine ; rdfs:range xsd:decimal .
+:paidAmount a owl:DatatypeProperty ; rdfs:label "paid amount" ; rdfs:range xsd:decimal .
+:patientResponsibility a owl:DatatypeProperty ; rdfs:label "patient responsibility" ; rdfs:domain :ClaimLine ; rdfs:range xsd:decimal .
+:currency a owl:DatatypeProperty ; rdfs:label "currency" ; rdfs:range xsd:string .
+:outcome a owl:DatatypeProperty ; rdfs:label "outcome" ; rdfs:domain :ExplanationOfBenefit ; rdfs:range xsd:string .
+:disposition a owl:DatatypeProperty ; rdfs:label "disposition" ; rdfs:domain :ExplanationOfBenefit ; rdfs:range xsd:string .
+:paymentDate a owl:DatatypeProperty ; rdfs:label "payment date" ; rdfs:domain :Payment ; rdfs:range xsd:date .
+:periodStart a owl:DatatypeProperty ; rdfs:label "period start" ; rdfs:domain :Coverage ; rdfs:range xsd:date .
+:periodEnd a owl:DatatypeProperty ; rdfs:label "period end" ; rdfs:domain :Coverage ; rdfs:range xsd:date .
+:memberId a owl:DatatypeProperty ; rdfs:label "member id" ; rdfs:domain :Coverage ; rdfs:range xsd:string .
+:groupNumber a owl:DatatypeProperty ; rdfs:label "group number" ; rdfs:domain :InsurancePlan ; rdfs:range xsd:string .
+:code a owl:DatatypeProperty ; rdfs:label "code" ; rdfs:domain :ClinicalCode ; rdfs:range xsd:string .
+:codeSystem a owl:DatatypeProperty ; rdfs:label "code system" ; rdfs:domain :ClinicalCode ; rdfs:range xsd:anyURI .
+
+# =====================================================================
+# Reference individuals
+# =====================================================================
+:Submitted a :ClaimStatus ; rdfs:label "Submitted" ; skos:definition "Received by the payer, not yet processed." .
+:Pended a :ClaimStatus ; rdfs:label "Pended" ; skos:definition "On hold, waiting for information such as prior authorization." .
+:Adjudicated a :ClaimStatus ; rdfs:label "Adjudicated" ; skos:definition "Processed; amounts decided, may owe nothing." .
+:Paid a :ClaimStatus ; rdfs:label "Paid" ; skos:definition "Adjudicated and payment issued." .
+:PartiallyPaid a :ClaimStatus ; rdfs:label "Partially Paid" ; skos:definition "Some lines paid, others denied." .
+:Denied a :ClaimStatus ; rdfs:label "Denied" ; skos:definition "No line was payable." .
+:Appealed a :ClaimStatus ; rdfs:label "Appealed" ; skos:definition "Provider or patient disputed the adjudication." .
+
+:CARC-1 a :AdjustmentReasonCode ; :code "1" ; rdfs:label "Deductible amount" .
+:CARC-2 a :AdjustmentReasonCode ; :code "2" ; rdfs:label "Coinsurance amount" .
+:CARC-3 a :AdjustmentReasonCode ; :code "3" ; rdfs:label "Co-payment amount" .
+:CARC-45 a :AdjustmentReasonCode ; :code "45" ; rdfs:label "Charge exceeds fee schedule / allowed amount" .
+:CARC-50 a :AdjustmentReasonCode ; :code "50" ; rdfs:label "Not covered: not deemed medically necessary" .
+:CARC-197 a :AdjustmentReasonCode ; :code "197" ; rdfs:label "Precertification / authorization absent" .
+
+:POS-11 a :PlaceOfService ; :code "11" ; rdfs:label "Office" .
+:POS-12 a :PlaceOfService ; :code "12" ; rdfs:label "Home" .
+:POS-22 a :PlaceOfService ; :code "22" ; rdfs:label "On Campus-Outpatient Hospital" .
+:POS-23 a :PlaceOfService ; :code "23" ; rdfs:label "Emergency Room - Hospital" .

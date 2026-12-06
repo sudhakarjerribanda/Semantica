@@ -1,0 +1,12 @@
+# Claim lines the payer reduced or denied, with the X12 adjustment reason.
+PREFIX prop: <http://semantica.local/prop/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX hc:   <http://semantica.local/entity/https://example.org/healthcare-claims#>
+
+SELECT ?claim ?procedure ?reason ?charged ?paid WHERE {
+  ?c prop:hasLine ?l ; rdfs:label ?claim .
+  ?l prop:adjustedFor ?r ; prop:hasProcedure ?p ;
+     prop:chargedAmount ?charged ; prop:paidAmount ?paid .
+  ?r rdfs:label ?reason .
+  ?p rdfs:label ?procedure .
+} ORDER BY ?claim

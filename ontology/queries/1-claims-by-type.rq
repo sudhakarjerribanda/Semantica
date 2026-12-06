@@ -1,0 +1,11 @@
+# Every claim with its claim type and status. Finds claims through the
+# ontology's class hierarchy: any class that is rdfs:subClassOf hc:Claim.
+PREFIX prop: <http://semantica.local/prop/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX hc:   <http://semantica.local/entity/https://example.org/healthcare-claims#>
+
+SELECT ?claim ?claimType ?status WHERE {
+  ?c a ?cls ; rdfs:label ?claim ; prop:hasStatus ?s .
+  ?cls prop:rdfs:subClassOf hc:Claim ; rdfs:label ?claimType .
+  ?s rdfs:label ?status .
+} ORDER BY ?claim

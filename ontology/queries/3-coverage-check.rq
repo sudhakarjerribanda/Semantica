@@ -1,0 +1,15 @@
+# Eligibility check: claims whose service date falls outside the coverage
+# period, or whose patient is not the coverage's beneficiary.
+PREFIX prop: <http://semantica.local/prop/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX hc:   <http://semantica.local/entity/https://example.org/healthcare-claims#>
+
+SELECT DISTINCT ?claim ?serviceDate ?coverageStart ?coverageEnd ?issue WHERE {
+  ?c rdfs:label ?claim ; prop:underCoverage ?cov ; prop:forPatient ?pat ; prop:hasLine ?l .
+  ?l prop:serviceDate ?serviceDate .
+  ?cov prop:periodStart ?coverageStart ; prop:periodEnd ?coverageEnd ; prop:beneficiary ?ben .
+  BIND(IF(?serviceDate < ?coverageStart || ?serviceDate > ?coverageEnd,
+          "service date outside coverage period",
+          IF(?ben != ?pat, "patient is not the coverage beneficiary", "")) AS ?issue)
+  FILTER(?issue != "")
+} ORDER BY ?claim
