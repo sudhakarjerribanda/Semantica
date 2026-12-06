@@ -1,0 +1,82 @@
+@prefix :     <https://example.org/software-ecosystem#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+# Sample ontology for the Semantica Explorer: people, organizations and the
+# software they build. Matches the node types in data/sample_graph.json.
+
+<https://example.org/software-ecosystem> a owl:Ontology ;
+    rdfs:label "Software Ecosystem Ontology" ;
+    rdfs:comment "Sample ontology of software artifacts, the people who create them and how they depend on each other." ;
+    owl:versionInfo "1.0.0" .
+
+# ---------- Classes ----------
+:Entity a owl:Class ;
+    rdfs:label "Entity" ;
+    rdfs:comment "Anything described in the software ecosystem." .
+
+:Agent a owl:Class ; rdfs:subClassOf :Entity ;
+    rdfs:label "Agent" ; rdfs:comment "A person or organization that can create or maintain software." .
+:Person a owl:Class ; rdfs:subClassOf :Agent ;
+    rdfs:label "Person" ; rdfs:comment "An individual developer or designer." .
+:Organization a owl:Class ; rdfs:subClassOf :Agent ;
+    rdfs:label "Organization" ; rdfs:comment "A company, foundation or community." .
+:Person owl:disjointWith :Organization .
+
+:SoftwareArtifact a owl:Class ; rdfs:subClassOf :Entity ;
+    rdfs:label "Software Artifact" ; rdfs:comment "Any piece of software or software standard." .
+:ProgrammingLanguage a owl:Class ; rdfs:subClassOf :SoftwareArtifact ;
+    rdfs:label "Programming Language" .
+:Framework a owl:Class ; rdfs:subClassOf :SoftwareArtifact ;
+    rdfs:label "Framework" ; rdfs:comment "A reusable application skeleton, e.g. FastAPI or React." .
+:Library a owl:Class ; rdfs:subClassOf :SoftwareArtifact ;
+    rdfs:label "Library" .
+:Database a owl:Class ; rdfs:subClassOf :SoftwareArtifact ;
+    rdfs:label "Database" .
+:Project a owl:Class ; rdfs:subClassOf :SoftwareArtifact ;
+    rdfs:label "Project" ; rdfs:comment "A software project that uses other artifacts." .
+
+# ---------- Object properties ----------
+:created a owl:ObjectProperty ;
+    rdfs:label "created" ; rdfs:domain :Agent ; rdfs:range :SoftwareArtifact .
+:createdBy a owl:ObjectProperty ;
+    rdfs:label "created by" ; owl:inverseOf :created ;
+    rdfs:domain :SoftwareArtifact ; rdfs:range :Agent .
+:maintainedBy a owl:ObjectProperty ;
+    rdfs:label "maintained by" ; rdfs:domain :SoftwareArtifact ; rdfs:range :Organization .
+:uses a owl:ObjectProperty ;
+    rdfs:label "uses" ; rdfs:domain :Project ; rdfs:range :SoftwareArtifact .
+:writtenIn a owl:ObjectProperty ;
+    rdfs:label "written in" ; rdfs:domain :SoftwareArtifact ; rdfs:range :ProgrammingLanguage .
+:integratesWith a owl:ObjectProperty ;
+    rdfs:label "integrates with" ; rdfs:domain :Project ; rdfs:range :Database .
+:partOf a owl:ObjectProperty , owl:TransitiveProperty ;
+    rdfs:label "part of" ; rdfs:domain :Project ; rdfs:range :Project .
+
+# ---------- Datatype properties ----------
+:name a owl:DatatypeProperty ;
+    rdfs:label "name" ; rdfs:domain :Entity ; rdfs:range xsd:string .
+:releaseYear a owl:DatatypeProperty ;
+    rdfs:label "release year" ; rdfs:domain :SoftwareArtifact ; rdfs:range xsd:gYear .
+:license a owl:DatatypeProperty ;
+    rdfs:label "license" ; rdfs:domain :SoftwareArtifact ; rdfs:range xsd:string .
+:homepage a owl:DatatypeProperty ;
+    rdfs:label "homepage" ; rdfs:domain :Entity ; rdfs:range xsd:anyURI .
+
+# ---------- Sample individuals ----------
+:guido a owl:NamedIndividual , :Person ;
+    rdfs:label "Guido van Rossum" ; :created :python .
+:python a owl:NamedIndividual , :ProgrammingLanguage ;
+    rdfs:label "Python" ; :releaseYear "1991"^^xsd:gYear ; :license "PSF" .
+:fastapi a owl:NamedIndividual , :Framework ;
+    rdfs:label "FastAPI" ; :writtenIn :python ; :license "MIT" .
+:neo4j a owl:NamedIndividual , :Database ;
+    rdfs:label "Neo4j" .
+:semantica a owl:NamedIndividual , :Project ;
+    rdfs:label "Semantica" ; :writtenIn :python ; :uses :fastapi ;
+    :integratesWith :neo4j ; :license "MIT" ;
+    :homepage "https://github.com/semantica-agi/semantica"^^xsd:anyURI .
+:explorer a owl:NamedIndividual , :Project ;
+    rdfs:label "Semantica Knowledge Explorer" ; :partOf :semantica .
