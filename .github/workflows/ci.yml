@@ -20,7 +20,7 @@ env:
 jobs:
   validate:
     name: Validate files
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04  # Playwright 1.59 has no Chromium for 26.04 (ubuntu-latest)
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
@@ -50,7 +50,7 @@ jobs:
   e2e:
     name: Explorer end-to-end (Playwright)
     needs: validate
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04  # Playwright 1.59 has no Chromium for 26.04 (ubuntu-latest)
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
