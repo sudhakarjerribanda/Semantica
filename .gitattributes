@@ -1,0 +1,2 @@
+# Turtle stays LF: Semantica Explorer saves uploads in text mode on Windows, so CRLF turns into CR CR LF and its OWL parser fails.
+*.ttl text eol=lf
